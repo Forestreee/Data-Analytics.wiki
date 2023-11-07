@@ -12,7 +12,8 @@ As you're learning, spreadsheets, query languages, and data visualization tools 
 
 ## Mastering spreadsheet basics
 ### Columns and rows and cells
-<img width="604" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dd474673-f29c-4f26-913c-3318bd031666">
+<img width="604" alt="image" src="https://github.com/Forestreee/Data-
+Analytics/assets/127470270/dd474673-f29c-4f26-913c-3318bd031666">
 
 > Speaking of keeping things in order, columns are organized vertically in a spreadsheet and are ordered by letter. And the rows are organized horizontally and are ordered by number. So when you talk about a specific cell, you name it by combining the column letter and the row number where the cell is located. For example, in this spreadsheet, the word row is in cell D3. 
 
@@ -68,3 +69,10 @@ To make your chart descriptive, you used the Chart Editor' menu and updated the 
 
 my answer: I guess spreadsheet not only helps in a way to clean up the messy data and organize in cells, it also gives charts to visualize them to see it more effectively. The reason I could make this chart by certain cells of the row and columns were because they could be ranged from each numbers and orders of cell, such as A1:A13, B1: B9.
 > A spreadsheet helps you structure data in rows and columns, prepare data for analysis, and create custom data visualizations. To better analyze your data, you clean up your chart to make it more visually appealing and to clarify what data means by making your chart more descriptive. To do that, it’s important to add chart titles and axis titles. Ultimately, this is an essential skill to master because clear, descriptive data visualizations help data analysts be great storytellers.
+
+## More spreadsheet resources
+[Google Sheets Training and Help](https://support.google.com/a/users/answer/9282959?visit_id=637361702049227170-1815413770&rd=1)
+
+[Google Sheets Cheat Sheet](https://support.google.com/a/users/answer/9300022)
+
+[Microsoft Excel for Windows Training](https://support.microsoft.com/en-us/office/excel-for-windows-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb)
