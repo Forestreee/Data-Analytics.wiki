@@ -1,0 +1,63 @@
+# Google Data Analytics Professional
+# [Foundations: Data, Data, Everywhere](https://www.coursera.org/learn/foundations-data?specialization=google-data-analytics)
+
+# WEEK4 - Set up your toolbox
+As you're learning, spreadsheets, query languages, and data visualization tools are all a big part of a data analyst’s job. In this part of the course, you’ll learn more about the basic concepts involved and explore some examples of how these tools work.
+
+## Learning Objectives
+* Describe spreadsheets, query languages, and data visualization tools, giving specific examples
+* Demonstrate an understanding of the uses, basic features, and functions of a spreadsheet
+* Explain the basic concepts involved in the use of SQL including specific examples of queries
+* Identify the basic concepts involved in data visualization, giving specific examples
+
+## Mastering spreadsheet basics
+### Columns and rows and cells
+<img width="604" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dd474673-f29c-4f26-913c-3318bd031666">
+
+> Speaking of keeping things in order, columns are organized vertically in a spreadsheet and are ordered by letter. And the rows are organized horizontally and are ordered by number. So when you talk about a specific cell, you name it by combining the column letter and the row number where the cell is located. For example, in this spreadsheet, the word row is in cell D3. 
+
+
+<img width="1027" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/76c8994b-bb4b-447b-b460-762ad9a98800">
+
+> Don't worry if your name doesn't fit in the cell, you can always make columns wider if you need to. All you have to do is click and drag the right edge of the column until your name fits. Or you can use the text wrapping feature, which will set cells to automatically change their height to allow the text in the cell to fit. To use this feature, select the cells, columns, or rows with text, then use the format menu to look at the text wrapping options. It is automatically set to allow the text to overflow out of the cell. The clip option will cut off the text in the cell so only the text that fits is visible.
+
+We've added data. Now let's label it
+This is important for organization. Adding labels to the top of the columns will make it easier to reference and find data later on when you're doing analysis. These column labels are usually called attributes. 
+
+- Attribute: a characteristic or quality of data used to label a column in a table. 
+> attributes are referred to as column names, column labels, headers, or the header row. 
+
+<img width="321" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/253f9d32-fe94-4505-ac05-aecab4fc77cc">
+
+***
+
+Now we have three rows of data.
+In a dataset, a row is also called an observation.
+- Observation: All of the attributes for something contained in a row of a data table
+ 
+<img width="325" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9fafcb7d-5038-4fdb-8077-d1dcc3274694">
+
+In this case, row 3 is an observation of Willa Stein because we see all of her attributes in this row. 
+
+So now we know spreadsheets let you do lots of things with data. You can store and organize data like we've done in this spreadsheet. But you can go even further and recognize existing data too. Here, I'll show you how. Let's say we want to organize our data by how many siblings each person has. There's a simple way to do that. 
+
+<img width="330" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c87b2b43-c28c-4bf9-9957-e8d547d43f6f">
+
+First, we'll need to select all of our columns with data so that all of it is reorganized together. Then we can go to our data menu. Here we have some options. Let's select sort range. This will let us choose how to organize the column. 
+
+<img width="466" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e49a98f0-0f5e-403f-9674-7e93254a3bd8"> 
+
+Next, we'll choose A to Z, which will organize our numbers in order from smallest to largest. Now, we want to watch out for header row, which is the word siblings, the attribute for this column. 
+
+<img width="279" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8e461593-b236-4212-92ea-93f8bc7095e8">
+
+We'll check this box. This makes sure the word siblings stays in place. Now we're ready to sort. Voila, we just reorganized our data by sorting it from the smallest number to the largest. 
+
+As we go further, you discover lots of other ways to work with data in a spreadsheet, including functions and formulas. Let's finish with a quick example of a formula. You can think of formulas as one way of manipulating data in a spreadsheet. Formulas are like a calculator, but more powerful. 
+
+- Formula: A set of instructions that performs a specific action using the data in a spreadsheet
+
+<img width="428" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/343e805e-83a6-4ac8-b983-66d025168f40">
+<img width="428" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bc8108da-c230-41eb-9adf-b59a5a8ab35a">
+
+To do this, the formula uses cell references for the values it's calculating. Let me show you. Here we go. We'll click in the next cell in the siblings column. Then we'll type an equal sign. All formulas begin with this symbol. Next, we'll type in the cells we want to add together. In this case, we'll type in C2 plus C3 plus C4. 
