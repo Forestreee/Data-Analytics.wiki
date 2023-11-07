@@ -12,11 +12,7 @@ As you're learning, spreadsheets, query languages, and data visualization tools 
 
 ## Mastering spreadsheet basics
 ### Columns and rows and cells
-<img width="604" alt="image" src="https://github.com/Forestreee/Data-
-Analytics/assets/127470270/dd474673-f29c-4f26-913c-3318bd031666">
-
 > Speaking of keeping things in order, columns are organized vertically in a spreadsheet and are ordered by letter. And the rows are organized horizontally and are ordered by number. So when you talk about a specific cell, you name it by combining the column letter and the row number where the cell is located. For example, in this spreadsheet, the word row is in cell D3. 
-
 
 <img width="1027" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/76c8994b-bb4b-447b-b460-762ad9a98800">
 
@@ -106,3 +102,14 @@ Let's get started. We'll open our database and see how SQL can communicate with 
 Magic. Let's add Where to our query to show how that changes what data we get. You can see the data now only shows, movies that are in the action genre. That's it, a basic query in SQL. 
 
 > A data analyst uses a SQL query to retrieve information from a database. They add a WHERE statement to __filter__ the data based on certain conditions.
+
+### [SQL Guide: Getting started](https://www.coursera.org/learn/foundations-data/supplement/simon/sql-guide-getting-started)
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/55cdfaef-1fa4-4442-8905-25421ade453b">
+<img width="529" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9a8f0e44-2fc7-4179-8f3e-1416436bab0e">
+<img width="544" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/737a76a6-d6ff-4237-9c7d-624322da060f">
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5667a28f-9960-49f7-9bf7-69be18afcd64">
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e01d2cad-e7c1-4bd3-b951-389c071d7c1f">
+<img width="543" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6d80664b-0b03-4fd2-a75d-121fc3dbc4ff">
+
+**Key takeaway**
+The most important thing to remember is how to use SELECT, FROM, and WHERE in a query. Queries with multiple fields will become simpler after you practice writing your own SQL queries later in the program.
