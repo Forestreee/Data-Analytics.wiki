@@ -61,3 +61,10 @@ As we go further, you discover lots of other ways to work with data in a spreads
 <img width="428" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bc8108da-c230-41eb-9adf-b59a5a8ab35a">
 
 To do this, the formula uses cell references for the values it's calculating. Let me show you. Here we go. We'll click in the next cell in the siblings column. Then we'll type an equal sign. All formulas begin with this symbol. Next, we'll type in the cells we want to add together. In this case, we'll type in C2 plus C3 plus C4. 
+
+## [Generating a chart from a spreadsheet](https://docs.google.com/spreadsheets/d/1iVmLwzSqX0KJZb_00bdKlKmanghvr8l4QkOywdEYPDc/edit#gid=307720553)
+(click above pdf)
+To make your chart descriptive, you used the Chart Editor' menu and updated the chart title. Going forward, if you continue to collect data, you can use this spreadsheet to do so! The spreadsheet is a natural choice for storing your data, and practice with professional tools will help you develop your skills and continue to refine your data analyst’s toolkit.
+
+my answer: I guess spreadsheet not only helps in a way to clean up the messy data and organize in cells, it also gives charts to visualize them to see it more effectively. The reason I could make this chart by certain cells of the row and columns were because they could be ranged from each numbers and orders of cell, such as A1:A13, B1: B9.
+> A spreadsheet helps you structure data in rows and columns, prepare data for analysis, and create custom data visualizations. To better analyze your data, you clean up your chart to make it more visually appealing and to clarify what data means by making your chart more descriptive. To do that, it’s important to add chart titles and axis titles. Ultimately, this is an essential skill to master because clear, descriptive data visualizations help data analysts be great storytellers.
