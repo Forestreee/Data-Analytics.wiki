@@ -76,3 +76,33 @@ my answer: I guess spreadsheet not only helps in a way to clean up the messy dat
 [Google Sheets Cheat Sheet](https://support.google.com/a/users/answer/9300022)
 
 [Microsoft Excel for Windows Training](https://support.microsoft.com/en-us/office/excel-for-windows-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb)
+
+## Structured Query Language(SQL)
+SQL
+> 
+- Store
+- Organize
+- Analyze
+
+Examples include: MySQL, PostgreSQL, Microsoft SQL Server
+
+But here's the thing, no matter which database you use, SQL basically works for the same in each. 
+<img width="361" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/38ad855f-9147-4b1c-895e-620f34f43f33">
+
+For example, in SQL, queries are universal. We've talked about queries before, but it never hurts to have a refresher. A query is a request for data or information from a database. 
+
+- Query: A request for data or information from a database
+
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/344da49d-db14-4051-863a-4b678afa924d">
+
+(The database shown is BigQuery, which is covered in Course 3 of this certificate.)
+
+Let's get started. We'll open our database and see how SQL can communicate with it to do some simple data task. First, let's select our dataset. We'll use an asterisk to select all of the data from the table. With that simple query, the database calls up the table we need.
+
+<img width="547" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d4abead3-8f2d-4f19-bd4a-1c42a45dcd61">
+
+<img width="544" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d873cc15-c8c4-4221-bf74-ab8371a7d018">
+
+Magic. Let's add Where to our query to show how that changes what data we get. You can see the data now only shows, movies that are in the action genre. That's it, a basic query in SQL. 
+
+> A data analyst uses a SQL query to retrieve information from a database. They add a WHERE statement to __filter__ the data based on certain conditions.
