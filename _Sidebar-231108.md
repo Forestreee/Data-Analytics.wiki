@@ -113,3 +113,29 @@ Magic. Let's add Where to our query to show how that changes what data we get. Y
 
 **Key takeaway**
 The most important thing to remember is how to use SELECT, FROM, and WHERE in a query. Queries with multiple fields will become simpler after you practice writing your own SQL queries later in the program.
+
+### [Endless SQL possibilites](https://www.coursera.org/learn/foundations-data/supplement/hCQCE/endless-sql-possibilities)
+(click above reading link on coursera)
+
+<img width="531" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3de7fac0-eab8-4e1d-91b0-18667358132f">
+
+<img width="517" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e94350f7-8b05-4616-994c-f93fc35c8336">
+
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6c3a40c8-e3ed-4cb3-8544-cecf7bd91cee">
+
+<img width="543" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/38ecc9a9-06f1-4560-b6f8-1678d217fdbc">
+
+<img width="546" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d3061f4-0a2f-4f97-948d-ba50222512fb">
+
+<img width="548" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f134521-16b8-4382-bcc5-f0fb8fd0e6fe">
+
+<img width="547" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6e5ad9cd-15c1-4a68-8cb5-d1e835244034">
+
+With quick access to this kind of data using SQL, you can provide your manager with tons of different insights about employee data, including whether employee salaries across the business are equitable. Fortunately, the query shows only an additional two employees might need a salary adjustment and you share the results with your manager. 
+
+Pulling the data, analyzing it, and implementing a solution might ultimately help improve employee satisfaction and loyalty. That makes SQL a pretty powerful tool. 
+
+
+Resources to learn more
+- [W3Schools SQL Tutorial](https://www.w3schools.com/sql/default.asp): If you would like to explore a detailed tutorial of SQL, this is the perfect place to start. This tutorial includes interactive examples you can edit, test, and recreate. Use it as a reference or complete the whole tutorial to practice using SQL. Click the green Start learning SQL now button or the Next button to begin the tutorial.
+- [SQL Cheat Sheet](https://www.sqltutorial.org/sql-cheat-sheet/): For more advanced learners, go through this handy 3-page resource to gain an overview of additional SQL functions and formulas. By the time you are finished looking through the cheat sheet, you will know a lot more about the various SQL techniques and will be prepared to use it for business analysis and other tasks.
