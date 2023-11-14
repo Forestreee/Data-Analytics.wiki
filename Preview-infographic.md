@@ -22,3 +22,12 @@
 # Capstone
 <img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d3f28615-53d9-4389-b3e9-f588cbe8b382">
 
+# FAQ
+- **What tools or platforms are included in the curriculum?** 
+Spreadsheets, SQL, presentation tools, Tableau, RStudio, and Kaggle.
+
+- **Do I need to take the course in a certain order?** 
+We highly recommend completing the courses in the order presented because the content in each course builds on information from earlier lessons.
+
+- **Will you be teaching R or Python?**
+This program teaches the open-source programming language, R, which is great for foundational data analysis, and offers helpful packages for beginners to apply to their projects. We do not cover Python in the curriculum.
