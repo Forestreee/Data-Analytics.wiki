@@ -1,5 +1,5 @@
 # Google Data Analytics Professional
-# [Prepare Data f or Exploration](https://www.coursera.org/learn/data-preparation/home/module/1)
+# [Prepare Data for Exploration](https://www.coursera.org/learn/data-preparation/home/module/1)
 
 # WEEK2 - Bias, credibility, privacy, ethics, and access
 When data analysts work with data, they always check that the data is unbiased and credible. In this part of the course, you’ll learn how to identify different types of bias in data and how to ensure credibility in your data. You’ll also explore open data and the relationship between and importance of data ethics and data privacy.
