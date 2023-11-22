@@ -230,7 +230,7 @@ Biased outcomes can lead to negative consequences. To avoid them, it's helpful t
 The best way to give consent is probably a conversation between the person providing the data and the person requesting it. But with so much activity happening online these days, consent usually just looks like a terms and conditions checkbox with links to more details. <br>
  Let's face it, not everyone clicks through to read those details. Consent is important because it prevents all populations from being unfairly targeted which is a very big deal for marginalized groups who are often disproportionately misrepresented by biased data.
 
-<img width="457" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9a6a6fc1-7deb-4e80-807f-803be4d4ffd9">
+<img width="457" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9a6a6fc1-7deb-4e80-807f-803be4d4ffd9"> <br>
 > Next, there's currency. Individuals should be aware of financial transactions resulting from the use of their personal data and the scale of these transactions. 
 >> So if your data is helping to fund a company's efforts, you should know what those efforts are all about and be given the opportunity to opt-out. 
 
