@@ -190,23 +190,116 @@ Whether it's an incorrect conclusion leading to one bad business decision, or in
 
 ## Data ethics and privacy
 ### Introduction to data ethics
+<img width="67" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/646492d4-e604-4aef-878f-14f12d86ceee"> <br>
+ What comes to your mind when you think of the word, ethics? For me, it's a set of principles to live by. Most people have a personal code of ethics that helps them navigate the world. <br> 
+When we're young, it could be as simple as never lie, cheat or steal, but as we get older, it's a much broader list of do's and don'ts. <br>
+Our personal ethics evolve and become more rational, giving us a moral compass to use as we face life's questions, challenges, and opportunities. <br>
+When we analyze data, we're also faced with questions, challenges, and opportunities, but we have to rely on more than just our personal code of ethics to address them. 
 
+As we learned earlier, we all have our own personal biases, not to mention subconscious biases that make ethics even more difficult to navigate. <br>
+<img width="107" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/df8bb172-e0ec-4bf6-8ef4-8dbce05ec18c"> <br>
+ As we learned earlier, we all have our own personal biases, not to mention subconscious biases that make ethics even more difficult to navigate. That's why we have data ethics, an important aspect of analytics that we'll explore right here.
+
+<img width="423" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/59346001-46a5-4619-8756-cafda3b9259d"> <br>
+But first, let's go back to the general idea of ethics. While an exact definition is still under discussion in philosophy, one practical view is that ethics refers to well-founded standards of right and wrong that prescribe what humans ought to do, usually in terms of rights, obligations, benefits to society, fairness or specific virtues. 
+
+Just like humans, data has standards to live up to as well. <br>
+<img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d13c0aaf-14e0-4333-b9cd-6e15c46ee8b6"> <br>
+Data ethics refers to well-founded standards of right and wrong that dictate how data is collected, shared, and used. 
+
+Since the ability to collect, share and use data in such large quantities is relatively new, the rules that regulate and govern the process are still evolving. The importance of data privacy has been recognized by governments worldwide and they started creating data protection legislation to help protect people and their data. <br>
+<img width="376" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3c896bc2-efe2-436e-ba86-2d02d46de123"> <br>
+The GDPR of the European Union was created to do just this. While policymakers continue their work, companies like Google have a responsibility to lead the effort and will do so in the same spirit we always have by offering products that make privacy a reality for everyone. The concept of data ethics and issues related to transparency and privacy are part of the process. 
+
+Data ethics tries to get to the root of the accountability companies have in protecting and responsibly using the data they collect. <br> 
+<img width="282" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e7062872-322e-41ef-a2ba-5f85aa606d58"> <br>
+There are lots of different aspects of data ethics but we'll cover six: ownership, transaction transparency, consent, currency, privacy, and openness. 
+
+<img width="431" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3fafb4e7-c620-4867-a813-a19dd839a30d"> <br>
+> First up is ownership. This answers the question who owns data? 
+>> It isn't the organization that invested time and money collecting, storing, processing, and analyzing it. It's individuals who own the raw data they provide, and they have primary control over its usage, how it's processed and how it's shared.
+
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba8c2ba6-8b89-487a-ace4-e365779ad1c6"> <br>
+> Next, we have transaction transparency, which is the idea that all data processing activities and algorithms should be completely explainable and understood by the individual who provides their data. 
+>> This is in response to concerns over data bias, which we discussed earlier, is a type of error that systematically skews results in a certain direction. <br>
+Biased outcomes can lead to negative consequences. To avoid them, it's helpful to provide transparent analysis especially to the people who share their data. This lets people judge whether the outcome is fair and unbiased and allows them to raise potential concerns.
+
+<img width="456" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/de6818c4-620b-4d52-9cd2-7224ce6da94e"> <br>
+> Now let's talk about another aspect of data ethics, consent. This is an individual's right to know explicit details about how and why their data will be used before agreeing to provide it. 
+>> They should know answers to questions like why is the data being collected? How will it be used? How long will it be stored? <br> 
+The best way to give consent is probably a conversation between the person providing the data and the person requesting it. But with so much activity happening online these days, consent usually just looks like a terms and conditions checkbox with links to more details. <br>
+ Let's face it, not everyone clicks through to read those details. Consent is important because it prevents all populations from being unfairly targeted which is a very big deal for marginalized groups who are often disproportionately misrepresented by biased data.
+
+<img width="457" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9a6a6fc1-7deb-4e80-807f-803be4d4ffd9">
+> Next, there's currency. Individuals should be aware of financial transactions resulting from the use of their personal data and the scale of these transactions. 
+>> So if your data is helping to fund a company's efforts, you should know what those efforts are all about and be given the opportunity to opt-out. 
+
+The last two aspects of data ethics, privacy and openness, deserve their own spotlight on this data stage. Coming up, you'll see why.
 
 
 ### Alex: The importance of data ethics
+"Hi, I'm Alex. I'm a research scientist at Google. My team is called the Ethical AI Team. We're a group of folks that really are concerned not only about how AI, the technology operates, but how it interacts with society and how it might help or harm marginalized communities. So when we talk about data ethics, we think about, What is the good and right way of using data? What are going to be ways that are going to be uses of data that are going to be beneficial to people? <br>
+When it comes to data ethics it's not just about minimizing harm, but it's actually this concept of beneficence. <br>
+<img width="429" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/811e018b-e55b-4471-b636-1a2ebe5db697"> <br>
+How do we actually improve the lives of people by using data? When we think about data ethics we're thinking about who's collecting the data? Why are they collecting it? How are they collecting it? And for what purpose? <br>
+Because of the way that organizations have imperatives to make money, or to report to somebody, or provide some analysis, we also have to keep strongly in mind how this is actually going to benefit people at the end of the day. Are the people represented in this data going to be benefited by this? I think that's the thing you never want to lose sight of as a data scientist or a data analyst. <br>
 
-
+<img width="410" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b3140196-c242-4fcb-b208-fc36fabaab88"> <br>
+  I think aspiring data analysts need to keep in mind that a lot of the data that you're going to encounter is data that comes from people. So at the end of the day, data are people. And you want to have a responsibility to those people that are represented in those data. <br>
+  Second, is thinking about how to keep aspects of their data protected and private. We don't want to go through our practice thinking about data instances as something we can just throw on the web. No, there needs to be considerations about how to keep that information and likenesses, like their images, or their voices or their text. How do we keep that private? <br>
+  We also need to think about how we can have mechanisms of giving users and giving consumers more control over their data. It's not going to be sufficient just to say, we collected all this data and trust us with all these data, but we need to ensure that there's actionable ways in which people can consent to giving those data and ways that they can ask for it to be revoked or removed. Data's growing, and at the same time, we need to empower people to have control over their own data. The future is that data is always growing. We haven't seen any kind of evidence that data is actually shrinking. And with the knowledge that data's growing, these issues become more and more piqued and more and more important to think about."
 
 ### Introduction to data
+<img width="283" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e4b84a18-a6db-4957-98ec-4a1afa8e77c4"> <br>
+We've been exploring some important aspects of data ethics, and one of the most personal areas involves privacy. Privacy is personal. We may all define privacy in our own way, and we're all entitled to it. Whether it's family members wanting privacy when using a shared computer, a teenager wanting to share a selfie with only specific people, or a company wanting to keep their customers' credit card info secure, we're all concerned how our data is used and shared.  
 
+<img width="385" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8eabede7-efb7-4acf-92bd-9bd769653e36"> <br>
+> Data privacy is big in today's culture, so let's explore it fully. When talking about data, privacy means preserving a data subject's information and activity any time a data transaction occurs. 
+>> <img width="406" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/db0b6661-5256-4c75-b812-b0d04935630c"> <br>
+  This is sometimes called **information privacy or data protection**. It's all about **access, use, and collection of data**. It also covers a person's **legal right to their data**. This means someone like you or me should have protection from unauthorized access to our private data, **freedom from inappropriate use of our data**, **the right to inspect, update, or correct our data**, **ability to give consent to use our data**, and **legal right to access our data**. <br>
+ For companies, it means putting privacy measures in place to **protect the individuals' data**. Data privacy is important, even if you're not someone who thinks about it on a day-to-day basis. <br>
+ The importance of data privacy has been recognized by governments worldwide, and they've started creating data protection legislation to help protect people and their data. <br>
+ Being able to trust companies with your data is important. It's what makes people want to use a company's product, share their information, and more.  Trust is a really big responsibility that can't be taken lightly.
+
+<img width="349" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d99fae4-6241-48c9-8ef3-87fbddb44e85"> <br>
+ The final aspect involving data ethics is one that's constantly being discussed. The idea of openness, free access, usage, and sharing of data. Cover in next session. 
 
 
 ### Data anonymization
+**What is data anonymization?** <br>
+You have been learning about the importance of privacy in data analytics. Now, it is time to talk about **data anonymization** and what types of data should be anonymized. **Personally identifiable information**, or **PII**, is information that can be used by itself or with other data to track down a person's identity. 
 
+Data anonymization is the process of protecting people's private or sensitive data by eliminating that kind of information. Typically, data anonymization involves blanking, hashing, or masking personal information, often by using fixed-length codes to represent data columns, or hiding data with altered values. 
 
+**Your role in data anonymization** <br>
+Organizations have a responsibility to protect their data and the personal information that data might contain. As a data analyst, you might be expected to understand what data needs to be anonymized, but you generally wouldn't be responsible for the data anonymization itself. A rare exception might be if you work with a copy of the data for testing or development purposes. In this case, you could be required to anonymize the data before you work with it.  
+
+**What types of data should be anonymized?** <br>
+Healthcare and financial data are two of the most sensitive types of data. These industries rely a lot on data anonymization techniques. After all, the stakes are very high. That’s why data in these two industries usually goes through de-identification, which is a process used to wipe data clean of all personally identifying information.
+
+<img width="677" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4eb18e09-40d2-4243-8880-60a2aab0e6b1">
+
+Data anonymization is used in just about every industry. That is why it is so important for data analysts to understand the basics. Here is a list of data that is often anonymized:
+
+- Telephone numbers
+- Names
+- License plates and license numbers
+- Social security numbers
+- IP addresses
+- Medical records
+- Email addresses
+- Photographs
+- Account numbers
+
+For some people, it just makes sense that this type of data should be anonymized. For others, we have to be very specific about what needs to be anonymized. Imagine a world where we all had access to each other’s addresses, account numbers, and other identifiable information. That would invade a lot of people’s privacy and make the world less safe. Data anonymization is one of the ways we can keep data private and secure!
 
 ### Andrew: The ethical use of data
-
+"My name is Andrew. I am a senior developer advocate on the ethical AI research group at Google. As a senior developer advocate, I try and help the larger community build socially responsible AI systems. <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/edb079a1-876a-4847-9822-5f8c6cc7b49f"> <br>
+One consequence of not using this technology responsibly is the possibility of amplifying or reinforcing unfair biases. <br>
+ Now these algorithms, these data sets, are often being used in settings where they are deciding the outcome. Whether it's curating content for an individual or determining whether or not they're eligible for a loan, all these different decision-making processes depend on the algorithms and the data sets that are being used in that context. And so if this were to be handled irresponsibly, then the very outcomes of these systems could potentially harm underrepresented communities, minority groups. There's a lot that the field, the industry, the community, is learning about the responsible use of data and AI. <br>
+So what I try to do is I try to correlate all those different elements, whether it's working with various research groups within Google, working with various product teams at Google, engaging with the larger community. We have to go above and beyond and actually educate those that are striving to build this technology for good but may not necessarily have the resources or the institutional community wisdom to actually carry out their good intentions. <br>
+So the truth of the matter is that AI, data, and any technology that's built around that, there's a lot of great benefits to that. It's improving the lives of many people out there. It's enabling us to do things we couldn't ordinarily do. It's providing us with affordances to think about other things in life. This is all the more reason why it's important that we together, collectively, not just one organization, but the entire community, and even non-technologists, too, everyone needs to be involved. That's the role of, that I play here, is that I try to help AI evolve ethically together, and to do that is contingent on the democratization of the responsible use of AI. 
 
 
 ### Practice Quiz: data ethics and privacy
