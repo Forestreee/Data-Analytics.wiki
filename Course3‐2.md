@@ -170,7 +170,7 @@ Now it's time to pull from what we learned about good data and apply it to today
 <img width="198" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7e310239-ea8d-44a7-81fb-1581214cc966"> <br>
 > The next C is for not current. Bad data sources are out of date and irrelevant. >> Many respected sources refresh their data regularly, giving you confidence that it's the most current info available. For example, you can always trust Data.gov, which is home to the U.S. government's open data.
 
-<img width="213" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f5a33a3-a161-42f4-8e4b-d330804bc609">
+<img width="213" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f5a33a3-a161-42f4-8e4b-d330804bc609"> <br>
 >  The last C is for not cited. If your source hasn't been cited or vetted, it's a no-go.
 
 <img width="188" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a171dadb-2cf1-405b-87a4-5259d90c323a"> <br>
