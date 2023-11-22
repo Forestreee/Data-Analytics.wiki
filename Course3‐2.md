@@ -21,10 +21,10 @@ When data analysts work with data, they always check that the data is unbiased a
 <img width="318" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/afb930ce-76b9-420f-9a80-f814df9846bf"> <br>
 > First, you'll learn how to analyze data for bias and credibility. This is very important because even the most sound data can be skewed or misinterpreted. 
 
-<img width="222" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/63dc1a34-2d97-47d7-9060-b4da11b617f3">
+<img width="222" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/63dc1a34-2d97-47d7-9060-b4da11b617f3"> <br>
 > Then we'll learn about the importance of being good and bad. Yep, just like when we were kids. But in this case, we'll be exploring good data sources and learning how to steer clear of their nemesis, bad data. 
 
-<img width="282" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/64efb410-2c13-4be8-9f87-89d3817b3ee3">
+<img width="282" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/64efb410-2c13-4be8-9f87-89d3817b3ee3"> <br>
 > After that, we'll learn more about the world of data ethics, privacy and access. As more and more data becomes available, and the algorithms we create to use this data become more complex and sophisticated, new issues keep popping up. 
 
 We need to ask questions like, who owns all this data? How much control do we have over the privacy of data? Can we use and reuse data however we want to? As a data analyst, it's important to understand data ethics and privacy because in your work, you'll make a lot of judgment calls on the correct use and application of data. 
