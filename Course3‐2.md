@@ -15,3 +15,49 @@ When data analysts work with data, they always check that the data is unbiased a
 * Demonstrate an awareness of the accessibility issues associated with open data.
 
 ## Unbiased and objective data
+
+### Ensuring data integrity
+
+### Bias: From questions to conclusions
+
+### Biased and unbiased data
+
+### Discussion Prompt: Accounting for bias
+
+### Understanding bias in data
+
+### Practice Quiz: unbiased and objective data
+
+## Explore data credibility
+### Identifying good data sources
+
+### What is "bad" data?
+
+### Practice Quiz: data credibility
+
+## Data ethics and privacy
+### Introduction to data ethics
+
+### Alex: The importance of data ethics
+
+### Introduction to data
+
+### Data anonymization
+
+### Andrew: The ethical use of data
+
+### Practice Quiz: data ethics and privacy
+
+## Understanding open data
+### Features of open data
+
+### The open-data debate
+
+### Andrew: Steps for ethical data use
+
+### Sites and resources for open data
+
+### Hands-On Activity: Kaggle datasets
+
+### Practice quiz: open data
+
