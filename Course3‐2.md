@@ -109,7 +109,10 @@ But the good news is, once you know a few, you'll find yourself constantly on gu
 
 ### Practice Quiz: unbiased and objective data
 
-
+<img width="590" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/10a5b17e-0f41-4159-9613-bf81bc98a682"> <br>
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5c339990-dc59-4518-b561-effa6f0f4356"> <br>
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/78a7b5cc-5fca-46f1-84c9-a461b80642fc"> <br>
+<img width="441" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/12926923-e3a4-44a2-a1c9-38185fc29a98"> <br>
 
 ## Explore data credibility
 ### Identifying good data sources
