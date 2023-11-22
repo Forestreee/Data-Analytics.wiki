@@ -303,9 +303,49 @@ So the truth of the matter is that AI, data, and any technology that's built aro
 
 
 ### Practice Quiz: data ethics and privacy
+<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/330d0a41-b262-446e-9370-e30e5336280d"> <br>
+
+<img width="559" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a213cf94-6f97-4eae-9922-8f5748574e27"> <br>
+
+<img width="598" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c72c3f6-5dff-4963-a108-ec3ceba4db25">
+
 
 ## Understanding open data
 ### Features of open data
+There's just something so liberating about being able to find information on any subject at all on the Internet. Can't remember the 3rd line of your favorite childhood song, curious who had the most home runs in 1986, want to teach yourself sign language? Just pop open your laptop, type up some text and poof, you have what you need. <br>
+Many groups think we should also have this level of access to data. There's even a global movement that believes the openness of data can transform society and how decisions are made. So far, we've talked a lot about the power of data and the importance of data ethics concerns including ownership, transaction transparency, consent, currency, and privacy. 
+
+<img width="267" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/958919ee-1237-4be4-a90d-978220793e7b"> <br>
+So far, we've talked a lot about the power of data and the importance of data ethics concerns including ownership, transaction transparency, consent, currency, and privacy.
+
+<img width="271" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0313b4af-977b-4a87-9c99-b587262c0085"> <br>
+Now, let's talk about openness. <br>
+<img width="351" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0e148a9a-75b7-4df0-ae78-edece881a583"> <br>
+ When referring to data, openness refers to free access, usage and sharing of data. Sometimes we refer to this as open data, but it doesn't mean we ignore the other aspects of data ethics we covered. We should still be transparent, respect privacy, and make sure we have consent for data that's owned by others. **This just means we can access, use, and share that data if it meets these high standards.** 
+
+<img width="108" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6e3abca7-7842-48c9-9e42-ed88b0f8805f"> <br>
+> For example, there are standards around availability and access. Open data must be available as a whole, preferably by downloading over the Internet in a convenient and modifiable form. 
+>> The website data.gov is a great example. You can download science and research data for a wide range of industries in simple file formats like a spreadsheet. 
+
+<img width="123" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eb003536-797b-4118-9403-c2990e1cab92"> <br>
+> Another standard surrounds reuse and redistribution. Open data must be provided under terms that allow reuse and redistribution including the ability to use it with other datasets.
+
+<img width="123" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/de9157ad-902b-4c6c-9620-05cf1604f83b"> <br>
+> And the last area is universal participation. Everyone must be able to use, reuse, and redistribute the data. There shouldn't be any discrimination against fields, persons, or groups. No one can place restrictions on the data like making it only available for use in a specific industry. 
+
+Now let's talk a little more about why open data is such a great thing and how it can help you as a data analyst. One of the biggest benefits of open data is that credible databases can be used more widely. <br>
+More importantly, all of that good data can be leveraged, shared, and combined with other data. Just imagine the impact that would have on scientific collaboration, research advances, analytical capacity, and decision-making. 
+> For example, in human health, openness allows us to access and combine diverse data to detect diseases earlier and earlier. In government, you can help hold leaders accountable and provide better access to community services. The possibilities and benefits are almost endless. 
+
+But of course, every big idea has its challenges. A whole lot of resources are needed to make the technological shift to open data. Interoperability is key to open data's success. <br>
+<img width="347" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/deaea4ae-c0c3-40a0-93fd-954b2db654c2"> <br>
+Interoperability is the ability of data systems and services to openly connect and share data.
+> For example, data interoperability is important for health care information systems where multiple organizations such as hospitals, clinics, pharmacies, and laboratories need to access and share data to ensure patients get the care that they need. This is why your doctor is able to send your prescription directly to your pharmacy to fill. They have compatible databases that allow them to share information. <br>
+ But this kind of interoperability requires a lot of cooperation. While there is serious potential in the open, timely, fair, and simple sharing of data, its future will depend on how effectively larger challenges are addressed. 
+
+As a data analyst, I say the sooner the better. Speaking of which, we're going to talk more about open data and see its use in action next. 
+
+
 
 
 
