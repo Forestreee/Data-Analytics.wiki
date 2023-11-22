@@ -108,7 +108,6 @@ The four types of data bias we covered, sampling bias, observer bias, interpreta
 But the good news is, once you know a few, you'll find yourself constantly on guard for bias in any form. It's also important to remember, that no matter what kind of data you use, all of it needs to be inspected for accuracy, and trustworthiness. 
 
 ### Practice Quiz: unbiased and objective data
-
 <img width="590" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/10a5b17e-0f41-4159-9613-bf81bc98a682"> <br>
 <img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5c339990-dc59-4518-b561-effa6f0f4356"> <br>
 <img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/78a7b5cc-5fca-46f1-84c9-a461b80642fc"> <br>
@@ -183,9 +182,10 @@ Whether it's an incorrect conclusion leading to one bad business decision, or in
 <img width="429" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0835eece-15a4-4584-91be-0af4ce5044da"> <br>
  For good data, stick with vetted public data sets, academic papers, financial data and governmental agency data. And with that, we've come to the end of our adventure with bias and credibility. 
 
-
 ### Practice Quiz: data credibility
-
+<img width="519" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d087fee5-7ef1-43c5-b744-24ed8d5ca61d"> <br>
+<img width="551" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e6b292e9-448d-4454-9a6f-23db9cb623d0"> <br>
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6150619a-a893-4fa9-a043-1070177564c1">
 
 
 ## Data ethics and privacy
