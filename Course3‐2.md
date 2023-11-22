@@ -116,11 +116,72 @@ But the good news is, once you know a few, you'll find yourself constantly on gu
 
 ## Explore data credibility
 ### Identifying good data sources
+Hey, what's good!? No, really, I want to know: What is good? Let me put it this way. If I asked you to name a good song, I might not like it. That's because good is subjective. What I think is good and what you think is good might be different.
 
+So what about good data sources? Are those subjective, too? In some ways they are, but luckily, there's some best practices to follow that'll help you measure the reliability of data sets before you use them. 
 
+ I think we can all agree that we all want good data. The more high quality data we have, the more confidence we can have in our decisions. Let's learn how we can go about finding and identifying good data sources. First things first, we need to learn how to identify them. A process I like to call ROCCC, R-O-C-C-C. <br>
+<img width="118" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f142f262-0fd6-4810-9c8f-ac8210c7a2ac"> <br>
+Okay. I just made that up, but I think acronyms are a really great way to help new information to stick in the brain.
+
+<img width="190" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/55562a84-6ad9-4f2a-a787-7dc8ef20379c"> <br>
+> Kicking things off is R for reliable. 
+>> Like a good friend, good data sources are reliable. With this data you can trust that you're getting accurate, complete and unbiased information that's been vetted and proven fit for use. 
+
+> Okay. Onto O. O is for original. 
+>> There's a good chance you'll discover data through a second or third-party source. To make sure you're dealing with good data, be sure to validate it with the original source. 
+
+> Time for the first C. C is for comprehensive. The best data sources contain all critical information needed to answer the question or find the solution. 
+>> Think about it like this. You wouldn't want to work for a company just because you found one great online review about it. You'd research every aspect of the organization to make sure it was the right fit. It's important to do the same for your data analysis. 
+
+> The next C is for current. The usefulness of data decreases as time passes. 
+>> If you wanted to invite all current clients to a business event, you wouldn't use a 10-year-old client list. The same goes for data. The best data sources are current and relevant to the task at hand. 
+
+> The last C is for cited. If you've ever told a friend where you heard that a new movie sequel was in the works, you've cited a source. 
+>> Citing makes the information you're providing more credible. When you're choosing a data source, think about three things. Who created the data set? Is it part of a credible organization? When was the data last refreshed? 
+
+If you have original data from a reliable organization and it's comprehensive, current, and cited, it ROCCCs!
+
+There's lots of places that are known for having good data. Your best bet is to go with the vetted public data sets, academic papers, financial data, and governmental agency data. Now that you know how to spot the good data, which ROCCCs, you're ready to learn about the mountain of bad data and how to avoid it. 
 
 ### What is "bad" data?
+<img width="201" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ff442902-770e-42b2-81d0-111209d1968f"> <br>
+We learned how to identify and find good data sources. A process I ended up coining ROCCC. We found that if the data set is reliable, original, comprehensive, current and cited, it ROCCCs (or more seriously: it's good). Hopefully this is refreshing your memory. 
 
+<img width="294" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a3121ab0-962b-4097-b256-89a022ecd7bb"> <br>
+<img width="202" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/060fc4dc-3ab5-45ee-968e-9e14ff451c6b"> <br>
+Now it's time to pull from what we learned about good data and apply it to today's lesson: bad data sources that don't ROCCC. They're not reliable, original, comprehensive, current or cited. Even worse, they could be flat-out wrong or filled with human error. 
+
+<img width="125" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9c175727-e4f2-4bd9-a220-52d0eb1d4a18"> <br>
+>  We'll start again with R. R is for not reliable. Bad data can't be trusted because it's inaccurate, incomplete, or biased. 
+>> This could be data that has sample selection bias because it doesn't reflect the overall population. <br>
+ Or it could be data visualizations and graphs that are just misleading. Check out these 2 bar graphs, for example. <br>
+<img width="460" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/78fd11db-ae2c-42f5-92a3-9f5569b24a89"> <br>
+ The one on the left uses a y-axis starting point of 3.14%. And the one on the right uses 0. This makes it seem like interest rates have skyrocketed over a four year period when they've actually remained pretty flat. 
+
+<img width="107" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a4ffeece-1e40-453c-9338-c3ed4eb9f418"> <br>
+> Okay, onto O. O is for not original. 
+>> If you can't locate the original data source and you're just relying on second or third party information, that can signal you may need to be extra careful in understanding your data.
+
+<img width="187" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e889a190-3221-4566-89bd-ccdf043b6aab"> <br>
+> Now, C is for not comprehensive. 
+>> Bad data sources are missing important information needed to answer the question or find the solution. What's worse, they may contain human error, too.
+
+<img width="198" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7e310239-ea8d-44a7-81fb-1581214cc966"> <br>
+> The next C is for not current. Bad data sources are out of date and irrelevant. >> Many respected sources refresh their data regularly, giving you confidence that it's the most current info available. For example, you can always trust Data.gov, which is home to the U.S. government's open data.
+
+<img width="213" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f5a33a3-a161-42f4-8e4b-d330804bc609">
+>  The last C is for not cited. If your source hasn't been cited or vetted, it's a no-go.
+
+<img width="188" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a171dadb-2cf1-405b-87a4-5259d90c323a"> <br>
+<img width="50" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3a8cbe9c-affc-4f3a-a760-20f15d8fc9ee"> <br>
+So to sum up, good data should be original data from a reliable organization, comprehensive, current, and cited. It should ROCCC! 
+
+ If you need a great reliable data source, check out the U.S. Census Bureau, which regularly updates their information. It's important for data analysts to understand and keep an eye out for bad data because it can have serious and lasting impacts. 
+
+Whether it's an incorrect conclusion leading to one bad business decision, or inaccurate information causing processes to fail and putting populations at risk, every good solution is found by avoiding bad data. <br>
+<img width="429" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0835eece-15a4-4584-91be-0af4ce5044da"> <br>
+ For good data, stick with vetted public data sets, academic papers, financial data and governmental agency data. And with that, we've come to the end of our adventure with bias and credibility. 
 
 
 ### Practice Quiz: data credibility
