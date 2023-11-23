@@ -212,8 +212,53 @@ When working on analytics projects, you won’t always have all the necessary or
 
 ## Managing data with metadata
 ### Exploring metadata
+Now that you understand the different ways to organize data in a database, let's talk about how you can describe that data. 
 
+We'll start exploring metadata, which is a very important aspect of database management. Metadata is an abstract concept, though. Let's kick things off with a simple, everyday example. <br>
+Did you know that every time a photo is taken with a smartphone, data is automatically collected and stored within that photo? 
+<img width="319" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ee886a4d-f0fc-4f98-a2ce-f5b1b1c592bc"> 
+<br>  Take a look. Here's a cute shot of my friend's dogs, Rudy and Matilda.
+<img width="303" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5b6efaa3-dea0-463f-bca6-0f9d71979340"> <br>
+Choose any photo on your computer.  On your photo, right-click on "Get Info" or "Properties." <br>
+<img width="384" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19be85d3-9982-4a22-9a79-444881b8f140"> <br>
+This will give you the photo's metadata, which may tell you the type of file it is; the date and time it was taken; the geolocation, or where it was taken; what kind of device was used to take the photo; and much more.
 
+Pretty amazing, right? Here's another example. <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a465c0d8-58ca-426a-b040-0e507e55bf47"> <br>
+<img width="407" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/183fe615-9905-4e1f-8884-7ca2d49e2b9c"> <br>
+Every time you send or receive an email, metadata is sent right along with that message. You can find it by clicking on "Show Original" or "View Message Details." <br>
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9db8f921-afb8-42a2-b448-2b76566507f9"> <br>
+An email message's metadata includes its subject, who it's from, who it's to, and the date and time it was sent. The metadata even knows how quickly it was delivered after the sender pressed, "Send." 
+
+<img width="146" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f2308552-86cc-4ad8-9c9e-3bb2ebb4562a"> <br>
+Metadata is information that's used to describe the data that's contained in something, like a photo or an email. Keep in mind that metadata is not the data itself. Instead, it's data about the data. 
+
+<img width="435" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f0e1ddd2-cb3a-4471-920b-f4e1503b23fd"> <br>
+In data analytics, metadata helps data analysts interpret the contents of the data within a database. That's why metadata is so important when working with databases. It tells an analyst what the data is all about. That makes it possible to put the data to work solving problems and making data-driven decisions.
+
+<img width="361" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5ea65645-8386-4010-91ac-d67833c50a0e"> <br>
+As a data analyst, there are three common types of metadata that you'll come across: descriptive, structural, and administrative. 
+
+<img width="418" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4587ef87-a796-4f01-a419-0dfb5a8a1378"> <br>
+Descriptive metadata is metadata that describes a piece of data and can be used to identify it at a later point in time. For instance, the descriptive metadata of a book in a library would include the code you see on its spine, known as a unique International Standard Book Number, also called the ISBN. It would also include the book's author and title. 
+
+<img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8116dd5c-011b-402f-8f0c-2fcb2b5566f5"> <br>
+Next is structural metadata, which is metadata that indicates how a piece of data is organized and whether it's part of one or more than one data collection. 
+
+Let's head back to the library. <br>
+<img width="181" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdf9b741-bef9-4a36-b32c-bae5a6d77317"> <br>
+An example of structural data would be how the pages of a book are put together to create different chapters. 
+
+It's important to note that structural metadata also keeps track of the relationship between two things. For example, it can show us that the digital document of a book manuscript was actually the original version of a now printed book. Finally, we have administrative metadata. 
+
+<img width="390" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1bd50244-7235-4fc8-bc0e-d03eb57c670e"> <br>
+Administrative metadata is metadata that indicates the technical source of a digital asset. <br>
+<img width="370" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5042038d-6521-4c14-b325-e46cc78d742b"> <br>
+When we looked at the metadata inside the photo, that was administrative metadata. It shows you the type of file it was, the date and time it was taken, and much more. 
+
+Here's one final thought to help you understand metadata. If you're on your way to the library to pick out a book, you could research a book's title, author, length, and number of chapters. That's all metadata, and it can tell you a lot about the book, but you have to actually read the book to know what it's all about. 
+
+Likewise, you can read about data analytics, but you have to take this course to earn the Google Data Analytics certificate. Keep moving forward to gain that new perspective.
 
 
 ### Metadata is as important as the data itself
