@@ -159,7 +159,7 @@ The company has been collecting data about its sales—but not a lot. The availa
 **Download the data** <br>
 You can download the data to follow along with this reading. To use the template for the sales data, click the link below and select “Use Template.” 
 
-Link to template: [Ice Cream Sales](https://docs.google.com/spreadsheets/d/1NgiKb8wCnJbUTuUkDUiNRpx9NhwncEmoKuPvgfYfOIY/template/preview?resourcekey=0-X3e7NzehG2Y74MIBhOaqeQ#gid=653912415)
+Link to template: [Ice Cream Sales](https://docs.google.com/spreadsheets/d/1OA466-eLmDvnik5nOSuf8L7DJaH69NAD7aZvFHVIF6M/edit?resourcekey=0-LTncKa9MTRPSmCp4xaiucg#gid=146348375)
 
 
 **Inspect the data**
