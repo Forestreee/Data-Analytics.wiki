@@ -411,13 +411,82 @@ One of the benefits of metadata was figuring out where we had sources that may o
 
 
 ### Practice Quiz: metadata
+<img width="564" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/61da9abc-d882-45ae-a0f3-ad1e87909dfb"> <br>
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/96e62656-ba19-4c8c-a3e4-5afb977a4327"> <br>
+<img width="564" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dbfd080d-d72f-4a56-80c5-10c6f888f258"> <br>
+<img width="562" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/83b778aa-7c7f-4eb3-88cc-b214ee8fcb52">
 
 
 ## Accessing different data
 ### Working with more data sources
+we'll discuss the different places data analysts go to connect with data. There's all kinds of data out there and it's important to know how to access it. 
+
+<img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc289a8b-799b-4998-90f8-cb387a86ab4a"> <br>
+Earlier, you learn that there are two basic types of data used by data analysts: internal and external. Internal data is data that lives within a company's own systems. It's typically also generated from within the company. You may also hear internal data described as primary data. 
+
+<img width="354" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0cd0eef0-5cab-41ba-8db1-b89840e72f8a"> <br>
+External data is data that lives and is generated outside an organization. It can come from a variety of places, including other businesses, government sources, the media, professional associations, schools, and more. External data is sometimes called secondary data. <br>
+
+Gathering internal data can be complicated. Depending on your data analytics project, you might need data from lots of different sources and departments, including sales, marketing, customer relationship management, finance, human resources, and even data archives. 
+
+But the effort is worth it. Internal data has plenty of advantages for a business. It provides information that's relevant to problems you're trying to solve, and it's free to access because the company already owns it. <br>
+With internal data, analysts can work on all data projects without ever looking beyond their own walls. But sometimes internal data doesn't give you the full picture. <br>
+ In those cases, data analysts can turn to external data and apply that information to their analysis. For instance, as healthcare analysts, we often partner with other healthcare organizations or nonprofits and use their data to create deeper analyses and add some more industry-level perspective.
+
+ Earlier, you learned that openness has created a lot of data for analysts to use, largely through open data initiatives. <br>
+<img width="344" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2e8bc54c-4a44-4b13-9802-03dd4eae09e6"> <br>
+ As a reminder, openness or open data refers to the free access, usage and sharing of data. 
+> <img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a46eac13-5a47-4f80-96aa-77c5b068ffb9"> <br>
+<img width="438" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/be33fa0d-5e5d-42e7-a221-147f67bdc798"> <br>
+ For example, the United States government makes hundreds of thousands of data sets available to the public on Data.gov. These data sets contain information on weather patterns, educational progress, crime rates, transportation, and much more. There are lots of reasons for these open data initiatives. <br>
+One is to make government activities more transparent, like letting the public see where money is spent. It also helps educate citizens about voting and local issues. <br>
+Open data also improves public service by giving people ways to be a part of public planning or provide feedback to the government. <br>
+Finally, open data leads to innovation and economic growth by helping people and companies better understand their markets.
+
+Google actually hosts lots of public databases with information on science, transportation, economics, climate, and more. <br>
+As an example, a bike sharing company could use traffic data from within our public transportation database to see where the roads are busiest, then choose those locations for their bikes in order to reduce cars on the road and give people another transportation option. 
+
+Now you're familiar with internal and external data and how you can access both. Coming up, we'll learn how to import all the data you collect from different sources into a spreadsheet.
 
 
 ### From external source to a spreadsheet
+
+When you work with spreadsheets, there are a few different ways to import data. This reading covers how you can import data from external sources, specifically: <br>
+- Other spreadsheets
+- CSV files
+- HTML tables (in web pages) 
+
+**Importing data from other spreadsheets**
+In a lot of cases, you might have an existing spreadsheet open and need to add additional data from another spreadsheet. 
+
+**Google Sheets**
+In Google Sheets, you can use the IMPORTRANGE function. It enables you to specify a range of cells in the other spreadsheet to duplicate in the spreadsheet you are working in. You must allow access to the spreadsheet containing the data the first time you import the data.
+
+_**The URL shown below is for syntax purposes only. Don't enter it in your own spreadsheet. Replace it with a URL to a spreadsheet you have created so you can control access to it by clicking the Allow access button.**_
+
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1c1396b6-c574-4437-839d-2b18e11109b3"> <br>
+
+Refer to the Google Help Center's [IMPORTRANGE](https://support.google.com/docs/answer/3093340?hl=en&ref_topic=9199554)
+ page for more information about the syntax. There is also an example of its use later in the program in [Advanced functions for speedy data cleaning](https://www.coursera.org/learn/process-data/supplement/PLnRS/advanced-functions-for-speedy-data-cleaning).
+
+
+**Microsoft Excel**
+To import data from another spreadsheet, do the following:  
+
+**Step 1**: Select **Data** from the main menu. <br>
+**Step 2**: Click **Get Data**, and then select **From File** within the toolbar. In the drop down, choose **From Excel Workbook** <br>
+**Step 3**: Browse for and select the spreadsheet file and then click **Import**. <br>
+**Step 4**: In the Navigator, select which worksheet to import. <br>
+**Step 5**: Click **Load** to import all the data in the worksheet; or click **Transform Data** to open the Power Query Editor to adjust the columns and rows of data you want to import. <br> 
+**Step 6**: If you clicked Transform Data, click **Close & Load** and then select one of the two options: <br>
+- **Close & Load** - import the data to a new worksheet
+- **Close & Load to**... - import the data to an existing worksheet <br>
+If these directions do not work for the version of Excel that you have. Visit this free online training center, [Microsoft Excel for Windows Training](https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb), you will find everything you need to know, all in one place. <br>
+If you are using Numbers, search the [Numbers User Guide](https://support.apple.com/guide/numbers/welcome/mac) for directions.
+
+
+
+
 
 
 ### Importing data from spreadsheets and databases
