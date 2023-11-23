@@ -262,15 +262,152 @@ Likewise, you can read about data analytics, but you have to take this course to
 
 
 ### Metadata is as important as the data itself
+Data analytics, by design, is a field that thrives on collecting and organizing data. In this reading, you are going to learn about how to analyze and thoroughly understand every aspect of your data.
+
+<img width="270" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ec1dba1b-0633-4034-a16e-5a44741006cc">
+
+Take a look at any data you find. What is it? Where did it come from? Is it useful? How do you know? This is where metadata comes in to provide a deeper understanding of the data. To put it simply, **metadata** is data about data. In database management, it provides information about other data and helps data analysts interpret the contents of the data within a database.
+
+Regardless of whether you are working with a large or small quantity of data, metadata is the mark of a knowledgeable analytics team, helping to communicate about data across the business and making it easier to reuse data. In essence, metadata tells the who, what, when, where, which, how, and why of data.
+
+
+**Elements of metadata** <br>
+Before looking at metadata examples, it is important to understand what type of information metadata typically provides.
+
+_**Title and description**_ <br>
+What is the name of the file or website you are examining? What type of content does it contain?
+
+_**Tags and categories**_ <br>
+What is the general overview of the data that you have? Is the data indexed or described in a specific way? 
+
+_**Who created it and when**_ <br>
+Where did the data come from, and when was it created? Is it recent, or has it existed for a long time?
+
+_**Who last modified it and when**_ <br>
+Were any changes made to the data?  If yes, were the modifications recent?
+
+_**Who can access or update it**_ <br>
+Is this dataset public? Are special permissions needed to customize or modify the dataset?
+
+
+**Examples of metadata** <br>
+In today’s digital world, metadata is everywhere, and it is becoming a more common practice to provide metadata on a lot of media and information you interact with. Here are some real-world examples of where to find metadata:
+
+**Photos** <br>
+Whenever a photo is captured with a camera, metadata such as camera filename, date, time, and geolocation are gathered and saved with it.
+
+**Emails** <br>
+When an email is sent or received, there is lots of visible metadata such as subject line, the sender, the recipient and date and time sent. There is also hidden metadata that includes server names, IP addresses, HTML format, and software details.
+
+**Spreadsheets and documents** <br>
+Spreadsheets and documents are already filled with a considerable amount of data so it is no surprise that metadata would also accompany them. Titles, author, creation date, number of pages, user comments as well as names of tabs, tables, and columns are all metadata that one can find in spreadsheets and documents. 
+
+**Websites** <br>
+Every web page has a number of standard metadata fields, such as tags and categories, site creator’s name, web page title and description, time of creation and any iconography. 
+
+**Digital files** <br>
+Usually, if you right click on any computer file, you will see its metadata. This could consist of file name, file size, date of creation and modification, and type of file. 
+
+**Books** <br>
+Metadata is not only digital. Every book has a number of standard metadata on the covers and inside that will inform you of its title, author’s name, a table of contents, publisher information, copyright description, index, and a brief description of the book’s contents.
+
+
+**Data as you know it** <br>
+Knowing the content and context of your data, as well as how it is structured, is very valuable in your career as a data analyst. When analyzing data, it is important to always understand the full picture. It is not just about the data you are viewing, but how that data comes together. Metadata ensures that you are able to find, use, preserve, and reuse data in the future. Remember, it will be your responsibility to manage and make use of data in its entirety; metadata is as important as the data itself.
 
 
 ### Using metadata as an analyst
+Now that you know what metadata is, it's time to explore why data analysts use it. You already know that data needs to be identified and described before it can help you solve a problem or make an effective business decision. 
+
+Putting data into context is probably the most valuable thing that metadata does, but there are still many more benefits of using metadata. Here's one. <br>
+<img width="341" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d50075e4-1e41-403a-9bf8-704fecc68a9e"> <br>
+Metadata creates a single source of truth by keeping things consistent and uniform. We data analysts love consistency. We always aim for this kind of uniformity in our data and our databases. After all, data that's uniform can be organized, classified, stored, accessed, and used effectively. Plus, when a database is consistent, it's so much easier to discover relationships between the data inside it and the data elsewhere.
+
+<img width="392" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/87afba8b-35d9-4568-abbe-b92aa824eee2"> <br>
+Metadata also makes data more reliable by making sure it's accurate, precise, relevant, and timely. This also makes it easier for data analysts to identify the root causes of any problems that might pop up. The bottom line is, when the data we work with is high quality, it makes things easier and improves our results. 
+
+<img width="389" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6f88dd5b-8599-45da-a6a0-e967eccb0e09"> <br> 
+One of the ways data analysts make sure their data is consistent and reliable is by using something called a metadata repository. A metadata repository is a database specifically created to store metadata. <br>
+Metadata repositories can be stored in a physical location, or they can be virtual, like data that exists in the cloud. These repositories describe where metadata came from, keep it in an accessible form so it can be used quickly and easily, and keep it in a common structure for everyone who may need to use it. 
+
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f4fa59e7-37dd-462b-a2bb-af7308725938"> <br>
+Metadata repositories make it easier and faster to bring together multiple sources for data analysis.  <br>
+<img width="400" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4638c206-f3a3-44e2-8907-9fb491ef60ff"> <br>
+They do this by describing the state and location of the metadata, the structure of the tables inside, and how data flows through the repository. They even keep track of who accesses the metadata and when.
+
+Here's a real-world example. As a healthcare analyst at Google, I use second and third-party data. As you learned, second-party data is data that's collected by a group directly from its audience and then sold. <br>
+Third-party data comes from outside sources, which are not the original collectors of that data. They get it from websites or programs that pull the data from the various platforms where it was originally generated. It's a bit complex, but the main thing to remember is that third party data doesn't come from inside your own business.
+
+ If my team needs to work with data that wasn't created at Google, that means we sometimes don't know very much about its quality and credibility, but we need to be certain that our data can be trusted and was collected responsibly. After all, if the data is unreliable, our results can be unreliable too. That's why understanding the metadata of the external database is so important. It lets us confirm that the data is clean, accurate, relevant, and timely. This is particularly important if the data comes from another organization. <br>
+One other important step when working with external data is confirming that we're allowed to use it. We'll often reach out to the owner to make sure we can access or purchase it. 
+
+To sum up, metadata repositories are useful for all these reasons. Plus, they help ensure that my team is pulling the right content for the particular project and using it appropriately. We can confirm this because the metadata clearly describes how and when the data was collected, how it's organized, and much more. 
+
+ Soon you'll learn even more about using metadata in data analytics, and if you're finding metadata particularly fascinating, you'll discover some really exciting career choices that focus on metadata. Stay tuned.
+
+<img width="852" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3a9324f3-97f9-4e9c-a5e4-3365960f7e83"> <br>
+<img width="847" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7fbab9cf-f435-4beb-8928-898918de1774">
 
 
 ### Metadata management
+Metadata and metadata repositories are very powerful tools in the data analyst toolbox. As we discussed previously, data analysts use them to create a single source of truth, keep data consistent and uniform, and ensure that the data we work with is accurate, precise, relevant, and timely. These tools also make it easier to access and use data by standardizing our processes.
+
+We'll explore more components of metadata and learn how metadata analysts work to keep things organized. <br>
+We know that the amount of data out there continues to grow, but lots of businesses just aren't using their data. Sometimes, they don't know what they have, sometimes they can't find it or sometimes a business just doesn't trust it. <br>
+Especially in bigger companies, data can span numerous different processes and systems. And pulling together data from so many places can be a big challenge. 
+
+
+<img width="92" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aa44a57a-d714-4dab-ae0d-8394e6181098"> <br>
+<img width="190" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1d1475e-91e1-4f32-b88b-1fd5b652bddb"> <br>
+<img width="167" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c2910bf-f093-4741-b411-8497691d8e5c"> <br>
+For example, let's say a company starts out with a traditional data storage system in its offices. <br>
+
+<img width="185" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a62efe13-5c8c-4245-baf8-4a0b6cd524dd"> <br>
+But then, as the amount of data it owns continues to expand, cloud storage is needed too. <br>
+
+<img width="256" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c3daf76d-fe86-4ba3-94e0-98043c92b3e6"> <br>
+Plus, this company could also be accessing and using second or third party data from a partner organization. <br>
+Each of these systems has its own rules and requirements, so each organizes the data in a completely different way, adding even more complexity. It's no wonder so many organizations struggle to find the right data at the right moment. 
+
+<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2fb852cd-09bb-4921-8ef5-d291820135c6"> <br>  
+On the other hand, metadata is stored in a single, central location and it gives the company standardized information about all of its data. 
+> This is done in two ways. <br>
+>> <img width="250" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/287f3d5b-269f-46fd-aa23-f950d548dafd"> <br>
+First, metadata includes information about where each system is located and where the data sets are located within those systems. <br>
+Second, the metadata describes how all of the data is connected between the various systems. 
+
+Another important aspect of metadata is something called data governance. <br>
+<img width="391" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8ac0588b-31b1-4943-83d7-55fecbdd9e3d"> <br>
+ Another important aspect of metadata is something called data governance. <br>
+Data governance is a process to ensure the formal management of a company’s data assets. This gives an organization better control of their data and helps a company manage issues related to data security and privacy, integrity, usability, and internal and external data flows. <br>
+ It's important to note that data governance is about more than just standardizing terminology and procedures. It's about the roles and responsibilities of the people who work with the metadata every day.
+
+<img width="313" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9f5ee834-ff02-4895-9c8d-ce04500be190"> <br>
+<img width="217" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fd9bd7a0-39dd-4f81-9a73-c0d2d06f323a">
+These are metadata specialists, and they organize and maintain company data, ensuring that it's of the highest possible quality. These people create basic metadata identification and discovery information, describe the way different data sets work together, and explain the many different types of data resources. 
+
+<img width="389" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8fc4514d-23ed-4b65-a677-47685b664302"> <br>
+Metadata specialists also create very important standards that everyone follows and the models used to organize the data. <br>
+There's one thing they all have in common. Whether they work at a tech company, a nonprofit association, or a financial institution, metadata analysts are great team players. 
+<img width="226" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56312aad-69b9-49e9-9a8f-b82e7e6cb2c0"> <br>
+They're passionate about making data accessible by sharing with colleagues and other stakeholders. 
+
+ If you're looking for a role that encourages you to explore all the data that the digital world has to offer, following the path to becoming a metadata analyst may be the right choice for you. <br>
+But either way, businesses of all kinds face market trends and competition, and they need to understand why one process works while another doesn't. Data analytics allows them to answer key questions and keep improving.
 
 
 ### Megan: Fun with metadata
+"My name is Megan, and I am an agency measurement lead here at Google. Basically, I help to demystify measurement and analytics for advertising agencies. So people that are tasked with executing media plans for advertisers but also people that are interested in measuring the impact that media is having for their clients. So I've been doing this for about 17 years now and have seen a lot of evolution in the space from data availability, from different modeling techniques becoming more advanced but also more accessible, and it's just been a really cool journey to see how it's evolved, how analytics has become more mainstream, and how people are getting more excited about it. <br>
+<img width="376" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b7226c75-f2d1-4f1b-8d5b-5c8a5e5f118d"> <br> 
+Metadata is basically the key to your larger data set. It helps describe what's in the rows and columns of the data that you'll be working with. Metadata is kind of a shorthand or a CliffsNotes version of a much more complex set of information. It can be helpful in just kind of helping you get a handle on what's in a single data set that you may have access to.
+
+It's an important part of the discovery process of any analytics project as you're working with either a client or a vendor to understand the resources that you'll have to address a problem and what might be missing. It just gives you the keys to unlock that data in a really simple and straightforward way and is a great communication tool. <br>
+
+When I was working for an advertiser, one of the things that we were trying to do was build something called a data lake. So essentially, this is bringing together all of the sources of data that you might want to use in an analysis into one place, which can be really, really tricky. <br>
+One of the benefits of metadata was figuring out where we had sources that may overlap, where we had data sources that had things in common. And what the unique pieces of information were that we were getting from each of those data sets. <br>
+<img width="425" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/808c498c-e701-4347-9208-e2deaef9c295"> <br>
+ So as we thought about tackling this really huge and important project, we were able to use metadata to quickly and easily get to the basic constructs that we were trying to tackle. <br>
+ When you're working with people who maybe don't have analytics as their day job, getting that "aha" moment, helping them understand how measurement and analytics are tools that can help them achieve their goals, is really important. And just getting to that idea of you made something that was previously inaccessible a little bit more accessible for that team and something they feel comfortable putting into practice is really important and really kind of a great way to come out of a partnership."
 
 
 ### Practice Quiz: metadata
