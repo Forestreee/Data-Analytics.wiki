@@ -680,9 +680,8 @@ For example, we could add a filter to see only the sales reps who worked with a 
 <img width="322" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/abd6b513-cadb-455e-b0bc-67bcf560af29"> <br>
  To do this, we first select Data and Create a filter. Choose the column with the data we need. In this case, Auto Parts. Filter buttons will appear in the corner of each column header. To filter our spreadsheet by auto part, click the button in the Auto Parts header. <br>
 <img width="292" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3e255358-e7bd-4427-8b2a-fc7761833690"> <br>
- In this example, let's say we want to only see sales reps who worked with rims. <br>
+ In this example, let's say we want to only see sales reps who worked with rims. Remove the check marks from the categories we don't want to see, which is everything except for rims. Then select okay. <br>
 <img width="414" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ddada164-5b77-4896-a9cf-48d1c8e84a99"> <br>
-Remove the check marks from the categories we don't want to see, which is everything except for rims. Then select okay. <br> 
 The filter temporarily hides anything that doesn't meet the condition. <br>
 <img width="368" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/123679a1-dd38-4d36-949f-c50fdf556c4c"> <br>
 <img width="268" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e2fdeae3-f9fd-4db1-bb7a-b8ea5098e049"> <br>
@@ -692,6 +691,13 @@ Sorting and filtering are very important tools in the data analyst's toolbox. In
 
 
 ### Clean data in spreadsheets with sorting and filtering
+<img width="703" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/406eff72-1df2-4979-9512-329547926f02"> <br>
+**What you will need** <br> 
+To get started, access the spreadsheet that contains the data. Click the link and make a copy of the [spreadsheet](https://docs.google.com/spreadsheets/d/1RUVIQXNUoAzfxvnts7ja-pjxXUEwGY6J0BvFmiWK3rA/edit?usp=sharing&resourcekey=0-T3uWtXIzi3SN1AB2Rf981Q).
+
+
+
+
 
 
 ### Considering databases and spreadsheets for sorting and filtering
