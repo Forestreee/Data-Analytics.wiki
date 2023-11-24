@@ -485,14 +485,142 @@ If these directions do not work for the version of Excel that you have. Visit th
 If you are using Numbers, search the [Numbers User Guide](https://support.apple.com/guide/numbers/welcome/mac) for directions.
 
 
+**Importing data from CSV files**
+
+**Google Sheets** <br>
+**Step 1**: Open the File menu in your spreadsheet and select Import to open the Import file window. <br>
+<img width="318" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/22626d18-d22e-4291-80e5-e13bdc9d1ce6"> <br>
+
+**Step 2**: Select Upload and then select the CSV file you want to import.
+<img width="562" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/34281aac-8754-4270-9388-b9a75d8cd023">
+
+**Step 3**:  From here, you will have a few options. For **Import location**, you can choose to replace the current spreadsheet, create a new spreadsheet, insert the CSV data as a new sheet, add the data to the current spreadsheet, or replace the data in a specific cell. The data will be inserted as plain text only if you uncheck the Convert text to numbers, dates, and formulas checkbox, which is the default setting. Sometimes a CSV file uses a separator like a semi-colon or even a blank space instead of a comma. For **Separator type**, you can select Tab or Comma, or select Custom to enter another character that is being used as the separator. <br>
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c2711a74-8f15-41b2-b914-e48c4a44977d">
+
+**Step 4**: Select **Import data**. The data in the CSV file will be loaded into your sheet, and you can begin using it!
+
+**Note**: You can also use the **IMPORTDATA** function in a spreadsheet cell to import data using the URL to a CSV file. Refer to Google Help Center's 
+[IMPORTDATA](https://support.google.com/docs/answer/3093335?hl=en) page for more information and the syntax.
 
 
+**Microsoft Excel** <br>
+**Step 1**: Open a new or existing spreadsheet
+
+**Step 2**: Click Data in the main menu and select the **From Text/CSV** option.
+
+**Step 3**: Browse for and select the CSV file and then click **Import**.
+
+**Step 4**: From here, you will have a few options. You can change the delimiter from a comma to another character such as a semicolon. You can also turn automatic data type detection on or off. And, finally, you can transform your data by clicking **Transform Data** to open the Power Query Editor.
+
+**Step 5**: In most cases, accept the default settings in the previous step and click **Load** to load the data in the CSV file to the spreadsheet. The data in the CSV file will be loaded into the spreadsheet, and you can begin working with the data.
+
+If these directions do not work for the version of Excel that you have. Visit this free online training center, [Microsoft Excel for Windows Training](https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb), you will find everything you need to know, all in one place.
+
+If you are using Numbers, search the [Numbers User Guide](https://support.apple.com/guide/numbers/welcome/mac) for directions.
+
+
+**Google Sheets** <br>
+In Google Sheets, you can use the IMPORTHTML function. It enables you to import the data from an HTML table (or list) on a web page. <br>
+<img width="543" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7b9eabc1-fc00-4c41-b1f4-09b2533358cd"> <br>
+Refer to the Google Help Center's [IMPORTHTML](https://support.google.com/docs/answer/3093339?hl=en) page for more information about the syntax. If you are importing a list, replace "table" with "list" in the above example. The number 4 is the index that refers to the order of the tables on a web page. It is like a pointer indicating which table on the page you want to import the data from. 
+
+_**You can try this yourself!**_  In blank worksheets, copy and paste each of the following IMPORTHTML functions into cell A1 and watch what happens. You will actually be importing the data from four different HTML tables in a Wikipedia article: [Demographics of India](https://en.wikipedia.org/wiki/Demographics_of_India). You can compare your imported data with the tables in the article. <br>
+- =IMPORTHTML("http://en.wikipedia.org/wiki/Demographics_of_India","table",1)
+- =IMPORTHTML("http://en.wikipedia.org/wiki/Demographics_of_India","table",2)
+- =IMPORTHTML("http://en.wikipedia.org/wiki/Demographics_of_India","table",3)
+- =IMPORTHTML("http://en.wikipedia.org/wiki/Demographics_of_India","table",4)
+
+
+**Microsoft Excel**
+You can import data from web pages using the **From Web** option: 
+
+**Step 1**: Open a new or existing spreadsheet.
+
+**Step 2**: Click Data in the main menu and select the From Web option. 
+
+**Step 3**: Enter the URL and click OK.
+
+**Step 4**: In the Navigator, select which table to import.
+
+**Step 5**: Click Load to load the data from the table into your spreadsheet.
+
+If these directions do not work for the version of Excel that you have. Visit this free online training center, [Microsoft Excel for Windows Training](https://support.microsoft.com/en-us/office/excel-video-training-9bc05390-e94c-46af-a5b3-d7c22f6990bb), you will find everything you need to know, all in one place.
+
+If you are using Numbers, search the [Numbers User Guide](https://support.apple.com/guide/numbers/welcome/mac) for directions.
 
 
 ### Importing data from spreadsheets and databases
+At this point, you've learned all about internal and external data, and how to prepare it for use. Now, we'll go through the process of actually importing data from different sources. Sometimes you want to upload a spreadsheet from your files, such as a CSV file. 
+
+<img width="419" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/67102e89-ca3e-45cb-977d-2a10c2e0d05c"> <br>
+CSV stands for comma-separated values. A CSV file saves data in a table format. Now, let's bring that file into a fresh spreadsheet. <br> 
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fcd4820e-f012-4a7a-b2c6-85e728bfb7f7"> <br> 
+We'll start by selecting a file, then import. Then we'll choose to upload a file. <br> 
+<img width="175" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/87e80820-833e-4d99-8261-075e305a5fb1"> <br> 
+Navigate to it, open it and insert it as a new sheet. CSV files use plain text and they're delineated by characters. So each column or field is clearly distinct from another when importing. As you learned, CSVs are comma-separated, and usually the spreadsheet app will auto-detect those separations.
+ 
+<img width="260" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2877b87b-efe0-4c90-92b1-18cdea6c8fa0"> <br>
+ But sometimes, you might need to indicate that the separator is another character or a space by selecting the different options in this window. <br> 
+Also, if you are planning to work with the data set, you would usually convert to text, numbers or other options here. But plain text is okay for reporting purposes. So we can leave those fields alone. Finally, select Import data.
+
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/83681311-ebf8-4d69-b087-637dbfec5c6b">
+Now our CSV file's ready to work with in our spreadsheet. <br>
+I spend most of my time at work analyzing spreadsheets full of healthcare information. I typically start by looking at a larger data set. Then I pull a subset of it into a spreadsheet so I can work with it. Maybe I want to analyze year over year growth in user demand on Google Search for certain healthcare services, like telemedicine. Or maybe I want to look at data sets from external healthcare organizations or agencies for more insight into this trend. <br> 
+ For example, with telemedicine, maybe I'll look at a spreadsheet that lists telemedicine providers. There are so many ways spreadsheets can help you find the insights you need. One source I use a lot is the World Health Organization's data repository.
+
+> _The WHO data repository may change from time to time. Go to https://www.who.int/data/gho for the latest information and data._
+>> <img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c9e0840d-9ff5-4e15-afb5-0d1631f7a03f"> <br> 
+This is a place where anybody can access open-source data. <br>  
+<img width="401" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/514d198d-f4ed-471c-8878-35ba125bf50a"> <br> 
+As you can see, there's tons of data available. You can search by theme, category, indicator and country. <br>  
+<img width="285" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/699dfa55-da1c-4039-a5bf-cee83bfdea2a"> <br> 
+You can also access World Health Organization metadata if you want to learn more about the data in the repository. <br>
+<img width="476" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1820318b-d745-4294-b424-60c4717b0c7d"> <br>
+ For our example, we'll look at medical doctors by country and year. <br>
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/53871e7c-c14d-406e-a2e9-e6fb114dd377"> <br>
+This information would be useful for a data analysis project looking into how many doctors are available to treat patients within a certain population compared to other populations. <br>
+<img width="448" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a2b99ef8-3236-4a34-a30c-225f694bc8a4"> <br>
+To get this data, we'll start on this webpage, which contains the data set we want. Then we'll download the data as a CSV file. <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/52b58950-6e1b-4397-b883-87df6c8ded8f"> <br>
+Then open a new spreadsheet and import the file by selecting File, Import. Next, upload your file and select Import Data. <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f15e3284-a74e-4af2-8502-188c47a3f969"> <br>After reviewing the data to make sure it looks clean, we can title it and begin our work.
+
+ I know this is a lot of information to take in, but you'll get much more comfortable with this the more you practice. Coming up, we'll learn how to sort and filter your data to focus on the information relevant to you.
+
+<img width="400" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a33b8df-83e0-4dc1-8f3d-c38aee92c2d3"> <br>
+<img width="419" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/78c46509-2865-486c-89f4-3583c81cf012"> <br>
+> CSV files use plain text and are delineated by characters, such as a comma. A delineator indicates a boundary or separation between two things.
 
 
 ### Exploring public datasets
+
+**Open data** helps create a lot of **public datasets** that you can access to make data-driven decisions. Here are some resources you can use to start searching for public datasets on your own: <br>
+- The [Google Cloud Public Datasets](https://cloud.google.com/public-datasets)
+ allow data analysts access to high-demand public datasets, and make it easy to uncover insights in the cloud. <br>
+- The [Dataset Search](https://datasetsearch.research.google.com/)
+ can help you find available datasets online with keyword searches. <br> 
+- [Kaggle](https://www.kaggle.com/datasets?utm_medium=paid&utm_source=google.com+search&utm_campaign=datasets&gclid=CjwKCAiAt9z-BRBCEiwA_bWv-L6PpACh6RzmrJjQjmNGCCE7kky1FCtc6Jf1qld-4NwDMYL0WsUyxBoCdwAQAvD_BwE) has an Open Data search function that can help you find datasets to practice with. <br> 
+- Finally, [BigQuery](https://cloud.google.com/bigquery/public-data) hosts 150+ public datasets you can access and use. 
+
+
+**Public health datasets** <br>
+1. [Global Health Observatory data](https://www.who.int/data/collections): You can search for datasets from this page or explore featured data collections from the World Health Organization. <br>
+2. [The Cancer Imaging Archive (TCIA) dataset](https://cloud.google.com/healthcare/docs/resources/public-datasets/tcia): Just like the earlier dataset, this data is hosted by the Google Cloud Public Datasets and can be uploaded to BigQuery. <br> 
+3. [1000 Genomes](https://cloud.google.com/life-sciences/docs/resources/public-datasets/1000-genomes): This is another dataset from the Google Cloud Public resources that can be uploaded to BigQuery.
+
+
+**Public climate datasets** <br>
+1. [National Climatic Data Center](https://www.ncei.noaa.gov/products): The NCDC Quick Links page has a selection of datasets you can explore. <br>
+2. [NOAA Public Dataset Gallery](https://www.climate.gov/maps-data/datasets): The NOAA Public Dataset Gallery contains a searchable collection of public datasets.
+
+
+**Public social-political datasets** <br>
+1. [UNICEF State of the World’s Children](https://data.unicef.org/resources/dataset/sowc-2019-statistical-tables/)
+: This dataset from UNICEF includes a collection of tables that can be downloaded. <br>
+2. [CPS Labor Force Statistics](https://www.bls.gov/cps/tables.htm)
+: This page contains links to several available datasets that you can explore. <br> 
+3. [The Stanford Open Policing Project](https://openpolicing.stanford.edu/)
+: This dataset can be downloaded as a .CSV file for your own use. 
 
 
 ### Practice Quiz: accessing data sources
