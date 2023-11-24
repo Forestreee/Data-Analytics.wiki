@@ -624,10 +624,71 @@ Then open a new spreadsheet and import the file by selecting File, Import. Next,
 
 
 ### Practice Quiz: accessing data sources
+<img width="309" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/368f9e26-e96d-40b6-bcb0-333012414906"> <br>
+<img width="493" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9b1277a7-9028-4a0b-aaee-9ccf19d0cc88"> <br> 
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/050987e8-daeb-407f-94d6-bc56743ffced"> <br>
 
 
 ## Sorting and filtering
 ### Sorting and filtering
+ You've learned about both internal and external data. Now I'll show you how to focus on only the data that's relevant to the problem you're trying to solve. <br>
+
+This is useful if you're working with a very large complex spreadsheet, which data analysts encounter all the time. Having lots of data can make it difficult to quickly find and analyze the information you need. <br>
+No two analytics projects are the same. Often data analysts process, view, and use data very differently, even if it comes from the exact same source.
+
+ Here's an example. Check out this spreadsheet that shows a company's sales reps and where they work. <br>
+template: [Sales Rep Cities, States, and Parts](https://docs.google.com/spreadsheets/d/1RUVIQXNUoAzfxvnts7ja-pjxXUEwGY6J0BvFmiWK3rA/edit?resourcekey=0-T3uWtXIzi3SN1AB2Rf981Q) <br>
+
+<img width="344" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95f3290f-6dd1-43d0-ada8-82185ccc7013"> <br>
+Different data analysts might want different information from the spreadsheet, and that's where sorting and filtering comes in. Sorting and filtering the data in a spreadsheet helps us customize the way data is presented. They can also organize data so analysts can zoom in on the pieces that matter. Think of it like a magnifying glass for our data. 
+
+<img width="389" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0a0f8cbc-7550-4e43-aea4-90795cff7db4"> <br> 
+ Let's begin with sorting. Sorting involves arranging data into a meaningful order to make it easier to understand, analyze, and visualize. <br>
+<img width="262" alt="image" src="https://github.com/Forestreee/Data- Analytics/assets/127470270/37dacc04-4299-4ae9-9abe-4a133d63e5c6"> <br>
+ Data can be sorted in ascending or descending order, and alphabetically or numerically. <br> 
+Sorting can be done across all of a spreadsheet or just in a single column or table. You can also sort by multiple variables. For instance, if our data set contains both city and state fields, we can sort first by city and then by state.
+
+<img width="335" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3ac839a0-c736-480d-87d4-66d53f0f20af"> <br>
+<img width="316" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3ac21614-fc57-4af1-8e75-192cf47c19c0"> <br> 
+<img width="344" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d453d834-dffc-4b9e-8b0a-7a995c511a09"> <br>
+Anytime you're sorting data, it's always a good idea to freeze the header row first. To do this, we'll highlight the row. Then from the view menu, choose freeze and one row. This locks the row in place. Now when we scroll down the sheet, the header row stays visible so we know the category of each column.
+
+Looks good to me. Now let's sort the entire spreadsheet. We'll sort by city first. To do this, select the city column,
+<img width="323" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/69082eb6-afac-4cea-9893-eeb4fe2c1ebd"> <br> 
+<img width="350" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/64ec62a9-0e81-40aa-9b4d-0e8e2275ff89"> <br> 
+This will sort all the columns from A to Z by row, with the selected column being the primary sort criteria. The cities are now sorted alphabetically, and they're still grouped with the corresponding states, sales reps, and auto parts. <br>
+<img width="317" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/342f95c2-5cbf-4cad-95e5-4831106898c4"> <br>
+The details across each row are automatically kept together when sorting a particular section, as you can see here.
+
+Multiple criteria sorting is another very useful data analysis tool. For instance, let's say we want to see a list of sales reps by the cities and states in which they work. First, we select the entire data set, <br>
+<img width="476" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ce843a70-05ef-4a49-9b07-5dbe42ac6e07"> <br>
+> _The menu option has slightly changed. Select **Data** and **Sort range**, and then choose **Advanced range sorting options** to view the dialog box shown._ <br>
+
+<img width="263" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3dbfc541-8285-42dd-b0fb-ffedf1a7196f"> <br>
+then choose data and sort range. In the dialog box, make sure that "Data has header row" is highlighted. That way row A, city, states, sales rep, and auto parts won't be part of the sort. 
+Then in the sort by drop-down menu, select state and the sort order A to Z. <br>
+<img width="393" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6d2d7b36-2cfa-4f4b-ba6c-ad546538ad5e"> <br> 
+Now add another sort column. In the "then by" drop-down, select city and the sort order A to Z. Finally, select Sort.
+
+Now we can search the data to easily find a sales rep who works in a particular state and city. Sorting is useful when you want to look at everything in a spreadsheet in alphabetical or numerical order. <ㅠㄱ>
+ But sometimes data analysts want to isolate a particular piece of information. To do this, they use a filter. <br>
+<img width="450" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/af5481c5-b698-4776-8ddf-079543cb790c"> <br>
+ Filtering means showing only the data that meets a specific criteria while hiding the rest. A filter simplifies a spreadsheet by only showing us the information we need.
+
+<img width="340" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6badfe1b-b81b-49f3-9ec1-9e1352a4be73"> <br>
+For example, we could add a filter to see only the sales reps who worked with a particular product. <br>
+<img width="322" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/abd6b513-cadb-455e-b0bc-67bcf560af29"> <br>
+ To do this, we first select Data and Create a filter. Choose the column with the data we need. In this case, Auto Parts. Filter buttons will appear in the corner of each column header. To filter our spreadsheet by auto part, click the button in the Auto Parts header. <br>
+<img width="292" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3e255358-e7bd-4427-8b2a-fc7761833690"> <br>
+ In this example, let's say we want to only see sales reps who worked with rims. <br>
+<img width="414" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ddada164-5b77-4896-a9cf-48d1c8e84a99"> <br>
+Remove the check marks from the categories we don't want to see, which is everything except for rims. Then select okay. <br> 
+The filter temporarily hides anything that doesn't meet the condition. <br>
+<img width="368" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/123679a1-dd38-4d36-949f-c50fdf556c4c"> <br>
+<img width="268" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e2fdeae3-f9fd-4db1-bb7a-b8ea5098e049"> <br>
+ But note that, even though they aren't visible, they're still there. When it's time to view the entire area spreadsheet again, simply turn off the filter.
+
+Sorting and filtering are very important tools in the data analyst's toolbox. In the next video, you'll discover even more ways to narrow in on the exact information you need for any data analysis project.
 
 
 ### Clean data in spreadsheets with sorting and filtering
