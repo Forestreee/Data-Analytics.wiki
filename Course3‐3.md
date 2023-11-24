@@ -693,11 +693,30 @@ Sorting and filtering are very important tools in the data analyst's toolbox. In
 ### Clean data in spreadsheets with sorting and filtering
 <img width="703" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/406eff72-1df2-4979-9512-329547926f02"> <br>
 **What you will need** <br> 
-To get started, access the spreadsheet that contains the data. Click the link and make a copy of the [spreadsheet](https://docs.google.com/spreadsheets/d/1RUVIQXNUoAzfxvnts7ja-pjxXUEwGY6J0BvFmiWK3rA/edit?usp=sharing&resourcekey=0-T3uWtXIzi3SN1AB2Rf981Q).
+To get started, access the spreadsheet that contains the data. [spreadsheet](https://docs.google.com/spreadsheets/d/1RUVIQXNUoAzfxvnts7ja-pjxXUEwGY6J0BvFmiWK3rA/edit?usp=sharing&resourcekey=0-T3uWtXIzi3SN1AB2Rf981Q).
 
 
+**Clean your data** <br>
+<img width="719" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1369d62-f01c-443b-b95b-9b36b2c48744"> <br>
+<img width="707" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/da434a46-b6f9-4882-bd8d-f9562eb89b42">
 
 
+**Removing incorrect data** <br> 
+<img width="712" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f30d9865-8d2f-4b10-b5d5-e897a2121b81"> <br>
+<img width="712" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75291244-c4e8-4559-8e55-64f6627864ad">
+
+
+**Filling in missing data** <br>
+<img width="706" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/097cf709-216d-4cc9-b125-57fa30bcc26f"> <br>
+<img width="710" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4db85a11-0ad3-4240-93b8-689d649b416a">
+
+
+**Converting data** <br>
+<img width="710" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/35ac7e49-b93f-499c-8b50-52e8c1fee4f0"> <br>
+<img width="700" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4cb49fab-a157-4eab-9f4f-308c11da0f02"> <br>
+
+<img width="655" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1543786e-f4fd-4f59-995c-04f8910042c0"> <br>
+<img width="707" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ee90d36c-bd5f-4b42-a0af-8cc2e70b8667">
 
 
 ### Considering databases and spreadsheets for sorting and filtering
