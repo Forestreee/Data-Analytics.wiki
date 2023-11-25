@@ -734,10 +734,109 @@ To get started, access the spreadsheet that contains the data. [spreadsheet](htt
 
 ## Working with large datasets in SQL
 ### Setting up BigQuery, including sandbox and billing options
+Throughout this course, you've seen how BigQuery can be used to view and analyze data from tons of sources. Now we're going to explore the different account tiers that BigQuery offers, so you know how to choose the right one for your needs, and how you can access them. <br>
 
+
+Throughout this course, you've seen how BigQuery can be used to view and analyze data from tons of sources. Now we're going to explore the different account tiers that BigQuery offers, so you know how to choose the right one for your needs, and how you can access them. <br>
+BigQuery is offered to you at no charge. There are paid options available, but we won't need them for the activities in this course. Instead, we're going to talk about two account types: sandbox, and free trial. <br>
+<img width="104" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/01a72c68-16e4-4787-af0f-68137941ff50"> <br>
+
+<img width="331" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/659eb9d3-c8d7-4654-b8d8-31d0e7d2bee3"> <br>
+A Sandbox account is available at no charge and anyone with a Google account can log in and use it. There are a couple of limitations to this account type.
+> For example, you get a maximum of 12 projects at a time. This means that if you want to make a 13th project, you'll have to delete one of your original 12. <br>
+ It also doesn't allow you to insert new records to a database or update the field values of existing records. <br>
+These Data Manipulation Language or DML operations aren't supported in the sandbox. However, you won't need to do this in course activities. <br>
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/78389179-a001-4ee3-a617-4b722d1eeb1d"> <br>
+ You can read more about the limitations of a sandbox account in the BigQuery documentation. This is the account type we'll use for most of our activities. It's simple to set up. So, later, we'll walk through the steps required to create an account.
+
+<img width="89" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/671db390-ef9d-4677-afd4-75c2b6904d22"> <br>
+Before that though, we should talk about the other way to use BigQuery without charges. The Google Cloud free trial. The free trial gives you access to more of what BigQuery has to offer with fewer overall limitations.
+
+<img width="297" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3f564f1b-107e-40b1-8acc-30cc4766a3e0"> <br>
+The free trial offers $300 in credit for use in Google Cloud during the first 90 days. You won't get anywhere near that spending limit if you just use the BigQuery console to practice SQL queries. After you spend the $300 credit or after 90 days, your free trial will expire and you will need to personally select to upgrade to a paid account to keep working in Google Cloud. Your method of payment will not be automatically charged after your free trial ends. The free trial does require that you set up a payment option with Google Cloud. But unless you choose to opt-in for an account upgrade, it won't charge you. <br>
+ However, it does require you to enter a payment type. So, we understand if you don't feel comfortable with this option. This is one reason the BigQuery sandbox account exists, so you don't have to enter any payment information. With either type of account, you can upgrade to a paid account at anytime and retain all of your existing projects.  If you set up a free trial account but choose not to upgrade to a paid account when your trial period ends, you can set up a free sandbox account at that time. <br>
+However, projects from your trial won't transfer to your sandbox. It would be like starting from scratch. Just something to keep in mind.
+
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a5a51aac-c1b8-4dda-ad3a-4d046ef83b10"> <br> 
+Now we're going to set up your sandbox account, which you can change into a free trial or upgrade to a paid account if you choose. First, we'll go to the BigQuery sandbox documentation page. Then go to the upper right corner and log in to whichever Google account you want to use for the BigQuery sandbox account. 
+
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aefa77b1-1088-4499-a15a-ad3ccc5db4b1"> <br>
+Then we'll select the "Go to BigQuery" button on the documentation page. This gives us a drop-down to select a country and to read the terms of service agreement. 
+
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bab8efa5-b63a-4090-bb18-47fdf589beac"> <br>
+This will bring us to the SQL workspace, which we'll be using an upcoming activities. Choose "Create Project" and name the project and give it an ID. <br>
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e43f66bb-c5aa-434d-a6b0-766495b6329b"> <br> 
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f2d69a34-9f21-4e3a-974a-82d584e520cc"> <br> 
+Choose "Create," and then "Done." <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/39802152-b47f-4ba9-b1af-9d539f7f137a"> <br>
+There we have it. In the next session, we'll explore what each part of the SQL workspace does and how we'll use it in future activities. See you there. 
 
 
 ### Using BigQuery
+[BigQuery](https://cloud.google.com/bigquery/docs) is a data warehouse on Google Cloud that data analysts can use to query, filter large datasets, aggregate results, and perform complex operations. 
+
+An upcoming activity is performed in BigQuery. This reading provides instructions to create your own BigQuery account, select public datasets, and upload CSV files. At the end of this reading, you can confirm your access to the BigQuery console before you move on to the activity,
+
+Note: Additional getting started resources for a few other SQL database platforms are also provided at the end of this reading if you choose to work with them instead of BigQuery.
+
+
+**Types of BigQuery accounts** <br>
+There are two different types of accounts: sandbox and free trial. A sandbox account allows you to practice queries and explore public datasets for free, but has additional [restrictions](https://cloud.google.com/bigquery/docs/sandbox#limits) on top of the 
+[standard quotas and limits](https://cloud.google.com/bigquery/quotas). If you prefer to use BigQuery with the standard limits, you can set up a free trial account instead. More details: <br>
+- A free sandbox account doesn’t ask for a method of payment. It does, however, limit you to 12 projects. It also doesn't allow you to insert new records to a database or update the field values of existing records. These data manipulation language (DML) operations aren't supported in the sandbox.
+- A free trial account requires a method of payment to establish a billable account, but offers full functionality during the trial period. <br> 
+With either type of account, you can upgrade to a paid account at any time and retain all of your existing projects. If you set up a free trial account but choose not to upgrade to a paid account when your trial period ends, you can still set up a free sandbox account at that time. However, projects from your trial account won't transfer to your sandbox account. It would be like starting from scratch again.
+
+
+**Set up a free sandbox account for use in this program**
+- Follow these [step-by-step instructions](https://cursive.io/shared/2da0e63f3-9de7-476f-997b-93fff70d7cb6) or watch the video, [Setting up BigQuery, including sandbox and billing options](https://www.coursera.org/learn/data-preparation/lecture/YCkys/setting-up-bigquery-including-sandbox-and-billing-options).
+- For more detailed information about using the sandbox, start with the documentation, [Using the BigQuery sandbox](https://cloud.google.com/bigquery/docs/sandbox?hl=en_US). 
+- After you set up your account, you will see the project name you created for the account in the banner and SANDBOX at the top of your BigQuery console. 
+<img width="677" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ad356a6b-97c3-4764-a5b2-4be7380f17cc">
+
+
+**Set up a free trial account instead (if you prefer)** <br>
+If you prefer not to have the sandbox limitations in BigQuery, you can set up a free trial account for use in this program. <br>
+- Follow these [step-by-step instructions](https://cursive.io/shared/2e98bf922-42d6-48c2-998f-6057389d0ccb) or watch the video, [Setting up BigQuery, including sandbox and billing options](https://www.coursera.org/learn/data-preparation/lecture/YCkys/setting-up-bigquery-including-sandbox-and-billing-options). The free trial offers $300 in credit over the next 90 days. You won’t get anywhere near that spending limit if you just use the BigQuery console to practice SQL queries. After you spend the $300 credit (or after 90 days) your free trial will expire and you will need to personally select to upgrade to a paid account to keep using Google Cloud Platform services, including BigQuery. **Your method of payment will never be automatically charged after your free trial ends.** If you select to upgrade your account, you will begin to be billed for charges. 
+- After you set up your account, you will see My First Project in the banner and the status of your account above the banner – your credit balance and the number of days remaining in your trial period.
+<img width="681" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06079cac-8be6-47e2-95ad-31f98c2adebe">
+
+
+**How to get to the BigQuery console** <br>
+In your browser, go to [console.cloud.google.com/bigquery](https://console.cloud.google.com/bigquery).
+
+Note: Going to [console.cloud.google.com](https://console.cloud.google.com/)
+ in your browser takes you to the main dashboard for the Google Cloud Platform. To navigate to BigQuery from the dashboard, do the following: <br>
+- Click the Navigation menu icon (Hamburger icon) in the banner.
+- Scroll down to the BIG DATA section.
+- Click BigQuery and select SQL workspace. <br>
+Watch the [How to use BigQuery](https://www.coursera.org/learn/data-preparation/lecture/YWn81/how-to-use-bigquery) video for an introduction to each part of the BigQuery SQL workspace.
+
+
+**(Optional) Explore a BigQuery public dataset** <br>
+You will be exploring a public dataset in an upcoming activity, so you can perform these steps later if you prefer. <br>
+- Refer to these [step-by-step instructions](https://cursive.io/shared/242bde9a6-5415-4ce0-bbae-7e875d14d927).
+
+
+**(Optional) Upload a CSV file to BigQuery** <br>
+These steps are provided so you can work with a dataset on your own at this time. You will upload CSV files to BigQuery later in the program. <br>
+- Refer to these [step-by-step instructions](https://scribehow.com/shared/Uploading_a_CSV_file_to_BigQuery__3qDWEO9rS6iORNQN_rBFSw). 
+
+
+**Getting started with other databases (if not using BigQuery)** <br>
+It is easier to follow along with the course activities if you use BigQuery, but if you are connecting to and practicing SQL queries on other database platforms instead of BigQuery, here are similar getting started resources: <br> 
+- [Getting started with MySQL](https://dev.mysql.com/doc/mysql-getting-started/en/): This is a guide to setting up and using MySQL. 
+- [Getting started with Microsoft SQL Server](https://docs.microsoft.com/en-us/sql/relational-databases/tutorial-getting-started-with-the-database-engine?view=sql-server-ver15): This is a tutorial to get started using SQL Server.
+- [Getting started with PostgreSQL](https://www.postgresql.org/docs/10/tutorial-start.html): This is a tutorial to get started using PostgreSQL.
+- [Getting started with SQLite](https://www.sqlite.org/quickstart.html): This is a quick start guide for using SQLite.
+
+
+
+
+
+
+
+
 
 
 ### How to use BigQuery
