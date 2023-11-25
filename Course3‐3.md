@@ -1153,14 +1153,71 @@ So far, you’ve learned three basic parts of a query: SELECT, FROM, and WHERE. 
 
 
 ### In-depth guide: SQL best practices
+You can save this reading for future reference. Feel free to download a PDF version of this reading below: <br>
+[DAC3 In-depth guide_SQL best practices.pdf](https://d3c33hcgiwev3.cloudfront.net/5vVDkB5qT1y1Q5Aeau9c_Q_6d0e31160e2e43479d172390d19853f1_DAC3-In-depth-guide_-SQL-best-practices.pdf?Expires=1701043200&Signature=i27ryZ4Yq7zhI0aqlok7GO252y5UAEYHB3SYSo7ag-bh~mAC7GIQv2zlYC3Po3fm~e~suO8jf6TI4SRlaC1hFinOUQiSoqxx9sHomUglu~srn45t61ityV0xUGPFicrLAdt~RNFUdBc-CNotjnBUIttIZ2pn-yQCzRR21qkoqhg_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A) <br>
+These best practices include guidelines for writing SQL queries, developing documentation, and examples that demonstrate these practices. This is a great resource to have handy when you are using SQL yourself; you can just go straight to the relevant section to review these practices. Think of it like a SQL field guide! 
 
 
+**Capitalization and case sensitivity** <br>
+With SQL, capitalization usually doesn’t matter. You could write SELECT or select or SeLeCT. They all work! But if you use capitalization as part of a consistent style your queries will  look more professional.
+
+To write SQL queries like a pro, it is always a good idea to use all caps for clause starters (e.g., SELECT, FROM, WHERE, etc.). Functions should also be in all caps (e.g., SUM()). Column names should be all lowercase (refer to the section on snake_case later in this guide). Table names should be in CamelCase (refer to the section on CamelCase later in this guide). This helps keep your queries consistent and easier to read while not impacting the data that will be pulled when you run them. The only time that capitalization does matter is when it is inside quotes (more on quotes below).
+
+Vendors of SQL databases may use slightly different variations of SQL. These variations are called SQL dialects. Some **SQL dialects** are case sensitive. BigQuery is one of them. Vertica is another. But most, like MySQL, PostgreSQL, and SQL Server, aren’t case sensitive. This means if you searched for country_code = ‘us’, it will return all entries that have 'us', 'uS', 'Us', and 'US'. This isn’t the case with BigQuery. BigQuery is case sensitive, so that same search would only return entries where the country_code is exactly 'us'. If the country_code is 'US', BigQuery wouldn’t return those entries as part of your result.
 
 
+**Single or double quotes: '' or " "**
+For the most part, it also doesn’t matter if you use single quotes ' ' or double quotes " " when referring to strings. For example, SELECT is a clause starter. If you put SELECT in quotes like 'SELECT' or "SELECT", then SQL will treat it as a text string. Your query will return an error because your query needs a SELECT clause. 
 
+But there are two situations where it does matter what kind of quotes you use: <br> 
+1. When you want strings to be identifiable in any SQL dialect 
+2. When your string contains an apostrophe or quotation marks <br>
+Within each SQL dialect there are rules for what is accepted and what isn’t. But a general rule across almost all SQL dialects is to use single quotes for strings. This helps get rid of a lot of confusion. So if we want to reference the country US in a WHERE clause (e.g., country_code = 'US'), then use single quotes around the string 'US'.
+
+The second situation is when your string has quotes inside it. Suppose you have a column of favorite foods in a table called FavoriteFoods and the other column corresponds to each friend. <br>
+<img width="616" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/734ebeb5-622d-4c14-a454-94298f9366ca">
+
+<img width="642" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/34c93843-d2f6-42a4-819b-1845b549b93c"> <br>
+> SQL understands text strings as either starting with a single quote ' or double quote". Since this string starts with double quotes, SQL will expect another double quote to signal the end of the string. This keeps the apostrophe safe, so it will return "Shepherd's pie" and not 'Shepherd'.
+
+
+**Comments as reminders** <br>
+<img width="630" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5aea6c7-3def-4bc7-a21f-20704ad227ad">
+
+**Snake_case names for columns** <br>
+<img width="632" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cca3beac-d2a2-46b7-9601-c335379e2de7">
+
+**CammelCase names for tables** <br>
+<img width="616" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6b90d395-1037-4b31-ae6a-45ada09b4a5d">
+
+**Indentation** <br>
+<img width="637" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/20666939-026a-4776-ba1b-a340143bbde6">
+
+**Multi-line comments** <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/898a9b31-e814-4b6e-9dfd-fe021986e89e">
+
+**SQL text editiors** <br>
+<img width="612" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a8377fdd-0f68-4fd3-a7c6-1f266bf42912">
+
+**Examples with Sublime Text** <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/126ed3d0-d946-4432-9d46-7f37dfdb3b12"> <br>
+<img width="631" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ac3ba99d-1319-4911-b9f4-32e496052dbb">
+
+
+You can begin with these resources: <br> 
+- [Search and replace in Sublime Text](https://sublime-text-unofficial-documentation.readthedocs.io/en/latest/search_and_replace/search_and_replace_overview.html) 
+- [Regex tutorial](https://www.regular-expressions.info/tutorialcnt.html) (if you don’t know what regular expressions are)
+- [Regex cheat sheet](https://jdhao.github.io/2019/02/28/sublime_text_regex_cheat_sheet/)
 
 
 ### Applying SQL
+
+
+
+
+
+
+
 
 
 ### Test your knowledge on using SQL with large datasets
