@@ -893,13 +893,271 @@ Next, go to the Explorer menu and choose the three vertical dots next to the dat
 There's more to come with BigQuery. Feel free to re-watch this video anytime and keep practicing. See you soon.
 
 
+### BigQuery in action
+You've learned how sorting and filtering data in spreadsheets helps data analysts customize the information. Customizing data makes it more meaningful and easier to understand, analyze, and visualize. 
+
+
+<img width="446" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/40a1211f-692f-4362-b19e-de4121338b96">
+<img width="460" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3dd95a99-364b-44bd-8f90-44241a7e60ba">
+You also discovered that some spreadsheets can be extremely long and complex. So knowing how to zero in on the exact data you need while setting aside the rest helps you focus on your analysis. 
+
+This is also true for databases. Sometimes a data set is too large to download, or it won't fit in a spreadsheet. So a data analyst will use SQL to create a query to view the specific data that they want from within the larger set. 
+
+<img width="429" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2297e9ee-7047-4d96-b61f-b1942307fa6f"> <br> 
+<img width="251" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/773f1a2d-b4e9-4654-934f-fcde2b7ec16e"> <br> 
+ We've learned that a database is a collection of data stored in a computer system. And that SQL stands for Structured Query Language. Data analysts use query languages to communicate with the database. 
+
+
+In earlier you also learned that a relational database contains a series of tables that can be connected to form relationships. <br>
+<img width="111" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4c78e9a5-83a1-4252-bf41-8d4cb24f234d"> <br> 
+These relationships are represented by primary and foreign keys. Data analysts write queries in order to get data from these tables. Let's see how this works. We'll start with our table viewer.
+
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e38aad12-5bc0-4678-a17f-bccda51ebd44"> <br> 
+Here we can see what public data sets are available. We'll scroll through the data before we start using it to get a feel for what it's all about, and to make sure it's clean. <br> 
+
+<img width="415" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/85f7d77e-e583-495d-9ecf-1bd2957ef19d"> <br> 
+Some table viewers let you preview a few rows before even writing a query. This is helpful if you want to take a quick look to be sure the data set will be right for your project. <br>
+
+<img width="401" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/42cd9b13-66d8-467f-a56d-45df015cc640">
+ To show you how this works, let's check out a sample data set. This one shows how much sunlight hits rooftops in a year. This would be very useful for a data analyst working on a solar energy project, for example.
+
+<img width="484" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9b39ecd5-7dbe-45a3-aaa0-09f40e7bf319">
+We'll start by previewing the data set. Click on it, like this. Then we'll select a subset of this data, where we find regions, states, yearly sunlight and more. Now to see the entire data set, let's write a query. The first step is finding out the complete correct name of the data set.
+
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fe79ed5f-0a96-485c-bb02-e5b4cda63810">
+To do this, select the data set, solar potential by postal code, and select query table. The name of the data set is shown inside the two backticks. This is to help us read the query more easily. We can also remove the backticks in this case, and our query would still run.
+
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d71cfd3-6b12-41d2-a751-cc8236de3570"> <br> 
+The words you see before the dot represent the database name. The words you see before the dot represent the database name.
+
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3b40623d-2e15-4c82-b66b-fc5eaf6d7c5e"> <br> 
+Let's select and copy the data set name now because we'll need it in a second.
+
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2d3ae45d-5700-4f8c-a1be-92dceb956b66"> <br> 
+Now we'll click on the plus sign to compose a new query. <br> 
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/12aa672e-42d2-407f-bbee-97d05c2067f8"> <br>
+Most queries begin with the word SELECT. Then we add a space. <br> 
+Because we want to see the entire data set, we'll put an asterisk next. The asterisk says we want to include all columns. This is a great shortcut because without it, we'd have to type in every single field name. <br>
+Next we'll press return and type FROM. FROM does just what it sounds like. It indicates where the data is coming from. After that, we'll add another space. Now, we paste in the name of the data set that we copied earlier. <br>
+And finally, run the query. <br>
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5b7cda88-1964-4dc7-839f-587c0e8275f0"> <br>
+Now, you can carefully inspect the data set before we begin working with it. One important thing to keep in mind: SQL queries can be written in a lot of different ways, but still provide the same results.
+ 
+For example, we could have written this query as one long line of instructions like this, and we'd still get the same results.
+<img width="438" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4580c506-c056-4648-b74c-823f1996ebeb"> <br> 
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/51620cfd-c35e-4215-87c3-1e2f1522f778"> <br>
+The additional lines and spaces don't impact the query's outcome, but they keep your query organized and easier to read for yourself and others.
+
+Now, if the project doesn't require all of these fields, we can use SQL to view a particular piece or pieces of data. To do this, we specify a certain column name in the query. <br>
+ For example, maybe we only want to see data from Pennsylvania. So we'll begin our query the same way we just learned. SELECT, space, add an asterisk. Then FROM our solar potential database. But this time we'll add WHERE. <br>
+WHERE also does exactly what it sounds like.
+<img width="483" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d5fc6c23-d2ce-4f1d-a849-00b13228ff53"> <br>
+ It tells the database where to look for information. In this case, the state name column. So add a space and state the underscore name, the name of the column. <br>
+Now because we only want to see data from Pennsylvania, we add an equal sign and the word Pennsylvania with single quotes around it. <br> 
+In SQL single quotes indicate the beginning and ending of a string. Finally, we run the query.
+
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/886adc51-2a3c-4261-8afa-73c88628c85d"> <br> 
+Now we can review the data on solar potential for only Pennsylvania. 
+
+<img width="877" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a00c8996-174b-436c-8551-7217a6d4ebb9"> <br> 
+<img width="875" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9ef01031-58a9-401b-afb9-e36bd25e68a4"> <br> 
+<img width="554" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/72b1e774-3860-4c52-b1cb-925323c24264"> <br> 
+
+
+Now we've got the data we want and we're ready to start putting it to work, which we'll cover later on. But for now, let's celebrate finishing another module. You've covered a lot of complex and highly technical information. As you keep practicing though, things will start to feel a lot more natural. <br>
+
+For now, take a moment to sit back and think about all you've learned. <br>
+<img width="395" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/99d0b5ca-c5b9-4af8-83c4-33342a496958">
+You discovered metadata and how it keeps data organized by describing what that data is all about. 
+
+<img width="361" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/67a8b8e9-ad12-4b35-87b8-7393cebc37c3"> <br>
+You've seen how internal and external data are accessed and how data analysts use them to find compelling insights to solve business problems. <br>
+<img width="505" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/13fec8d2-6848-4660-b931-447bef5be4fe"> <br> 
+And you can sort and filter your data to really pinpoint the information you need. <br> 
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3fec52dc-9f50-4164-b4c2-860c6e476eaa"> <br> 
+Finally, you just learned about queries and you even practiced writing some. <br>
+
+ Coming up, you'll have a few readings and then a weekly challenge to test your knowledge. This will help you confirm that you've understood what we've worked on in these videos. And as always, if you're ever unsure about a question, I highly encourage you to review the videos and readings to find the answer. You're the data detective now, so use those skills. Keep up the great work and I'll see you after the weekly challenge.
+
+
 ### Hands-on Guided Project: Select a New City Using BigQuery
+**About Guided Projects**
+In this Guided Project, you will be assigned a cloud desktop that has the required software pre-installed. This will allow you to follow along with the instructor to complete the project's tasks. 
+
+You will work side-by-side with an industry expert to help a fictional client select a new city for their offices. To do this, you will apply your knowledge of SQL to query a database and filter a large dataset.
+
+After completing this project, you can reference a summary of the key takeaways from this [document](https://docs.google.com/document/d/19wbItlTSb111sQPhjF-AxjVksnRnsQTO32MEC6jBBvI/template/preview). 
+
+Please refer to the [Coursera Help Center](https://www.coursera.support/s/article/360044549452-Using-a-cloud-workspace-in-Guided-Projects?language=en_US) for more information.
+
+**Overview and Import Data into BigQuery** <br> 
+<img width="657" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1176e5ca-bad7-45aa-9a01-8896b1a1a64d"> 
+
+<img width="534" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e56ae4d1-8ff1-4609-908b-854f7fe4be03"> <br> 
+<img width="659" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a4b2625-c551-4b21-a5d8-12c3b4855228"> <br> 
+<img width="632" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aefe15ad-942b-43e4-816e-5784f50b737a">
+
+<img width="811" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3a860b31-28c1-40ca-99ca-f6f5f00475df"> <br> 
+<img width="825" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fa418c03-75ed-4d9f-9a89-bd46c675e56c"> <br>
+
+<img width="825" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2550cd71-13a8-4f2e-be0e-74445df4bc2e"> <br> 
+<img width="823" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/654e32bf-519c-400d-9567-6e0d0fbb2d4c"> <br> 
+<img width="819" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7b0a23fb-9749-4fe5-9754-a72d02c3d11d"> <br>
+
+<img width="823" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6ace34e6-6dc5-4926-8508-e792c45b7ee5"> <br>
+<img width="778" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ed065066-f136-4233-a808-ce09b366f820"> <br> 
+
+<img width="822" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7584bd91-67a6-4fa1-b352-12de6ab7ffec"> <br> 
+<img width="819" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4748b966-4e68-4ada-839c-1f6ed162f3ed"> <br> 
+<img width="821" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/32fbcddb-6a18-4f26-9b7a-47aeeacbc5a3"> <br>
+<img width="814" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5bee1aef-bd50-4ee3-9310-180fc513cef8"> <br> 
+<img width="813" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8d1b0cde-cdff-4210-8c9b-7bc1627a89dc"> <br> 
+
+<img width="821" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c8e2290c-4113-40a6-a4fa-7f3bb68179e6"> <br> 
+<img width="822" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bc525324-f8ad-41f9-b9ab-6a637a8f2aa2"> <br>
+
+<img width="789" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/454b72c5-5169-44ab-80b0-1d8cd37e4416"> <br>
+
+**Identify Cities That Match the Temperature Requirements** <br>
+<img width="374" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/45666c88-aac1-4ed4-96c3-585ac4ec1f91"> <br> 
+<img width="607" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f14d1d09-0513-4115-b689-e8a6e930db15"> <br>
+
+<img width="824" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/df025b49-e423-4f9b-8563-879415eaedf3"> <br>
+> _click cities tab, and select schema to see the column names_
+>> cities is the table that is in the city_data dataset.
+
+<img width="822" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b9ed64a0-9718-48f5-8105-548040dc8471"> <br> 
+<img width="819" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c45fbd29-bd1c-42f2-8cf8-8d2325169069"> <br> 
+<img width="820" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d179dc62-f958-4167-9d98-ad7e4b857965"> <br> 
+
+<img width="765" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7f5f5c26-b4f9-4002-8dd9-3f766736d952">
 
 
-### Practice Quiz: Introduction to BigQuery
+**Narrow Down Cities Based on Commute Times** <br>
+<img width="313" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a0d0b378-2ee1-406c-b55b-eda0233c6375"> <br>
+<img width="600" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9beea79f-f51a-47ff-845c-fa6a4e19abc7"> <br>
+
+<img width="825" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f8a6e16e-6035-49cb-8e53-9aa7956a002d">
+
+<img width="767" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/807b76e3-f740-441b-bf17-5f871396d9ca">
+
+
+**Narrow Down Results Using Happiness Rankings** <br>
+<img width="311" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9c8d22e1-02bc-4444-b338-57e00fd8d1f7"> <br> 
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0081ebb8-37dc-4820-8905-1a7b259e1c5e">
+
+<img width="822" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b021747c-61c9-45fc-9f10-7406db8c5743">
+
+<img width="757" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/464e5355-904a-463a-b5fd-91f5098e74be">
+
+
+**Analyze Alternative Scenarios** <br>
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c501b07e-133d-46e2-bba7-a24fa799688e"> 
+
+<img width="702" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/baf6aba3-6379-4bdb-a4d1-cec27147a800"> 
+
+<img width="703" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9138a292-15f8-421a-a59e-4c18ce2fa475">
+
+<img width="655" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fb9888fa-bb5c-47ed-858e-824c97ec9986">
+
+### Hands-On Activity: Introduction to BigQuery
+<img width="671" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c7737cf6-fed8-468d-ba80-7b7b3f839e60">
+
+**Explore BigQuery** <br>
+For this activity, you will need a BigQuery account. If you haven’t made one already, you can follow the instructions from the [Using BigQuery reading.](https://www.coursera.org/learn/data-preparation/supplement/DYOQK/using-bigquery) Once you have your account, you can start exploring!
+
+**Open your console** <br>
+1. Log in to 
+[BigQuery](https://cloud.google.com/bigquery). 
+
+2. Then, click the Go to console button on the BigQuery homepage. This will open a new tab with your console. <br>
+<img width="615" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1691f1a-de04-4ca3-bdf7-298e1447ad9f">
+
+3.  Take a moment to explore your console. On the left side, you will find the Explorer menu; this includes a search bar you can use to find resources, pinned projects, and the + ADD button. On the right side, you will find the Query Editor. This is where you will input queries and view datasets. You can also find your Job History, Query History, and Saved Queries here. <br>
+<img width="632" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/44882402-c073-4cbb-903b-cb07c81ac890">
+
+
+**Access public data in BigQuery** <br>
+In order to actually start writing queries, you will need some data to work with. Once you’re familiar with the BigQuery interface, you can access a public dataset directly from your console. 
+
+1. In the upper left corner of the screen locate the Explorer tab. <br>
+<img width="303" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/830e8706-03e9-48b1-a0ec-01ed9482dfa0"> <br>
+
+2. Click on the + ADD button in the Explorer menu and navigate down the list in the Add window and select Public Datasets. <br>
+<img width="464" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/66e72029-cf19-48b6-acb9-4253b8dab149"> <br>
+This will open a new menu where you can search public datasets that are already available through Google Cloud. <br>
+<img width="596" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/55377476-4a43-4fe4-a939-345291572f11">
+
+3. In the Marketplace menu you just opened, **type _london bicycle_** in the search box at the top; this will return the London Bicycle Hires dataset from the Greater London Authority. **Click the dataset** for more details. <br>
+<img width="608" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/71a18a21-c56f-418a-97c9-5ca8f09e2268">
+
+3. From the dataset information page, **click the blue VIEW DATASET** button. This will open your console in a new tab with this dataset loaded. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/21a207c0-35fb-44e6-a275-581d1fd99913">
+
+You'll notice that bigquery-public-data is now starred in your Explorer menu. You can now explore and query these public datasets. 
+
+Follow these steps to find and star the bigquery-public-data if you do not have it starred. <br>
+>> 1. Navigate to the Explorer menu in BigQuery. <br>
+2. Type the word public in the search box and enter. <br>
+3. Click "Broaden search to all projects". <br>
+4. Find the bigquery-public-data and click on the star to pin it. <br>
+
+4. Click on the **drop-down arrow** to the left of **bigquery-public-data** and scroll down the list of public datasets until you find the **london_bicycles** data (You may also type **london_bicycles** in the Explorer search bar to quickly locate the dataset). Once located, click on the drop-down arrow next to the dataset, it will list two tables. Click on **cycle_hire**.
+<img width="256" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ec9b6b5d-1134-4783-8808-5530056216b4"> <br>
+This will pull up a new tab in your Query Editor with information about the table schema. 
+
+5. After checking out the table schema, you can take a peek into what data the cycle_hire table contains by clicking on the Preview tab. This will give you a better idea of what kind of data you’ll be working with. <br>
+<img width="635" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc4013a6-f0a6-43ea-81ce-767e5bec8d8c"> <br>
+Once you have finished previewing the data, you can write a query!
+
+
+**Query your data** <br>
+So far, you’ve learned three basic parts of a query: SELECT, FROM, and WHERE. As a refresher, here are what those basic parts represent in the query: <br>
+- **SELECT** is the section of a query that indicates what data you want SQL to return to you
+- **FROM** is the section of a query that indicates which table the desired data comes from. 
+- **WHERE** is the section of a query that indicates any filters you’d like to apply to your dataset
+
+
+**Write a basic query** <br>
+<img width="636" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2225cf03-5ebc-448f-b28a-7c9fe21d3aaf">
+
+**Write a query to answer a question** <br>
+<img width="646" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/55619767-6a9b-42f9-9b82-f1ee670fdb41"> <br>
+<img width="645" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/399eb650-e897-49a1-99e7-5a536b69e172">
+
+
+<img width="640" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3c93c5c5-1c79-454b-a5e9-dba52c7b6537"> <br>
+> [Intro to BigQuery Solutions](https://docs.google.com/document/d/1Rw8gXT0E4Smo4huoOcahX5ZQqV_pV8zgES8Oltatr-Y/template/preview)
+
+<img width="656" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ade93220-03f5-4c06-a53f-8ace4ee7eedb"> <br>
+<img width="666" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2311d107-a02d-42ac-9668-ab9784955518">
+
+
+### Hands-On Activity: Create a custom table in BigQuery
+<img width="669" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba16b9bb-0b21-4912-8a38-0a61436a64ea"> <br>
+> Link to baby names data: [names.zip](https://storage.googleapis.com/gwg-content/gdac006/names.zip)
+
+<img width="688" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/729cb455-900e-4996-a463-de99f39e5127"> <br>
+<img width="677" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/193042c6-8dcd-448e-a439-610b93ceb8da"> <br>
+<img width="675" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a6a2bfb-71a7-4d19-a491-ee72eded86dd"> <br>
+<img width="688" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e589ff2d-fb75-44c1-8e4b-e1008e66428c"> <br> 
+<img width="684" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/846b8862-753f-4d63-97ab-0cf6c38f3182"> <br> 
+<img width="674" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8f73cfcc-a588-4704-ae87-d87d515bf3dc"> <br>
+<img width="686" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ce159608-b96d-4fab-87b6-af6bbaa2c1ce"> <br> 
+
+<img width="688" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c94bdbab-8682-460f-8cd2-6f90c7ae10a9">
+
+
+<img width="690" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/126bf356-2f61-4bd7-8b79-0ca6e06b3a85"> <br>
+<img width="707" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eab34c43-77a5-42e1-9acb-0035063ec0c2">
 
 
 ### In-depth guide: SQL best practices
+
+
+
+
+
 
 
 ### Applying SQL
