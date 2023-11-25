@@ -725,9 +725,11 @@ To get started, access the spreadsheet that contains the data. [spreadsheet](htt
 <img width="692" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/72d5fb71-cf4f-45dc-bd76-3412c415ed9f"> <br> 
 
 
-
-
 ### Practice Quiz: sorting and filtering
+<img width="591" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c5437462-239b-4ec7-8ef0-7425ace4f444"> <br>
+<img width="597" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4c2bf5b3-53a3-4a8a-8918-6ab0f6979ed7"> <br> 
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/01c2ffaf-ff77-48fe-804f-6444fcd1baa7"> <br> 
+<img width="575" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c82f16e-6c5d-4e28-b33a-1180302ddfae"> <br>
 
 
 ## Working with large datasets in SQL
