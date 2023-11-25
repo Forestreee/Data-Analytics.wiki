@@ -720,6 +720,11 @@ To get started, access the spreadsheet that contains the data. [spreadsheet](htt
 
 
 ### Considering databases and spreadsheets for sorting and filtering
+<img width="709" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c0b16db1-139a-4ae9-8d8b-5daae8c14191"> <br>
+<img width="692" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7e6e5182-45ca-4b2e-a377-3c597a964c5a"> <br> 
+<img width="692" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/72d5fb71-cf4f-45dc-bd76-3412c415ed9f"> <br> 
+
+
 
 
 ### Practice Quiz: sorting and filtering
