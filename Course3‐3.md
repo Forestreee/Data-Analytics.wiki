@@ -831,15 +831,66 @@ It is easier to follow along with the course activities if you use BigQuery, but
 - [Getting started with SQLite](https://www.sqlite.org/quickstart.html): This is a quick start guide for using SQLite.
 
 
-
-
-
-
-
-
-
-
 ### How to use BigQuery
+We're going to learn about each part of the BigQuery SQL workspace so you can use it during this course and throughout your career as a data analyst. It's an extremely valuable and widely popular tool, so understanding how it works is super helpful.  Feel free to follow along on your screen as we explore BigQuery. You may notice that my screen appears a little different than yours, since BigQuery is constantly updating its interface. Don't worry if this happens as minor differences won't stop you from understanding the basics. 
+
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ab6b9cbf-5e2f-4cc0-b10d-7f9e34e4686d"> <br> 
+To begin, go to the BigQuery landing page, then login to the account you created earlier. <br> 
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/43e66b79-5934-43c5-a06b-71135e09e2bd"> <br> 
+To begin, go to the BigQuery landing page, then login to the account you created earlier. <br>
+
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/51939c43-5ec5-44c5-b53f-5b58ddfd2fc4"> <br>
+ To navigate to the SQL workspace, select the menu on the left side of the screen and scroll down to the Big Data header. Then hover over the BigQuery label and click ''SQL workspace'' from the drop-down. Now that we're in the SQL workspace, we're going to search for public datasets, select a dataset through the Data Explorer, run a query, and upload our own data for querying. <br> 
+
+Follow these steps to find and pin the **bigquery-public-data**. <br> 
+> _1. Navigate to the **Explorer** menu in BigQuery._ <br>
+_2. Type the word **public** in the search box and enter._ <br>
+_3  Click "Broaden search to all projects"_ <br>
+_4. Find the **bigquery-public-data** and pin it._ <br>
+
+<img width="483" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e500681-0d66-4c53-854e-909a63e9b535"> <br> 
+First, we'll search for a public dataset to use. To select a public dataset, navigate to the Explorer menu on the left side of the screen. Click the "Add Data" button in the upper right of the menu. Then in the drop-down menu, select "Explore public datasets." This will open the marketplace and show you available public datasets.
+
+> _The NOAA Lighting Strike dataset is no longer available to all users. You will not need this specific dataset for future activities or quizzes. However, the same process for finding and using a public dataset still applies._
+
+<img width="409" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6ef0d02f-5a72-43f8-874d-9c3d0b0c1c3d"> <br>
+> Double-check that you have pinned public datasets to your Explorer pane, if it isn't listed, search by name for it.
+
+Let's go to the search marketplace bar and search for noaa_lightning, a dataset we'll use in an upcoming activity. Click on the ''Cloud-to-Ground Lightning Strikes'' dataset. This will give us a description and preview of the dataset which captures observations about lightning activity and weather patterns in the United States. 
+
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4b70d7d6-1bc1-4509-8699-634f87114232"> <br> 
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c8896699-412b-4410-90af-508d1f98c1f0"> <br>
+Click "View dataset." This will bring you back to the SQL workspace and create a tab for the dataset. 
+
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/201a92a9-d795-4ddc-969a-7d36375d495e"> <br>
+We can then move back to the Editor tab we have opened, or click "Compose new query" to begin writing with SQL. On the left, notice that the BigQuery public data drop-down list is in the Explorer menu. 
+
+![image](https://github.com/Forestreee/Data-Analytics/assets/127470270/631648a7-a3c1-4706-b1a5-08e35884646a)
+
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ce3f7b07-c96d-4222-9815-d3f54a8f1b86"> <br> 
+<img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/079394d4-6663-441d-8487-3d8a129c569a"> <br> 
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/62e596f0-6b5c-4b21-a9da-153beafec28f"> <br>
+We can click the arrow to expand the BigQuery data list and pick out a new dataset. Let's select the first dataset in the drop-down list, austin_311. When we do, it expands to show the table within the dataset. We can open the dataset for a preview. The Schema tab contains the names of each column in the dataset. The Details tab contains additional metadata, such as the creation date of the dataset. The Preview tab contains the first rows from the dataset. 
+
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/641b34a2-dfcc-4019-b73c-a1c7884e3433"> <br> 
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/44a38205-0ac0-4278-87aa-69bc0745e899"> <br> 
+On this page, we can click "Query" to automatically create a new editor window with the template for a query already populated. From here, put an asterisk after Select, where our cursor pops up, then run the query. Congratulations, you ran a SQL query in BigQuery. The query you ran returned rows from the dataset which populate in a window beneath the editor interface. Results from any query you run will also display here. Now let's say you have the results of a survey that you want to upload to BigQuery and analyze using SQL.
+
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/99f8ef63-8451-439b-b40c-5fb6e3b4ded9"> <br>
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/797b6fb4-9261-4165-81a6-1aeb5784c843"> <br> 
+To add your own data to BigQuery, choose the ID of the project you want to add to. Select the three vertical dots icon to open options for the project then choose "Create dataset." Name the dataset something that will help you identify it later, such as upload_test_dataset. Then click "Create dataset." 
+
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/17edf66c-87c4-440e-8fa4-d72dfdfcf1ee"> <br>
+Next, go to the Explorer menu and choose the three vertical dots next to the dataset under the Projects drop-down.
+> <img width="689" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f57c1a78-7809-4d40-b61e-5e60b3cd7399">
+
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d06fbcad-ab7a-4d1c-b1f5-aae98f6ee52e"> <br>
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c0221a91-6a72-451f-a66c-7e3341d1c2b7"> <br>
+<img width="457" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/50038de0-f83e-4d60-971f-72cccb37c5c8"> <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/82eff3eb-4b37-4cd4-95e6-1bfc3de9df6e"> <br>
+ Now we'll select the icon for create table, which opens a pop-up window. Under Source and create table from, select "Upload" or whichever method you prefer to upload your data. Here, we can upload any data file, such as a CSV file. Let's give our table a helpful name such as test_table. Make sure that the schema is set to auto detect and select "Create table." 
+
+There's more to come with BigQuery. Feel free to re-watch this video anytime and keep practicing. See you soon.
 
 
 ### Hands-on Guided Project: Select a New City Using BigQuery
