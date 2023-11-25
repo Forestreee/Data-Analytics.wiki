@@ -1159,22 +1159,11 @@ These best practices include guidelines for writing SQL queries, developing docu
 
 
 **Capitalization and case sensitivity** <br>
-With SQL, capitalization usually doesn’t matter. You could write SELECT or select or SeLeCT. They all work! But if you use capitalization as part of a consistent style your queries will  look more professional.
+<img width="656" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e2a13b10-7e0b-46ab-9ddb-80ad9d8b5a32">
 
-To write SQL queries like a pro, it is always a good idea to use all caps for clause starters (e.g., SELECT, FROM, WHERE, etc.). Functions should also be in all caps (e.g., SUM()). Column names should be all lowercase (refer to the section on snake_case later in this guide). Table names should be in CamelCase (refer to the section on CamelCase later in this guide). This helps keep your queries consistent and easier to read while not impacting the data that will be pulled when you run them. The only time that capitalization does matter is when it is inside quotes (more on quotes below).
+**Single or double quotes: '' or " "** <br>
+<img width="654" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/80510ad8-92ef-421c-b0c1-cd301cea7590">
 
-Vendors of SQL databases may use slightly different variations of SQL. These variations are called SQL dialects. Some **SQL dialects** are case sensitive. BigQuery is one of them. Vertica is another. But most, like MySQL, PostgreSQL, and SQL Server, aren’t case sensitive. This means if you searched for country_code = ‘us’, it will return all entries that have 'us', 'uS', 'Us', and 'US'. This isn’t the case with BigQuery. BigQuery is case sensitive, so that same search would only return entries where the country_code is exactly 'us'. If the country_code is 'US', BigQuery wouldn’t return those entries as part of your result.
-
-
-**Single or double quotes: '' or " "**
-For the most part, it also doesn’t matter if you use single quotes ' ' or double quotes " " when referring to strings. For example, SELECT is a clause starter. If you put SELECT in quotes like 'SELECT' or "SELECT", then SQL will treat it as a text string. Your query will return an error because your query needs a SELECT clause. 
-
-But there are two situations where it does matter what kind of quotes you use: <br> 
-1. When you want strings to be identifiable in any SQL dialect 
-2. When your string contains an apostrophe or quotation marks <br>
-Within each SQL dialect there are rules for what is accepted and what isn’t. But a general rule across almost all SQL dialects is to use single quotes for strings. This helps get rid of a lot of confusion. So if we want to reference the country US in a WHERE clause (e.g., country_code = 'US'), then use single quotes around the string 'US'.
-
-The second situation is when your string has quotes inside it. Suppose you have a column of favorite foods in a table called FavoriteFoods and the other column corresponds to each friend. <br>
 <img width="616" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/734ebeb5-622d-4c14-a454-94298f9366ca">
 
 <img width="642" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/34c93843-d2f6-42a4-819b-1845b549b93c"> <br>
@@ -1211,16 +1200,39 @@ You can begin with these resources: <br>
 
 
 ### Applying SQL
+<img width="680" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5d3eb699-e9b1-4bc9-b8dc-1b42b36cc027">
 
+<img width="661" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dd199e7d-9d1c-44ea-9fac-dd41b6d375ae">
 
+<img width="652" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eff46e2b-0067-4cb0-b1ea-61b342fe9c03"> <br>
+<img width="658" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7a7375d9-c87a-4373-b3e6-720e3de84da1"> <br>
+<img width="654" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3a18742b-9b79-4d90-b12b-8cf6ce8c04cb">
 
+**Choose a table** <br>
+<img width="660" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d05ad6d6-7ba2-4e80-bfae-8861113fe94a"> <br>
+<img width="671" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c19b75f4-26a8-4eb4-ad59-c9dc74132ef3"> <br>
 
+**Write a query** <br>
+<img width="664" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/58243fef-4859-40e1-9aef-35fc63f1e760"> <br> 
+<img width="665" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ada2f4f2-f3aa-4bf6-8929-f994bd02d680">
 
-
-
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4d2bae56-1d76-4c1e-b542-837966f57ef9"> <br> 
+<img width="619" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c1ed8699-f800-4cbb-9ce7-8374991383eb">
 
 
 ### Test your knowledge on using SQL with large datasets
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bfb83b3b-0a9b-40b4-9811-d61e67e4262b"> <br>
+<img width="322" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e0cd2152-7cc9-43a3-8c3b-762c9efbf73d"> <br>
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3e1c89a2-c504-4b41-8898-7a93142cf5b8"> <br>
+<img width="583" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fbc9bf91-a5d1-4383-a2a6-ec9594b2f255">
+
+### Weekly Challenge 
+
+
+***
+
+[Course 3 Module 3 Glossary_DA terms and definitions](https://docs.google.com/document/d/1TYydDqJIHiVMEjpOX7tI5VNsaqteiyZM97cz7VZuXqQ/template/preview)
+
 
 
 
