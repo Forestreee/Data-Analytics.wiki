@@ -223,14 +223,32 @@ If your company is global, you wouldn't want to use data limited to travel in ju
 
 
 ### What to do when you find an issue with your data
+<img width="488" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f672595c-f945-45f7-91bd-1121e955caa3">
 
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75eec65d-8f32-4079-a435-acb63923fd0c">
 
+**Data issue 1: no data** <br>
+| **Possible Solutions**                                                                                                                            | **Examples of solutions in real life**                                                                                                                                         |
+|-----------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Gather the data on a small scale to perform a preliminary analysis and then request additional time to complete the analysis after you have collected more data. | If you are surveying employees about what they think about a new performance and bonus plan, use a sample for a preliminary analysis. Then, ask for another 3 weeks to collect the data from all employees. |
+| If there isn’t time to collect data, perform the analysis using proxy data from other datasets. This is the most common workaround.                | If you are analyzing peak travel times for commuters but don’t have the data for a particular city, use the data from another city with a similar size and demographic. |
 
+**Data issue 2: too little data** <br>
+| **Possible Solutions**                                                           | **Examples of solutions in real life**                                                                                                                        |
+|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| Do the analysis using proxy data along with actual data.                      | If you are analyzing trends for owners of golden retrievers, make your dataset larger by including the data from owners of labradors. |
+| Adjust your analysis to align with the data you already have.                 | If you are missing data for 18-to 24-year-olds, do the analysis but note the following limitation in your report: this conclusion applies to adults 25 years and older only. |
 
+**Data issue 3: wrong data, including data with errors***
+| **Possible Solutions**                                                                                                           | **Examples of solutions in real life**                                                                                                                                                                 |
+|-------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| If you have the wrong data because requirements were misunderstood, communicate the requirements again.                     | If you need the data for female voters and received the data for male voters, restate your needs.                                                                          |
+| Identify errors in the data and, if possible, correct them at the source by looking for a pattern in the errors.             | If your data is in a spreadsheet and there is a conditional statement or boolean causing calculations to be wrong, change the conditional statement instead of just fixing the calculated values. |
+| If you can’t correct data errors yourself, you can ignore the wrong data and go ahead with the analysis if your sample size is still large enough and ignoring the data won’t cause systematic bias. | If your dataset was translated from a different language and some of the translations don’t make sense, ignore the data with bad translation and go ahead with the analysis of the other data. |
 
+* _Important note: sometimes data with errors can be a warning sign that the data isn’t reliable. Use your best judgment._
 
-
-
+<img width="511" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/48609762-1599-447e-aca4-f6c110579a95">
 
 
 ### The importance of sample size
