@@ -154,73 +154,72 @@ But before digging into any analysis, you need to consider a few limitations tha
  Learning how to deal with data issues while staying focused on your objective will help set you up for success in your career as a data analyst. And your path to success continues. Next step, you'll learn more about aligning data to objectives. Keep it up!
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### Well-aligned objectives and data
+<img width="489" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5de057b3-48e2-49d2-badd-9fe2dcaa078e">
 
+<img width="507" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dd8e2afd-9f5d-4052-91b8-8ae4b0943c8f">
 
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dcb85543-8c3a-46d8-a6a3-33d69bb24123">
 
+<img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/92e98cf5-14d3-4c2d-b497-66f099a37570"> <br>
+> **Pro tip 1** <br>
+In the above process, the analyst could use VLOOKUP to look up the data in Steps 1, 2, and 3 to populate the values in the spreadsheet in Step 4. 
+[VLOOKUP](https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1) is a spreadsheet function that searches for a certain value in a column to return a related piece of information. Using VLOOKUP can save a lot of time; without it, you have to look up dates and names manually. <br> 
+- Refer to the [VLOOKUP](https://support.google.com/docs/answer/3093318?hl=en)
+ page in the Google Help Center for how to use the function in Google Sheets.
 
+> **Pro tip 2** <br>
+In Step 4 of the above process, the analyst could use the DATEDIF function to automatically calculate the difference between the dates in column C and column D. The function can calculate the number of days between two dates. <br> 
+- Refer to the Microsoft Support 
+[DATEDIF](https://support.microsoft.com/en-us/office/datedif-function-25dba1a4-2812-480b-84dd-8b32a451b35c) page for how to use the function in Excel. The [DAYS360](https://support.microsoft.com/en-us/office/days360-function-b9a509fd-49ef-407e-94df-0cbda5718c2a) function does the same thing in  accounting spreadsheets that use a 360-day year (twelve 30-day months). <br> 
+- Refer to the [DATEDIF](https://support.google.com/docs/answer/6055612?hl=en)
+ page in the Google Help Center for how to use the function in Google Sheets.
 
+<img width="504" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/237d0991-3603-49ec-aad3-a6e14a36339b">
 
-
-
-
-
-
-
-
-
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/18d0efb2-91c8-4235-97f8-9cbdeb3f30a9">
 
 
 ### Practice Quiz: data integrity and analytics objectives
+<img width="495" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a8e8d2e1-a601-43d5-a9d6-c0bd63474dd8">
 
+<img width="393" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7a13ca13-42a4-4d63-ac86-0d0757a10b80">
 
-
-
-
-
-
-
+<img width="640" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/677e5224-eb53-4875-ad49-97ea9f123a89">
 
 
 ## Overcoming the challenges of insufficient data
 ### Dealing with insufficient data
+Every analyst has been in a situation where there is insufficient data to help with their business objective. Considering how much data is generated every day, it may be hard to believe, but it's true. <br>
+ <img width="378" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c8b4d182-8dc7-4679-b65e-f0902c3102c1"> <br>
+ So let's discuss what you can do when you have insufficient data. We'll cover how to set limits for the scope of your analysis and what data you should include.
 
+ At one point, I was a data analyst at a support center. Every day, we received customer questions, which were logged in as support tickets. I was asked to forecast the number of support tickets coming in per month to figure out how many additional people we needed to hire. It was very important that we had sufficient data spanning back at least a couple of years because I had to account for year-to-year and seasonal changes. <br>
+  If I just had the current year's data available, I wouldn't have known that a spike in January is common and has to do with people asking for refunds after the holidays. Because I had sufficient data, I was able to suggest we hire more people in January to prepare. <br>
+ Challenges are bound to come up, but the good news is that once you know your business objective, you'll be able to recognize whether you have enough data. And if you don't, you'll be able to deal with it before you start your analysis. 
 
+ Now, let's check out some of those limitations you might come across and how you can handle different types of insufficient data. <br>
+<img width="278" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a813bae2-8650-4256-a394-12de6ccd7518"> <br>
+> Say you're working in the tourism industry, and you need to find out which travel plans are searched most often. If you only use data from one booking site, you're limiting yourself to data from just one source. 
 
+> Other booking sites might show different trends that you would want to consider for your analysis. If a limitation like this impacts your analysis, you can stop and go back to your stakeholders to figure out a plan. <br>
+ If your data set keeps updating, that means the data is still incoming and might not be complete. So if there's a brand new tourist attraction that you're analyzing interest and attendance for, there's probably not enough data for you to determine trends. 
+>> For example, you might want to wait a month to gather data. Or you can check in with the stakeholders and ask about adjusting the objective. 
+>>> For example, you might analyze trends from week to week instead of month to month. You could also base your analysis on trends over the past three months and say, "Here's what attendance at the attraction for month four could look like."
 
+> You might not have enough data to know if this number is too low or too high. But you would tell stakeholders that it's your best estimate based on the data that you currently have. On the other hand, your data could be older and no longer be relevant. Outdated data about customer satisfaction won't include the most recent responses. 
 
+> So you'll be relying on the ratings for hotels or vacation rentals that might no longer be accurate. In this case, your best bet might be to find a new data set to work with. Data that's geographically-limited could also be unreliable.
 
+If your company is global, you wouldn't want to use data limited to travel in just one country. You would want a data set that includes all countries. So that's just a few of the most common limitations you'll come across and some ways you can address them. 
+
+<img width="369" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5ab4d634-6c5d-43f9-84c6-35a8e5e1ba61"> <br> 
+ You can identify trends with the available data or wait for more data if time allows; you can talk with stakeholders and adjust your objective; or you can look for a new data set.
+ The need to take these steps will depend on your role in your company and possibly the needs of the wider industry. But learning how to deal with insufficient data is always a great way to set yourself up for success. 
+ 
+<img width="512" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/45a2e4d4-a7c8-4645-942d-ea2a3dcaa744">
+
+ Your data analyst powers are growing stronger. And just in time. After you learn more about limitations and solutions, you'll learn about statistical power, another fantastic tool for you to use. See you soon!
 
 
 ### What to do when you find an issue with your data
