@@ -42,45 +42,134 @@ Which means it's time for us to explore the Process phase, and I'm here to guide
 
 
 ### Course syllabus
+**Course content** <br> 
+ Course 4 – Process Data from Dirty to Clean 
 
+1. **Ensuring data integrity**. Data integrity is necessary to ensure a successful analysis. In this part of the course, you will explore methods and steps that analysts take to check data for integrity. This includes knowing what to do when you have an insufficient amount of data. You will also learn about sample size, avoiding sample bias, and using random samples. All of these measures also help to ensure a successful data analysis.
 
+2. **Understanding clean data**. Every data analyst wants clean data to work with when performing an analysis. In this part of the course, you will learn the difference between clean and dirty data. You will practice data cleaning techniques in spreadsheets and other tools.
 
+3. **Cleaning data using SQL**. Knowing a variety of ways to clean data can make an analyst’s job much easier. In this part of the course, you will use SQL to clean data from databases. You will explore how SQL queries and functions can be used to clean and transform your data before an analysis.
 
+4. **Verifying and reporting cleaning results**. Cleaning data is an important step in the data analysis process. In this part of the course, you will verify that data is clean and report data cleaning results. With verified clean data, you will be ready for the next step in the data analysis process.
+
+5. **(Optional) Adding data to your resume**. Creating an effective resume will help you in your data analytics career. In this part of the course, you will learn all about the job application process. Your focus will be on building a resume that highlights your strengths and relevant experience. 
+
+6. **Completing the Course Challenge**. At the end of this course, you will be able to apply what you have learned in the Course Challenge. The Course Challenge will ask you questions about the key concepts and then will give you an opportunity to put them into practice as you go through prepared scenarios.
 
 
 ## Data integrity and analytics objectives
 ### Why data integrity is important
+ Welcome back. We're going to discuss data integrity and some risks you might run into as a data analyst.
+ 
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bd93a64d-8e8b-42f7-a89d-2ed61d4244be"> <br>
+ A strong analysis depends on the integrity of the data. If the data you're using is compromised in any way, your analysis won't be as strong as it should be. 
 
+<img width="415" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eb697f68-844e-482e-a406-7df8a537aa0b"> <br>
+ Data integrity is the accuracy, completeness, consistency, and trustworthiness of data throughout its lifecycle. That might sound like a lot of qualities for the data to live up to. But trust me, it's worth it to check for them all before proceeding with your analysis.  Otherwise, your analysis could be wrong. Not because you did something wrong, but because the data you were working with was wrong to begin with.  
 
+ When data integrity is low, it can cause anything from the loss of a single pixel in an image to an incorrect medical decision.  In some cases, one missing piece can make all of your data useless. Data integrity can be compromised in lots of different ways. <br>  
+ <img width="116" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f5c54d73-d50d-45cb-bfd3-ec86d8024d68"> <br>
+ There's a chance data can be compromised every time it's replicated, transferred, or manipulated in any way.
 
+<img width="419" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e981bc19-2190-492c-90c4-9a7e157e1bd2"> <br>
+ Data replication is the process of storing data in multiple locations. If you're replicating data at different times in different places, there's a chance your data will be out of sync. This data lacks integrity because different people might not be using the same data for their findings, which can cause inconsistencies.
 
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/708421de-9a5f-4411-a15b-fbcc88f352d6"> <br>
+  There's also the issue of data transfer, which is the process of copying data from a storage device to memory, or from one computer to another. If your data transfer is interrupted, you might end up with an incomplete data set, which might not be useful for your needs. 
 
+<img width="400" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fcf2f5f5-92b6-4987-a162-2d16af391b4d"> <br>
+ The data manipulation process involves changing the data to make it more organized and easier to read. Data manipulation is meant to make the data analysis process more efficient, but an error during the process can compromise the efficiency.
 
+<img width="378" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/513a1f25-d9cd-4e98-af9a-e64005ce024e"> <br>
+  Finally, data can also be compromised through human error, viruses, malware, hacking, and system failures, which can all lead to even more headaches. I'll stop there. That's enough potentially bad news to digest. 
 
+<img width="468" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c23c6f2c-386f-4b2a-a08f-f81cf0e6573e"> <br>
+  Let's move on to some potentially good news. In a lot of companies, the data warehouse or data engineering team takes care of ensuring data integrity. 
 
+ Coming up, we'll learn about checking data integrity as a data analyst. But rest assured, someone else will usually have your back too. After you've found out what data you're working with, it's important to double-check that your data is complete and valid before analysis. <br>
+ This will help ensure that your analysis and eventual conclusions are accurate. Checking data integrity is a vital step in processing your data to get it ready for analysis, whether you or someone else at your company is doing it. Coming up, you'll learn even more about data integrity. See you soon!
 
 
 ### More about data integrity and compliance
 
+<img width="492" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/897a38ca-8eca-43e4-b2da-23be1e7040ee">
+
+<img width="488" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ddfa2cd7-0827-4c80-b3c5-10b41322f5ef">
+
+<img width="496" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eb49933a-6ad4-4c0f-ab53-2130a8dea740">
+
+**Reference: Data constraints and examples** <br>
+hashtags# data type, data range, mandatory, unique, regular expression(regex) patterns, cross-field validation, primary-key, set-membership, foreign-key, accuracy, completeness, consistency 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+| Constraint Type        | Definition                                                                                        | Examples                                                                                           |
+|------------------------|--------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| Data Type              | Values must be of a certain type: date, number, percentage, Boolean, etc.                          | If the data type is a date, a single number like 30 would fail the constraint and be invalid      |
+| Data Range             | Values must fall between predefined maximum and minimum values                                    | If the data range is 10-20, a value of 30 would fail the constraint and be invalid                |
+| Mandatory              | Values can’t be left blank or empty                                                               | If age is mandatory, that value must be filled in                                                    |
+| Unique                 | Values can’t have a duplicate                                                                    | Two people can’t have the same mobile phone number within the same service area                    |
+| Regex Patterns         | Values must match a prescribed pattern                                                           | A phone number must match ###-###-#### (no other characters allowed)                               |
+| Cross-Field Validation | Certain conditions for multiple fields must be satisfied                                         | Values are percentages and values from multiple fields must add up to 100%                          |
+| Primary Key            | (Databases only) Value must be unique per column                                                 | A database table can’t have two rows with the same primary key value                                 |
+| Set-Membership         | (Databases only) Values for a column must come from a set of discrete values                       | Value for a column must be set to Yes, No, or Not Applicable                                         |
+| Foreign Key            | (Databases only) Values for a column must be unique values coming from a column in another table | In a U.S. taxpayer database, the State column must be a valid state or territory from a States table |
+| Accuracy               | The degree to which the data conforms to the actual entity being measured or described             | If values for zip codes are validated by street location, the accuracy of the data goes up           |
+| Completeness           | The degree to which the data contains all desired components or measures                          | If data for personal profiles require hair and eye color, and both are collected, the data is complete |
+| Consistency            | The degree to which the data is repeatable from different points of entry or collection           | If a customer has the same address in the sales and repair databases, the data is consistent          |
 
 
 ### Balancing objectives with data integrity
+It's good to remember to check for data integrity.
+<img width="342" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/860fdc48-fecc-494d-a8b2-439ccfc25640"> <br>
+ It's also important to check that the data you use aligns with the business objective. <br>
+ This adds another layer to the maintenance of data integrity because the data you're using might have limitations that you'll need to deal with. The process of matching data to business objectives can actually be pretty straightforward.
+
+<img width="336" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/136cf405-47c5-4193-bbe7-7ece4b904fbb"> <br>
+ Here's a quick example. Let's say you're an analyst for a business that produces and sells auto parts.
+
+<img width="342" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8bb9c7d9-f975-402e-a325-df42467f0722"> <br>
+ If you need to address a question about the revenue generated by the sale of a certain part, then you'd pull up the revenue table from the data set.
+
+<img width="334" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/af032be5-a4f6-41bd-bc61-ade8cd536759"> <br>
+ If the question is about customer reviews, then you'd pull up the reviews table to analyze the average ratings.
+
+But before digging into any analysis, you need to consider a few limitations that might affect it. If the data hasn't been cleaned properly, then you won't be able to use it yet. You would need to wait until a thorough cleaning has been done. 
+
+<img width="122" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/083ecbda-7d41-4bce-9f8e-d2b623c1501e"> <br>
+ Now, let's say you're trying to find how much an average customer spends. You notice the same customer's data showing up in more than one row. 
+  To fix this, you might need to change the format of the data, or you might need to change the way you calculate the average. Otherwise, it will seem like the data is for two different people, and you'll be stuck with misleading calculations.
+
+<img width="134" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/27a76841-6a90-4999-8842-ac07d529c23e"> <br>
+ You might also realize there's not enough data to complete an accurate analysis. Maybe you only have a couple of months' worth of sales data. There's a slim chance you could wait for more data, but it's more likely that you'll have to change your process or find alternate sources of data while still meeting your objective.
+
+<img width="386" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/90f1ca16-5b36-4c64-a768-8a5020ef7902"> <br>
+ I like to think of a data set like a picture. Take this picture. What are we looking at? Unless you're an expert traveler or know the area, it may be hard to pick out from just these two images.
+
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a7fb3f4b-fff7-4329-b6e5-2875a6a6885a"> <br>
+ Visually, it's very clear when we aren't seeing the whole picture. When you get the complete picture, you realize... you're in London!
+ 
+ With incomplete data, it's hard to see the whole picture to get a real sense of what is going on. We sometimes trust data because if it comes to us in rows and columns, it seems like everything we need is there if we just query it. But that's just not true. I remember a time when I found out I didn't have enough data and had to find a solution.
+ I was working for an online retail company and was asked to figure out how to shorten customer purchase to delivery time. Faster delivery times usually lead to happier customers. When I checked the data set, I found very limited tracking information. We were missing some pretty key details. So the data engineers and I created new processes to track additional information, like the number of stops in a journey. Using this data, we reduced the time it took from purchase to delivery and saw an improvement in customer satisfaction. That felt pretty great! Learning how to deal with data issues while staying focused on your objective will help set you up for success in your career as a data analyst. And your path to success continues. Next step, you'll learn more about aligning data to objectives. Keep it up!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
