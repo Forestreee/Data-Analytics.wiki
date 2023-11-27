@@ -575,6 +575,11 @@ Margin of error is used to determine how close your sample’s result is to what
 
 <img width="685" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d0d74f8b-12d6-41d4-8fee-5130c0cfad6d">
 
+<img width="696" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b1875a2c-4278-42a6-8dd1-2893377ab058"> <br>
+> data that is geographically limited
+
+<img width="672" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3bd319b0-0d28-4d8c-9dd0-6cd666afa915">
+
 
 
 
