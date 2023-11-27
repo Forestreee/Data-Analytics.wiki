@@ -285,7 +285,7 @@ Using random sampling can help address some of those issues with sampling bias. 
   Going back to our cat owners again, using a random sample of cat owners means cat owners of every type have an equal chance of being chosen. Cat owners who live in apartments in Ontario would have the same chance of being represented as those who live in houses in Alberta.
 
  As a data analyst, you'll find that creating sample sizes usually takes place before you even get to the data. But it's still good for you to know that the data you are going to analyze is representative of the population and works with your objective. <br>
- It's also good to know what's coming up in your data journey. In the next video, you'll have an option to become even more comfortable with sample sizes. See you there.
+ It's also good to know what's coming up in your data journey. In the next session, you'll have an option to become even more comfortable with sample sizes. See you there.
 
  <img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f9c7fddf-821b-4a7b-95b9-1c14f9be9a58"> <br>
  <img width="577" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06181e00-b52c-47e7-809f-1bb467565b09">
@@ -426,7 +426,7 @@ As with all other kinds of datasets, be on the lookout for duplicate data and â€
 
 
 ### Determine the best sample size
-Great to see you again. In this video, we'll go into more detail about sample sizes and data integrity. If you've ever been to a store that hands out samples, you know it's one of life's little pleasures. For me, anyway! Those small samples are also a very smart way for businesses to learn more about their products from customers without having to give everyone a free sample. <br>
+Great to see you again. Here, we'll go into more detail about sample sizes and data integrity. If you've ever been to a store that hands out samples, you know it's one of life's little pleasures. For me, anyway! Those small samples are also a very smart way for businesses to learn more about their products from customers without having to give everyone a free sample. <br>
  A lot of organizations use sample sizes in a similar way. They take one part of something larger. In this case, a sample of a population. Sometimes they'll perform complex tests on their data to see if it meets their business objectives.  We won't go into all the calculations needed to do this effectively. Instead, we'll focus on a "big picture" look at the process and what it involves. 
 
 <img width="338" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e11a6f5-d089-4e2e-a1b9-fb98760e5da5"> <br>
@@ -461,47 +461,67 @@ All we need to do is input the numbers for our population, confidence level, and
 
 Feel free to practice with an online calculator. Knowing sample size and how to find it will help you when you work with data. We've got more useful knowledge coming your way, including learning about margin of error. See you soon!
 
+<img width="557" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a5f0389a-bfe9-447d-aac8-69ff94ca1ee9">
+
 
 ### Sample size calculator
+<img width="489" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f9d048bd-b137-4134-82ab-75163c178330"> <br>
+- **Confidence level**: The probability that your sample size accurately reflects the greater population.
+- **Margin of error**: The maximum amount that the sample results are expected to differ from those of the actual population.
+- **Population**: This is the total number you hope to pull your sample from.
+- **Sample**: A part of a population that is representative of the population.
+- **Estimated response rate**: If you are running a survey of individuals, this is the percentage of people you expect will complete your survey out of those who received the survey.
 
+**How to use a sample size calculator** <br>
+In order to use a sample size calculator, you need to have the population size, confidence level, and the acceptable margin of error already decided so you can input them into the tool. If this information is ready to go, check out these sample size calculators below: <br> 
+- [Sample size calculator by surveymonkey.com](https://www.surveymonkey.com/mp/sample-size-calculator/)
+- [Sample size calculator by raosoft.com](http://www.raosoft.com/samplesize.html)
 
-
-
-
-
-
-
+<img width="498" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/94da0ac2-6637-4061-bd7e-a04f0edb109c">
 
 
 ### Practice Quiz: testing your data
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="707" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/81244a79-01c1-43ce-8aa2-113e1d439168">
 
 
 ## Consider the margin of error
 ### Evaluate the reliability of your data
+Hey there! Earlier, we touched on the margin of error without explaining it completely. Well, here we're going to right that wrong by explaining the margin of error more. We'll even include an example of how to calculate it.
 
+ As a data analyst, it's important for you to figure out sample size and variables like confidence level and margin of error before running any kind of test or survey. It's the best way to make sure your results are objective, and it gives you a better chance of getting statistically significant results. But if you already know the sample size, like when you're given survey results to analyze, you can calculate the margin of error yourself. Then you'll have a better idea of how much of a difference there is between your sample and your population. 
+ 
+ We'll start at the beginning with a more complete definition. <br>
+<img width="385" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e45c2833-66ca-4328-bf2f-19609636bbb7"> <br>
+ Margin of error is the maximum that the sample results are expected to differ from those of the actual population. <br>
+ Let's think about an example of margin of error. It would be great to survey or test an entire population, but it's usually impossible or impractical to do this. So instead, we take a sample of the larger population. Based on the sample size, the resulting margin of error will tell us how different the results might be compared to the results if we had surveyed the entire population. <br>
+ Margin of error helps you understand how reliable the data from your hypothesis testing is. The closer to zero the margin of error, the closer your results from your sample would match results from the overall population.
 
+> For example, let's say you completed a nationwide survey using a sample of the population. You asked people who work five-day workweeks whether they like the idea of a four-day workweek. <br>
+ <img width="289" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75fe43d3-80e4-4472-816f-5dfaa4bb634e"> <br>
+ So your survey tells you that 60% prefer a four-day workweek. <br>
+<img width="273" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/29818c27-8c93-4bbd-bca7-c04673d9cb94"> <br>
+ The margin of error was 10%, which tells us that between 50 and 70% like the idea. So if we were to survey all five-day workers nationwide, between 50 and 70% would agree with our results. Keep in mind that our range is between 50 and 70%. That's because the margin of error is counted in both directions from the survey results of 60%. <br>
+>> If you set up a 95% confidence level for your survey, there'll be a 95% chance that the entire population's responses will fall between 50 and 70% saying, yes, they want a four-day workweek. <br>
+ Since your margin of error overlaps with that 50% mark, you can't say for sure that the public likes the idea of a four-day workweek. In that case, you'd have to say your survey was inconclusive. <br>
+ Now, if you wanted a lower margin of error, say 5%, with a range between 55 and 65%, you could increase the sample size. But if you've already been given the sample size, you can calculate the margin of error yourself. <br>
+ Then you can decide yourself how much of a chance your results have of being statistically significant based on your margin of error. In general, the more people you include in your survey, the more likely your sample is representative of the entire population.
 
+Decreasing the confidence level would also have the same effect, but that would also make it less likely that your survey is accurate. <br>
+<img width="374" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5dbe4433-b018-4c86-8c33-e9f2ad3385b2"> <br> 
+So to calculate margin of error, you need three things: population size, sample size, and confidence level. And just like with sample size, you can find lots of calculators online by searching "margin of error calculator." <br>
+> But we'll show you in a spreadsheet, just like we did when we calculated sample size.<br>
+ Lets say you're running a study on the effectiveness of a new drug. <br>
+<img width="158" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9783d84b-8f29-40cb-8185-41988205b613"> <br>
+ You have a sample size of 500 participants whose condition affects 1% of the world's population. That's about 80 million people, which is the population for your study. Since it's a drug study, you need to have a confidence level of 99%. ou also need a low margin of error. 
 
+>> To calculate the margin of error in the same spreadsheet as the instructor, click the link ["Template"](https://docs.google.com/spreadsheets/d/1gdhfyA3_vMnQ1cDaGSCshXd5ezLtVPfLhxc9STGq6B8/template/preview). You can try entering different values to see how the margin of error changes.
 
+> <img width="410" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0a1c6170-0acb-4f96-864e-cf2e08a7e97a"> <br>
+ Let's calculate it. We'll put the numbers for population, confidence level, and sample size, in the appropriate spreadsheet cells. And our result is a margin of error of close to 6%, plus or minus. When the drug study is complete, you'd apply the margin of error to your results to determine how reliable your results might be.
 
+ Calculators like this one in the spreadsheet are just one of the many tools you can use to ensure data integrity. And it's also good to remember that checking for data integrity and aligning the data with your objectives will put you in good shape to complete your analysis. 
 
-
-
-
-
+ Knowing about sample size, statistical power, margin of error, and other topics we've covered will help your analysis run smoothly. That's a lot of new concepts to take in. If you'd like to review them at any time, you can find them all in the glossary, or feel free to rewatch the video! Soon you'll explore the ins and outs of clean data. The data adventure keeps moving! I'm so glad you're moving along with it. You got this!
 
 ### All about margin of error
 
