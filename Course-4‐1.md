@@ -561,6 +561,19 @@ Margin of error is used to determine how close your sample’s result is to what
 
 ## Module 1 Challenge
 
+<img width="693" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ed69c5cf-925a-4ff1-95c2-23c957d01085"> <br>
+> data transfer, median age
+
+<img width="697" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7a324a2b-4d2a-4e48-a7a4-53024eba9c51"> <br>
+> data that keeps updating
+
+<img width="676" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2333856d-36f4-48c3-82b1-309f9fa094c0">
+
+
+<img width="609" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/80046151-8dcb-4835-b134-ecc9b10dbc34"> <br>
+> all diners
+
+<img width="685" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d0d74f8b-12d6-41d4-8fee-5130c0cfad6d">
 
 
 
