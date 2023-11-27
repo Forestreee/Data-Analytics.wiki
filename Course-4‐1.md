@@ -581,15 +581,16 @@ Margin of error is used to determine how close your sample’s result is to what
 <img width="672" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3bd319b0-0d28-4d8c-9dd0-6cd666afa915"> <br>
 > margine of error
 
+<img width="517" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/efa599e9-67eb-4e1f-9845-353f14604ad3"> <br>
+> data replication
 
+<img width="699" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5a96c738-1772-4527-8a81-e9c3842a6325">
 
+<img width="664" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a105db9e-8543-476b-8e31-1435c2135d73">
 
+<img width="669" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/646b7064-f5b8-4bad-ae28-006730804a50">
 
-
-
-
-
-
+<img width="693" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc070634-2e23-4c0f-9f16-b0218321c20b">
 
 
 ***
