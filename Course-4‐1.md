@@ -252,25 +252,65 @@ If your company is global, you wouldn't want to use data limited to travel in ju
 
 
 ### The importance of sample size
+ Okay, earlier we talked about having the right kind of data to meet your business objective and the importance of having the right amount of data to make sure your analysis is as accurate as possible. 
 
+ <img width="335" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/109e372a-47bd-441e-a7d0-67ac01adab3f"> <br>
+  You might remember that for data analysts, a population is all possible data values in a certain dataset.
+ . If you're able to use 100 percent of a population in your analysis, that's great. But sometimes collecting information about an entire population just isn't possible. It's too time-consuming or expensive. <br>
+> <img width="301" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d340ffd0-c619-412b-9da9-ca5115922a21"> <br>
+  For example, let's say a global organization wants to know more about pet owners who have cats. <br>
+<img width="409" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d7a87e8e-2ae2-48c7-a25e-16ed45aa6ed7"> <br>
+  You're tasked with finding out which kinds of toys cat owners in Canada prefer. But there's millions of cat owners in Canada, so getting data from all of them would be a huge challenge. 
 
+<img width="344" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a5cfcb8c-08ed-475d-ae4b-87e58dd23614"> <br>
+  Fear not! Allow me to introduce you to... sample size! When you use sample size or a sample, you use a part of a population that's representative of the population. <br>
+ The goal is to get enough information from a small group within a population to make predictions or conclusions about the whole population. <br>
+ The sample size helps ensure the degree to which you can be confident that your conclusions accurately represent the population. 
 
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fd372b9f-be07-47d4-8dc6-3e06c4ce3aa2"> <br> 
+<img width="429" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/397918f3-035d-4140-b2d2-593407b9b393">
+ The sample size helps ensure the degree to which you can be confident that your conclusions accurately represent the population. For the data on cat owners, a sample size might contain data about hundreds or thousands of people rather than millions. Using a sample for analysis is more cost-effective and takes less time.
+  If done carefully and thoughtfully, you can get the same results using a sample size instead of trying to hunt down every single cat owner to find out their favorite cat toys. 
 
+ There is a potential downside, though. When you only use a small sample of a population, it can lead to uncertainty. You can't really be 100 percent sure that your statistics are a complete and accurate representation of the population.  This leads to sampling bias, which we covered earlier in the program. <br>  
+<img width="369" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b937cbd-4584-4f6e-8072-6e4fa497666c"> <br>  
+  Sampling bias is when a sample isn't representative of the population as a whole. This means some members of the population are being overrepresented or underrepresented. <br> 
+<img width="418" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06ebc19c-0029-4bf3-80b8-088f592982f1"> <br>
+  For example, if the survey used to collect data from cat owners only included people with smartphones, then cat owners who don't have a smartphone wouldn't be represented in the data. <br>
+ 
+Using random sampling can help address some of those issues with sampling bias. <br>
+<img width="358" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3dd25815-91de-4cdc-97c3-9b39e13bd8eb"> <br>
+ Random sampling is a way of selecting a sample from a population so that every possible type of the sample has an equal chance of being chosen. <br> 
+ <img width="421" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2e10801e-68c4-4e45-b265-598504c9d4b9"> <br>
+  Going back to our cat owners again, using a random sample of cat owners means cat owners of every type have an equal chance of being chosen. Cat owners who live in apartments in Ontario would have the same chance of being represented as those who live in houses in Alberta.
 
+ As a data analyst, you'll find that creating sample sizes usually takes place before you even get to the data. But it's still good for you to know that the data you are going to analyze is representative of the population and works with your objective. <br>
+ It's also good to know what's coming up in your data journey. In the next video, you'll have an option to become even more comfortable with sample sizes. See you there.
 
+ <img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f9c7fddf-821b-4a7b-95b9-1c14f9be9a58"> <br>
+ <img width="577" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06181e00-b52c-47e7-809f-1bb467565b09">
 
 
 ### Calculating sample size
+<img width="495" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/44c87c36-e037-48fa-997d-8f20cc598a83"> <br>
+| **Terminology**           | **Definitions**                                                                                                                  |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
+| **Population**             | The entire group that you are interested in for your study. For example, if you are surveying people in your company, the population would be all the employees in your company. |
+| **Sample**                 | A subset of your population. Just like a food sample, it is called a sample because it is only a taste. So if your company is too large to survey every individual, you can survey a representative sample of your population. |
+| **Margin of Error**        | Since a sample is used to represent a population, the sample’s results are expected to differ from what the result would have been if you had surveyed the entire population. This difference is called the margin of error. The smaller the margin of error, the closer the results of the sample are to what the result would have been if you had surveyed the entire population. |
+| **Confidence Level**       | How confident you are in the survey results. For example, a 95% confidence level means that if you were to run the same survey 100 times, you would get similar results 95 of those 100 times. Confidence level is targeted before you start your study because it will affect how big your margin of error is at the end of your study. |
+| **Confidence Interval**    | The range of possible values that the population’s result would be at the confidence level of the study. This range is the sample result +/- the margin of error. |
+| **Statistical Significance**| The determination of whether your result could be due to random chance or not. The greater the significance, the less due to chance. |
 
+<img width="496" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/07cb0d60-be57-423b-abe5-310f7ad8f645"> <br>
+Still curious? Without getting too much into the math, check out these articles: <br> 
+- [Central Limit Theorem (CLT)](https://www.investopedia.com/terms/c/central_limit_theorem.asp): This article by Investopedia explains the Central Limit Theorem and briefly describes how it can apply to an analysis of a stock index. 
+- [Sample Size Formula](https://www.statisticssolutions.com/dissertation-resources/sample-size-calculation-and-sample-size-justification/sample-size-formula/): This article by Statistics Solutions provides a little more detail about why some researchers use 30 as a minimum sample size.
 
-
-
-
-
-
-
-
-
+**Sample sizes vary by business problem** <br>
+<img width="504" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d69e2b53-b44a-4d32-9c5a-5bb9f45564d7"> <br>
+<img width="509" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a6534239-16bf-4d13-889d-b3c078333b31"> <br>
+> Refer to the [Determine the Best Sample Size](https://www.coursera.org/learn/process-data/lecture/mSj5A/determine-the-best-sample-size) video for a demonstration of a sample size calculator, or refer to the [Sample Size Calculator](https://www.coursera.org/learn/process-data/supplement/ZqcDw/sample-size-calculator) reading for additional information.
 
 
 ### Self-Reflection: Why pre-cleaning activities are important
