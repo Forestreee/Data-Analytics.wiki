@@ -334,31 +334,56 @@ Still curious? Without getting too much into the math, check out these articles:
 
 
 ### Practice Quiz: insufficient data
-
-
-
-
-
-
-
-
-
-
+<img width="696" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b19bdf64-d09e-4e9f-b947-52275ae0cba4"> <br>
+<img width="577" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a3b54ee-207b-4091-9f58-357565ceef8e"> <br>
+<img width="677" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b2d16942-5ac5-494a-8fa9-a7d7b88f1378">
 
 
 ## Testing your data
 ### Using statistical power
+ Hey, there. We've all probably dreamed of having a superpower at least once in our lives. I know I have. I'd love to be able to fly. But there's another superpower you might not have heard of: _statistical power_.
 
+<img width="353" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f4b2854d-5de4-4fd0-a5bf-30b3c68e2d14"> <br>
+ Statistical power is the probability of getting meaningful results from a test. I'm guessing that's not a superpower any of you have dreamed about. Still, it's a pretty great data superpower. For data analysts, your projects might begin with a test or study. 
 
+<img width="339" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c4ccb253-ed9b-46a4-ac67-b13bc2395501"> <br>
+ Hypothesis testing is a way to see if a survey or experiment has meaningful results. Here's an example. 
+> <img width="177" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/07082623-304c-407f-aa2a-099ac09dcf9e"> <br> <img width="376" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b9ed8550-5ffd-4e18-b515-b7752a7b0805"> <br>
+ Let's say you work for a restaurant chain that's planning a marketing campaign for their new milkshakes. You need to test the ad on a group of customers before turning it into a nationwide ad campaign. In the test, you want to check whether customers like or dislike the campaign. You also want to rule out any factors outside of the ad that might lead them to say they don't like it.
 
+<img width="367" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ce74ea7f-8fc2-4411-a574-7b84c9c29792"> <br>
+Using all your customers would be too time-consuming and expensive. So, you'll need to figure out how many customers you'll need to show that the ad is effective. Fifty probably wouldn't be enough. Even if you randomly chose 50 customers, you might end up with customers who don't like milkshakes at all. And if that happens, you won't be able to measure the effectiveness of your ad in getting more milkshake orders since no one in the sample size would order them.
 
+<img width="328" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c9ac3d56-5013-44c6-a794-22673d4dfe5c"> <br>
+ That's why you need a larger sample size: so you can make sure you get a good number of all types of people for your test. Usually, the larger the sample size, the greater the chance you'll have statistically significant results with your test. And that's statistical power.
 
+<img width="325" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e36e7222-daf1-4e5d-a996-1fd51fed2c21"> <br>
+ In this case, using as many customers as possible will show the actual differences between the groups who like or dislike the ad versus people whose decision wasn't based on the ad at all. <br>
+ There are ways to accurately calculate statistical power, but we won't go into them here. You might need to calculate it on your own as a data analyst.
 
+<img width="64" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f599932f-9273-4428-9294-de5c436d562c"> <br>
+For now, you should know that statistical power is usually shown as a value out of one. So if your statistical power is 0.6, that's the same thing as saying 60%. 
 
+<img width="324" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b90dd2ee-72eb-4378-826b-4bc01b9a8c34"> <br>
+ In the milkshake ad test, if you found a statistical power of 60%, that means there's a 60% chance of you getting a statistically significant result on the ad's effectiveness. <br>
+ <img width="355" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3f98b476-8cc1-4cea-8f67-5697e9b94dbe"> <br>
+  "Statistically significant" is a term that is used in statistics. If you want to learn more about the technical meaning, you can search online. But in basic terms, if a test is statistically significant, it means the results of the test are real and not an error caused by random chance. **So there's a 60% chance that the results of the milkshake ad test are reliable and real and a 40% chance that the result of the test is wrong.**
 
+<img width="357" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bea3c623-2972-4b3c-9265-bd27a1ab1d84"> <br>
+ Usually, you need a statistical power of at least 0.8 or 80% to consider your results statistically significant.
 
+Let's check out one more scenario. We'll stick with milkshakes because, well, because I like milkshakes. Imagine you work for a restaurant chain that wants to launch a brand-new birthday cake flavored milkshake. <br> 
+ <img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4a11ec6e-ab24-4aae-b066-ce5617c6fbf1"> <br>
+ This milkshake will be more expensive to produce than your other milkshakes. Your company hopes that the buzz around the new flavor will bring in more customers and money to offset this cost. They want to test this out in a few restaurant locations first. So let's figure out how many locations you'd have to use to be confident in your results. <br>
+ > First, you'd have to think about what might prevent you from getting statistically significant results. Are there restaurants running any other promotions that might bring in new customers? Do some restaurants have customers that always buy the newest item, no matter what it is? Do some locations have construction that recently started, that would prevent customers from even going to the restaurant? 
 
+<img width="335" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/15f963e7-2216-42f6-860f-3502278b4655"> <br>
+ To get a higher statistical power, you'd have to consider all of these factors before you decide how many locations to include in your sample size for your study. <br>
+ You want to make sure any effect is most likely due to the new milkshake flavor, not another factor. <br>
+ The measurable effects would be an increase in sales or the number of customers at the locations in your sample size. That's it for now. Coming up, we'll explore sample sizes in more detail, so you can get a better idea of how they impact your tests and studies.
 
+In the meantime, you've gotten to know a little bit more about milkshakes and superpowers. And of course, statistical power. Sadly, only statistical power can truly be useful for data analysts. Though putting on my cape and flying to grab a milkshake right now does sound pretty good.
+​
 
 ### What to do when there is no data
 
