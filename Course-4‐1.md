@@ -323,7 +323,8 @@ Still curious? Without getting too much into the math, check out these articles:
 - Continuously updates and is incomplete
 - Is outdated
 - Is geographically limited
-- To deal with insufficient data, you can:
+
+To deal with insufficient data, you can: <br>
 - Identify trends within the available data
 - Wait for more data if time allows
 - Discuss with stakeholders and adjust your objective
