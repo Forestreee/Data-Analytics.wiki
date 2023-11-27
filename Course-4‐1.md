@@ -396,11 +396,11 @@ In the meantime, you've gotten to know a little bit more about milkshakes and su
 
 Proxy data examples <br>
 Sometimes the data to support a business objective isn’t readily available. This is when proxy data is useful. Take a look at the following scenarios and where proxy data comes in for each example: <br>
-| **Business Scenario**                                                                                                                                                                | **How Proxy Data Can Be Used**                                                                                                                                                                                                                                                                                  |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **A new car model launch**                                                                                                                                                           | The analyst proxies the number of clicks to the car specifications on the dealership’s website as an estimate of potential sales at the dealership.                                                                                                                                                            |
-| **A new plant-based meat product in grocery stores**                                                                                                                                 | The analyst proxies the sales data for a turkey substitute made out of tofu that has been on the market for several years to estimate the demand for the new plant-based meat product over the next four years.                                                                                                     |
-| **Tourism campaign impact on travel to a city**                                                                                                                                     | The analyst proxies the historical data for airline bookings to the city one to three months after a similar tourism campaign was run six months earlier to estimate how the current campaign is likely to impact travel to the city, even though the results from the current campaign aren’t publicly available yet. |
+| **Business Scenario** | **How Proxy Data Can Be Used** |
+| --- | --- |
+| A new car model was just launched a few days ago and the auto dealership can’t wait until the end of the month for sales data to come in. They want sales projections now. | The analyst proxies the number of clicks to the car specifications on the dealership’s website as an estimate of potential sales at the dealership. |
+| A brand new plant-based meat product was only recently stocked in grocery stores and the supplier needs to estimate the demand over the next four years. | The analyst proxies the sales data for a turkey substitute made out of tofu that has been on the market for several years to estimate the demand for the new plant-based meat product over the next four years. |
+| The Chamber of Commerce wants to know how a tourism campaign is going to impact travel to their city, but the results from the campaign aren’t publicly available yet. | The analyst proxies the historical data for airline bookings to the city one to three months after a similar tourism campaign was run six months earlier to estimate how the current campaign is likely to impact travel to the city, even though the results from the current campaign aren’t publicly available yet. |
 
 
 **Open (public) datasets** <br>
@@ -411,6 +411,7 @@ Here's an example. A nasal version of a vaccine was recently made available. A c
 
 There are plenty of ways to share and collaborate on data within a community. Kaggle ([kaggle.com](https://www.kaggle.com/)) which we previously introduced, has datasets in a variety of formats including the most basic type, Comma Separated Values (CSV) files. <br>
  <img width="331" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e94c547d-b694-42a2-b68d-d0d8daa00e81">
+
 
 **CSV, JSON, SQLite, and BigQuery datasets** <br>
 - CSV: Check out this [Credit card customers](https://www.kaggle.com/sakshigoyal7/credit-card-customers) dataset, which has information from 10,000 customers including age, salary, marital status, credit card limit, credit card category, etc. (CC0: Public Domain, Sakshi Goyal). 
