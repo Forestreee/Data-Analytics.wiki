@@ -426,12 +426,40 @@ As with all other kinds of datasets, be on the lookout for duplicate data and â€
 
 
 ### Determine the best sample size
+Great to see you again. In this video, we'll go into more detail about sample sizes and data integrity. If you've ever been to a store that hands out samples, you know it's one of life's little pleasures. For me, anyway! Those small samples are also a very smart way for businesses to learn more about their products from customers without having to give everyone a free sample. <br>
+ A lot of organizations use sample sizes in a similar way. They take one part of something larger. In this case, a sample of a population. Sometimes they'll perform complex tests on their data to see if it meets their business objectives.  We won't go into all the calculations needed to do this effectively. Instead, we'll focus on a "big picture" look at the process and what it involves. 
+
+<img width="338" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e11a6f5-d089-4e2e-a1b9-fb98760e5da5"> <br>
+ As a quick reminder, sample size is a part of a population that is representative of the population. For businesses, it's a very important tool. It can be both expensive and time-consuming to analyze an entire population of data. Using sample size usually makes the most sense and can still lead to valid and useful findings.
+
+ There are handy calculators online that can help you find sample size. You need to input the confidence level, population size, and margin of error. We've talked about population size before. To build on that, we'll learn about confidence level and margin of error. Knowing about these concepts will help you understand why you need them to calculate the sample size. <br>
+ 
+<img width="373" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e25eb46a-74a0-47f8-80a8-54755b1546c0"> <br>
+ The confidence level is the probability that your sample accurately reflects the greater population. You can think of it the same way as confidence in anything else. It's how strongly you feel that you can rely on something or someone. <br>
+<img width="352" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6888f388-a722-4ce8-be37-40534ffed3c7"> <br>
+ Having a 99 percent confidence level is ideal. But most industries hope for at least a 90 or 95 percent confidence level. <br>
+  Industries like pharmaceuticals usually want a confidence level that's as high as possible when they are using a sample size. This makes sense because they're testing medicines and need to be sure they work and are safe for everyone to use. For other studies, organizations might just need to know that the test or survey results have them heading in the right direction. For example, if a paint company is testing out new colors, a lower confidence level is okay. 
+
+<img width="128" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06d9ac4a-393f-45df-9fb2-4afac8e1c8eb"> <br>
+ You also want to consider the margin of error for your study. You'll learn more about this soon, but it basically tells you how close your sample size results are to what your results would be if you use the entire population that your sample size represents. <br>
+ Think of it like this. Let's say that the principal of a middle school approaches you with a study about students' candy preferences. They need to know an appropriate sample size, and they need it now. <br>
+<img width="153" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/030d4931-33bd-4647-b9c0-2a1590f4f51e"> <br>
+ The school has a student population of 500, and they're asking for a confidence level of 95 percent and a margin of error of 5 percent. We've set up a calculator in a spreadsheet, but you can also easily find this type of calculator by searching "sample size calculator" on the internet. <br>
+<img width="417" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eea885a3-3b18-45c3-8529-066fd68985af"> <br>
+ Just like those calculators, our spreadsheet calculator doesn't show any of the more complex calculations for figuring out sample size. <br>
+> To use the sample size calculator spreadsheet, click the link to template: [Sample Size Calculator](https://docs.google.com/spreadsheets/d/1kBTvnpH2qOLJx4XWjUG1v-GF4LPmOhequy_9VRyslJ8/template/preview)
 
 
+All we need to do is input the numbers for our population, confidence level, and margin of error. <br>
+<img width="420" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a0e408a-0859-49a3-b987-ee33bc80b0dd"> <br>
+ And when we type 500 for our population size, 95 for our confidence level percentage, 5 for our margin of error percentage, the result is about 218. That means for this study, an appropriate sample size would be 218. <br>
+ If we surveyed 218 students and found that 55 percent of them preferred chocolate, then we could be pretty confident that would be true of all 500 students. 218 is the minimum number of people we need to survey based on our criteria of a 95 percent confidence level and a 5 percent margin of error. <br>
+ In case you're wondering, the confidence level and margin of error don't have to add up to 100 percent. They're independent of each other. <br>
 
+<img width="415" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b87461a1-463d-453f-b217-4c67061c6ac9"> <br>
+ So let's say we change our margin of error from 5 percent to 3 percent. Then we find that our sample size would need to be larger, about 341 instead of 218, to make the results of the study more representative of the population. 
 
-
-
+Feel free to practice with an online calculator. Knowing sample size and how to find it will help you when you work with data. We've got more useful knowledge coming your way, including learning about margin of error. See you soon!
 
 
 ### Sample size calculator
