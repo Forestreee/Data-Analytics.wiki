@@ -314,16 +314,22 @@ Still curious? Without getting too much into the math, check out these articles:
 
 
 ### Self-Reflection: Why pre-cleaning activities are important
+<img width="715" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0230244b-47b8-4cee-b795-716f7bacf5b3">
+<img width="692" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/83336f63-d032-4d5c-b64c-f304c746b8f0">
 
+**What makes data insufficient** <br>
+> One of the objectives of pre-cleaning activities is to address insufficient data. Recall from previous lessons that data can be insufficient for a number of reasons. Insufficient data has one or more of the following problems: <br>
+- Comes from only one source
+- Continuously updates and is incomplete
+- Is outdated
+- Is geographically limited
+- To deal with insufficient data, you can:
+- Identify trends within the available data
+- Wait for more data if time allows
+- Discuss with stakeholders and adjust your objective
+- Search for a new dataset
 
-
-
-
-
-
-
-
-
+<img width="703" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/65df2bcb-1b95-4a6e-8939-4f54c015834a">
 
 
 ### Practice Quiz: insufficient data
