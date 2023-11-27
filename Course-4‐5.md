@@ -171,3 +171,23 @@ Creating an effective resume will help you on your data analytics career path. I
 ### Share resume best practices
 
 
+
+
+
+
+
+
+## Course 4 challenge
+
+
+
+
+
+
+
+
+
+
+
+[Course 4 Glossary: Terms and definitions]()
+
