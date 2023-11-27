@@ -384,16 +384,44 @@ Let's check out one more scenario. We'll stick with milkshakes because, well, be
 
 In the meantime, you've gotten to know a little bit more about milkshakes and superpowers. And of course, statistical power. Sadly, only statistical power can truly be useful for data analysts. Though putting on my cape and flying to grab a milkshake right now does sound pretty good.
 ​
+<img width="403" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/37bc67dc-7806-4dbd-8be6-277ba68d54e5">
+
+[A Gentle Introduction to Statistical Power and Power Analysis in Python](https://machinelearningmastery.com/statistical-power-and-power-analysis-in-python/) sums it up nicely: <br>
+"**Statistical power** can be calculated and reported for a completed experiment to comment on the confidence one might have in the conclusions drawn from the results of the study. It can also be used as a tool to estimate the number of observations or sample size required in order to detect an effect in an experiment." <br> 
+**Optional**: If you want a more detailed explanation of statistical power and power analysis, the above link is a tutorial that also lists additional references.
+
 
 ### What to do when there is no data
+<img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1157f791-6c7a-4b01-a08b-36937c56e519">
+
+Proxy data examples <br>
+Sometimes the data to support a business objective isn’t readily available. This is when proxy data is useful. Take a look at the following scenarios and where proxy data comes in for each example: <br>
+| **Business Scenario**                                                                                                                                                                | **How Proxy Data Can Be Used**                                                                                                                                                                                                                                                                                  |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **A new car model launch**                                                                                                                                                           | The analyst proxies the number of clicks to the car specifications on the dealership’s website as an estimate of potential sales at the dealership.                                                                                                                                                            |
+| **A new plant-based meat product in grocery stores**                                                                                                                                 | The analyst proxies the sales data for a turkey substitute made out of tofu that has been on the market for several years to estimate the demand for the new plant-based meat product over the next four years.                                                                                                     |
+| **Tourism campaign impact on travel to a city**                                                                                                                                     | The analyst proxies the historical data for airline bookings to the city one to three months after a similar tourism campaign was run six months earlier to estimate how the current campaign is likely to impact travel to the city, even though the results from the current campaign aren’t publicly available yet. |
 
 
+**Open (public) datasets** <br>
+If you are part of a large organization, you might have access to lots of sources of data. But if you are looking for something specific or a little outside your line of business, you can also make use of open or public datasets. (You can refer to this 
+[Medium article](https://medium.com/thinkdata/is-there-a-difference-between-open-data-and-public-data-2b8d5608b2f1) for a brief explanation of the difference between open and public data.)
 
+Here's an example. A nasal version of a vaccine was recently made available. A clinic wants to know what to expect for contraindications, but just started collecting first-party data from its patients. A **contraindication** is a condition that may cause a patient not to take a vaccine due to the harm it would cause them if taken. To estimate the number of possible contraindications, a data analyst proxies an open dataset from a trial of the injection version of the vaccine. The analyst selects a subset of the data with patient profiles most closely matching the makeup of the patients at the clinic. 
 
+There are plenty of ways to share and collaborate on data within a community. Kaggle ([kaggle.com](https://www.kaggle.com/)) which we previously introduced, has datasets in a variety of formats including the most basic type, Comma Separated Values (CSV) files. <br>
+ <img width="331" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e94c547d-b694-42a2-b68d-d0d8daa00e81">
 
+**CSV, JSON, SQLite, and BigQuery datasets** <br>
+- CSV: Check out this [Credit card customers](https://www.kaggle.com/sakshigoyal7/credit-card-customers) dataset, which has information from 10,000 customers including age, salary, marital status, credit card limit, credit card category, etc. (CC0: Public Domain, Sakshi Goyal). 
+- JSON: Check out this JSON dataset for 
+[trending YouTube videos](https://www.kaggle.com/datasnaek/youtube-new) (CC0: Public Domain, Mitchell J).
+- SQLite: Check out this SQLite dataset for 24 years worth of [U.S. wildfire data](https://www.kaggle.com/rtatman/188-million-us-wildfires)
+(CC0: Public Domain, Rachael Tatman).
+- BigQuery: Check out this [Google Analytics 360](https://www.kaggle.com/bigquery/google-analytics-sample) sample dataset from the Google Merchandise Store (CC0 Public Domain, Google BigQuery). <br>
+Refer to the Kaggle [documentation for datasets](https://www.kaggle.com/docs/datasets) for more information and search for and explore datasets on your own at [kaggle.com/datasets](https://www.kaggle.com/datasets).
 
-
-
+As with all other kinds of datasets, be on the lookout for duplicate data and ‘Null’ in open datasets. Null most often means that a data field was unassigned (left empty), but sometimes Null can be interpreted as the value, 0. It is important to understand how Null was used before you start analyzing a dataset with Null data. 
 
 
 ### Determine the best sample size
