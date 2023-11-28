@@ -30,11 +30,11 @@ Dirty data can be the result of someone typing in a piece of data incorrectly; <
 > inconsistent formatting; blank fields; or the same piece of data being entered more than once, which creates duplicates.
 
 <img width="364" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a5849fdc-c0d4-46eb-8442-f274c59c5d8a"> <br>
- Dirty data is data that's incomplete, incorrect, or irrelevant to the problem you're trying to solve.
+> Dirty data is data that's incomplete, incorrect, or irrelevant to the problem you're trying to solve.
 
  When you work with dirty data, you can't be sure that your results are correct. In fact, you can pretty much bet they won't be. Earlier, you learned that data integrity is critical to reliable data analytics results, and clean data helps you achieve data integrity. <br>
 <img width="395" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7f6bc8d7-e7bf-4dac-847f-2acfaa667e5d"> <br>
- Clean data is data that's complete, correct, and relevant to the problem you're trying to solve. When you work with clean data, you'll find that your projects go much more smoothly.
+> Clean data is data that's complete, correct, and relevant to the problem you're trying to solve. When you work with clean data, you'll find that your projects go much more smoothly.
 
  I remember the first time I witnessed firsthand how important clean data really is. I had just started using SQL, and I thought it worked like magic. I could have the computer sum up millions of numbers, saving me tons of time and effort. But I quickly discovered that only works when the data is clean. If there was even one accidental letter in a column that should only have numbers, the computer wouldn't know what to do. So, it would throw an error, and suddenly, I'm stuck. And there's no way I could add up millions of numbers by myself. So, I had to clean out that data to make it work. The good news is that there are plenty of effective processes and tools to help you do that. 
 
@@ -43,42 +43,54 @@ Dirty data can be the result of someone typing in a piece of data incorrectly; <
 Ready to start? Let's do it.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### Why data cleaning is important
+ Clean data is incredibly important for effective analysis. If a piece of data is entered into a spreadsheet or database incorrectly, or if it's repeated, or if a field is left blank, or if data formats are inconsistent, the result is dirty data. Small mistakes can lead to big consequences in the long run. 
 
+ I'll be completely honest with you, data cleaning is like brushing your teeth. It's something you should do and do properly because otherwise, it can cause serious problems. For teeth, that might be cavities or gum disease. For data, that might be costing your company money, or an angry boss. But here's the good news. If you keep brushing twice a day, every day, it becomes a habit. Soon, you don't even have to think about it. It's the same with data. Trust me, it will make you look great when you take the time to clean up that dirty data.
 
+<img width="358" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b1d4cb3c-0022-4020-86de-aa3508bc16df"> <br>
+ As a quick refresher, dirty data is incomplete, incorrect, or irrelevant to the problem you're trying to solve. It can't be used in a meaningful way, which makes analysis very difficult, if not impossible. 
 
+<img width="338" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/59a0d504-6ca0-49cf-bce1-589edce98707"> <br>
+ On the other hand, clean data is complete, correct, and relevant to the problem you're trying to solve. This allows you to understand and analyze information and identify important patterns, connect related information, and draw useful conclusions. Then you can apply what you learn to make effective decisions. 
 
+ In some cases, you won't have to do a lot of work to clean data. For example, when you use internal data that's been verified and cared for by your company's data engineers and data warehouse team, it's more likely to be clean. <br>
+> <img width="367" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/786fc10e-a919-4a33-96ef-5258889b16cf"> <br>
+  Let's talk about some people you'll work with as a data analyst. Data engineers transform data into a useful format for analysis and give it a reliable infrastructure. This means they develop, maintain, and test databases, data processors and related systems. 
 
+> <img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95eb718a-9547-4d24-95ea-405e7fc81136"> <br>
+ Data warehousing specialists develop processes and procedures to effectively store and organize data. They make sure that data is available, secure, and backed up to prevent loss. 
 
+<img width="417" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/deabe9cd-1ee0-4dac-a9d8-185f32c11c70"> <br>
+ When you become a data analyst, you can learn a lot by working with the person who maintains your databases to learn about their systems. <br>
+ If data passes through the hands of a data engineer or a data warehousing specialist first, you know you're off to a good start on your project. 
 
+ There's a lot of great career opportunities as a data engineer or a data warehousing specialist. If this kind of work sounds interesting to you, maybe your career path will involve helping organizations save lots of time, effort, and money by making sure their data is sparkling clean. <br>
+ But even if you go in a different direction with your data analytics career and have the advantage of working with data engineers and warehousing specialists, you're still likely to have to clean your own data. <br>
+  It's important to remember: _no dataset is perfect_. It's always a good idea to examine and clean data before beginning analysis.
 
+>> <img width="394" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/18fd9e2d-c0a5-4766-bc0f-37399eeec5b2"> <br>
+ Here's an example. Let's say you're working on a project where you need to figure out how many people use your company's software program. You have a spreadsheet that was created internally and verified by a data engineer and a data warehousing specialist. Check out the column labeled "Username." It might seem logical that you can just scroll down and count the rows to figure out how many users you have. <br>
+<img width="400" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/278831ad-89c3-438a-9eef-ff74a23415ca"> <br>
+ But that won't work because one person sometimes has more than one username. Maybe they registered from different email addresses, or maybe they have a work and personal account. In situations like this, you would need to clean the data by eliminating any rows that are duplicates. <br>
+<img width="387" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2e7b9c39-2340-41a3-a109-f7cf6d2d4730"> <br>
+ Once you've done that, there won't be any more duplicate entries. Then your spreadsheet is ready to be put to work. 
 
+ So far we've discussed working with internal data. But data cleaning becomes even more important when working with external data, especially if it comes from multiple sources. 
 
+>> <img width="477" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ce50651d-1d26-4c77-9a5a-d77247385b09"> <br>
+ Let's say the software company from our example surveyed its customers to learn how satisfied they are with its software product. <br>
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7601bf63-3d07-41af-b5ee-0b3d00c2e190"> <br>
+ <img width="428" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/717ff159-96e9-4390-ac69-423051c9e4b3"> <br>
+ But when you review the survey data, you find that you have several nulls.
 
+<img width="458" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c5e2c413-9131-4432-bf0b-cd1e71ac3ebe"> <br>
+ A null is an indication that a value does not exist in a data set. Note that it's not the same as a zero. In the case of a survey, a null would mean the customers skipped that question. A zero would mean they provided zero as their response. 
+
+ To do your analysis, you would first need to clean this data. Step one would be to decide what to do with those nulls. **You could either filter them out and communicate that you now have a smaller sample size, or you can keep them in and learn from the fact that the customers did not provide responses.** <br>
+ There are lots of reasons why this could have happened. Maybe your survey questions weren't written as well as they could be. Maybe they were confusing or biased, something we learned about earlier. We've touched on the basics of cleaning internal and external data, but there's lots more to come.
+
+ Soon, we'll learn about the common errors to be aware of to ensure your data is complete, correct, and relevant. See you soon!
 
 
 ### Angie: Why I love cleaning data
