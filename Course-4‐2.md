@@ -518,53 +518,182 @@ CONCATENATE is a function that joins multiple text strings into a single string.
 
 
 ### Optimize the data-cleaning process
+Welcome back. You've learned about some very useful data-cleaning tools that are built right into spreadsheet applications. Now we'll explore how functions can optimize your efforts to ensure data integrity. 
 
-Welcome back. You've learned about some very useful data- cleaning tools that are built right into spreadsheet applications. Now we'll explore how functions can optimize your efforts to ensure data integrity. As a reminder, a function is a set of instructions that performs a specific calculation using the data in a spreadsheet. The first function we'll discuss is called COUNTIF. COUNTIF is a function that returns the number of cells that match a specified value. Basically, it counts the number of times a value appears in a range of cells. Let's go back to our professional association spreadsheet. In this example, we want to make sure the association membership prices are listed accurately. We'll use COUNTIF to check for some common problems, like negative numbers or a value that's much less or much greater than expected. To start, let's find the least expensive membership: $100 for student associates. That'll be the lowest number that exists in this column. If any cell has a value that's less than 100, COUNTIF will alert us. We'll add a few more rows at the bottom of our spreadsheet,
+<img width="397" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bc6521bc-130f-4ff7-8d10-3bd02a1ce74b"> <br>
+As a reminder, a function is a set of instructions that performs a specific calculation using the data in a spreadsheet.  <br>
+<img width="415" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b7dd1cb7-f4fe-44e4-85aa-b40e5b8a19ba"> <br>
+The first function we'll discuss is called COUNTIF. COUNTIF is a function that returns the number of cells that match a specified value. Basically, it counts the number of times a value appears in a range of cells. 
 
-then beneath column H, type "member dueS less than $100." Next, type the function in the cell next to it. Every function has a certain syntax that needs to be followed for it to work. Syntax is a predetermined structure that includes all required information and its proper placement. The syntax of a COUNTIF function should be like this: Equals COUNTIF, open parenthesis, range, comma, the specified value in quotation marks and a closed parenthesis. It will show up like this.
+Let's go back to our professional association spreadsheet.  <br>
+> Would you like to follow along with the instructor using the same spreadsheet? To use the spreadsheet template, click the link below <br> 
+_This is the same spreadsheet used in another video. You don't need to copy the template or download the spreadsheet again unless you want a fresh copy of the file._ <br> 
+[International Logistics Association Memberships - Data for Cleaning](https://docs.google.com/spreadsheets/d/1th1mvhFtcg7hW_pDfWv1GaOxFCoIQLOyH7l3ab_W8a4/template/preview)
 
-Where I2 through I72 is the range, and the value is less than 100. This tells the function to go through column I, and return a count of all cells that contain a number less than 100. Turns out there is one! Scrolling through our data, we find that one piece of data was mistakenly keyed in as a negative number. Let's fix that now. Now we'll use COUNTIF to search for any values that are more than we would expect. The most expensive membership type is $500 for corporate members. Type the function in the cell.
+<img width="473" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8b5bc979-249d-4e1d-94ae-452d463acd42"> <br>
+In this example, we want to make sure the association membership prices are listed accurately. We'll use COUNTIF to check for some common problems, like negative numbers or a value that's much less or much greater than expected. 
 
-This time it will appear like this: I2 through I72 is still the range, but the value is greater than 500.
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fed00d52-1bce-435e-88d0-d6307b5e965a"> <br>
+To start, let's find the least expensive membership: $100 for student associates. That'll be the lowest number that exists in this column. If any cell has a value that's less than 100, COUNTIF will alert us. 
 
-There's one here too. Check it out.
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a3eee9d9-e263-4563-a6b6-9fc3bf253646"> <br>
+We'll add a few more rows at the bottom of our spreadsheet, then beneath column H, type "member dues less than $100." 
 
+Next, type the function in the cell next to it. Every function has a certain syntax that needs to be followed for it to work. <br>
+<img width="450" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c6866436-4ad0-4bd1-970c-ac66a5d4beaf"> <br>
+Syntax is a predetermined structure that includes all required information and its proper placement. 
+
+<img width="178" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a669f56d-cb75-48c7-93fc-7923c117c0fe"> <br>
+The syntax of a COUNTIF function should be like this: Equals COUNTIF, open parenthesis, range, comma, the specified value in quotation marks, and a closed parenthesis. It will show up like this.
+
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/861d4aa9-c8af-4325-9b2f-6820287ce4ba"> <br>
+Where I2 through I72 is the range, and the value is less than 100. This tells the function to go through column I and return a count of all cells that contain a number less than 100. <br>
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7563c6ce-7c3a-4a57-b05b-99056bc21ed9"> <br>
+Turns out there is one! <br>
+<img width="477" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c07f4e2c-904f-4550-9d4e-ba990f960f19"> <br>
+Scrolling through our data, we find that one piece of data was mistakenly keyed in as a negative number. <br>
+<img width="475" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9564bce8-3601-41e0-b0e7-c809ea912c58"> <br>
+Let's fix that now. 
+
+<img width="476" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6697c940-8342-413b-8bc5-8483b1696101"> <br>
+Now we'll use COUNTIF to search for any values that are more than we would expect. The most expensive membership type is $500 for corporate members. Type the function in the cell. <br>
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ce573b1c-9146-4069-9d33-a98848a5ce48"> <br>
+This time it will appear like this: I2 through I72 is still the range, but the value is greater than 500. <br>
+<img width="481" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dcf23a56-293f-46e0-a12e-2c91dc144a11"> <br>
+There's one here too. Check it out. <br>
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6bd9af07-1300-4e77-acf6-3c8833720233"> <br>
 This entry has an extra zero. It should be $100.
 
-The next function we'll discuss is called LEN. LEN is a function that tells you the length of the text string by counting the number of characters it contains. This is useful when cleaning data if you have a certain piece of information in your spreadsheet that you know must contain a certain length. For example, this association uses six-digit member identification codes. If we'd just imported this data and wanted to be sure our codes are all the correct number of digits, we'd use LEN. The syntax of LEN is equals LEN, open parenthesis, the range, and the close parenthesis. We'll insert a new column after Member ID.
+<img width="434" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b084b450-8f30-4783-8771-c4ae90118706"> <br>
+ The next function we'll discuss is called LEN. LEN is a function that tells you the length of the text string by counting the number of characters it contains. 
+ 
+This is useful when cleaning data if you have a certain piece of information in your spreadsheet that you know must contain a certain length. <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8b5d4088-5f6e-45cf-a294-dcd7c022f760"> <br>
+For example, this association uses six-digit member identification codes. <br>
+ If we'd just imported this data and wanted to be sure our codes are all the correct number of digits, we'd use LEN. <br>
+<img width="97" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6d955c72-1479-41a5-b94f-a20d5a4a6436"> <br>
+The syntax of LEN is equals LEN, open parenthesis, the range, and the close parenthesis.  <br>
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dcf91fa1-bcc1-42a6-9e71-2e2f84155bd3"> <br>
+We'll insert a new column after Member ID. <br>
+<img width="243" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6b5eca42-5687-4243-abcc-5ff54b29112e"> <br>
+Then type an equals sign and LEN. Add an open parenthesis. The range is the first Member ID number in A2. Finish the function by closing the parenthesis. <br>
+<img width="222" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/08e7acaf-6e7e-4803-a2c3-0c36a10543b6"> <br>
+It tells us that there are six characters in cell A2. <br>
+<img width="272" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c8b3676-86b2-484f-9768-3cd55d47ad26"> <br>
+Let's continue the function through the entire column(double-click) and find out if any results are not six. 
 
-Then type an equals sign and LEN. Add an open parenthesis. The range is the first Member ID number in A2. Finish the function by closing the parenthesis. It tells us that there are six characters in cell A2. Let's continue the function through the entire column and find out if any results are not six. But instead of manually going through our spreadsheet to search for these instances, we'll use conditional formatting. We talked about conditional formatting earlier. It's a spreadsheet tool that changes how cells appear when values meet specific conditions. Let's practice that now. Select all of column B except for the header. Then go to Format and choose Conditional formatting. The format rule is to format cells if not equal to six.
+But instead of manually going through our spreadsheet to search for these instances, we'll use conditional formatting. <br>
+<img width="434" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2136c7ed-9fa5-40f6-8cee-7c568391e6f3"> <br>
+We talked about conditional formatting earlier. It's a spreadsheet tool that changes how cells appear when values meet specific conditions. <br>
+Let's practice that now. <br>
+<img width="318" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b65294b1-2958-48d9-88e8-6569fd0a6135"> <br>
+Select all of column B except for the header. Then go to Format and choose Conditional formatting. <br>
+<img width="339" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f52c1a59-d13a-4f60-b20c-3431632c152d"> <br>
+The format rule is to format cells if not equal to six. Click "Done." <br>
+<img width="332" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/32c52e8a-88f8-4654-8a28-e62902ca0723"> <br>
+The cell with the seven inside is highlighted.
 
-Click "Done." The cell with the seven inside is highlighted.
 
-Now we're going to talk about LEFT and RIGHT. LEFT is a function that gives you a set number of characters from the left side of a text string. RIGHT is a function that gives you a set number of characters from the right side of a text string. As a quick reminder, a text string is a group of characters within a cell, commonly composed of letters, numbers, or both. To see these functions in action, let's go back to the spreadsheet from the cosmetics maker from earlier. This spreadsheet contains product codes. Each has a five-digit numeric code and then a four-character text identifier.
+Now we're going to talk about LEFT and RIGHT. <br>
+<img width="461" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3dd37c3f-0d62-43ab-951c-4b238b18798d"> <br>
+LEFT is a function that gives you a set number of characters from the left side of a text string. <br>
+<img width="458" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/64efe9e2-9c9d-4fa4-b8b3-e8b484739498"> <br>
+RIGHT is a function that gives you a set number of characters from the right side of a text string. <br>
+<img width="401" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5380c9aa-a886-45ad-878a-f178c0d13349"> <br>
+As a quick reminder, a text string is a group of characters within a cell, commonly composed of letters, numbers, or both. 
 
-But let's say we only want to work with one side or the other. You can use LEFT or RIGHT to give you the specific set of characters or numbers you need. We'll practice cleaning up our data using the LEFT function first. The syntax of LEFT is equals LEFT, open parenthesis, the range, a comma, and a number of characters from the left side of the text string we want. Then, we finish it with a closed parenthesis. Here, our project requires just the five-digit numeric codes. In a separate column,
+To see these functions in action, let's go back to the spreadsheet from the cosmetics maker from earlier. <br>
+Would you like to follow along with the instructor using the same spreadsheet? To use the spreadsheet template, click the link below <br>
+[Cosmetics Inc. - Data for Optimizing](https://docs.google.com/spreadsheets/d/1oUxci6UTdZ_F8iEz6cDNb425fSrtcfkOFfpEPX-ofwU/template/preview) 
 
-type equals LEFT, open parenthesis, then the range. Our range is A2. Then, add a comma, and then number 5 for our five- digit product code. Finally, finish the function with a closed parenthesis. Our function should show up like this. Press "Enter." And now, we have a substring, which is the number part of the product code only.
+<img width="409" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bfc6f90c-1b16-4ad8-91e4-d07d676b4f01"> <br>
+This spreadsheet contains product codes. <br>
+<img width="225" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1916ad8-f017-493a-bfe6-6facbacbf879"> <br>
+Each has a five-digit numeric code and then a four-character text identifier.
 
-Click and drag this function through the entire column to separate out the rest of the product codes by number only.
+But let's say we only want to work with one side or the other. You can use LEFT or RIGHT to give you the specific set of characters or numbers you need. We'll practice cleaning up our data using the LEFT function first. <br>
+<img width="209" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f845b2f-3c5c-4e92-af5a-4f35e1777945"> <br> 
+The syntax of LEFT is equals LEFT, open parenthesis, the range, a comma, and the number of characters from the left side of the text string we want. Then, we finish it with a closed parenthesis. 
 
-Now, let's say our project only needs the four-character text identifier.
+Here, our project requires just the five-digit numeric codes. In a separate column, <br>
+<img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4cbeef1b-2bc7-4448-b198-78d75a1f7e89"> <br>
+type equals LEFT, open parenthesis, then the range. Our range is A2. <br>
+<img width="283" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/89b2dead-8aab-4975-85b9-4560433196eb"> <br>
+Then, add a comma, and then number 5 for our five-digit product code. Finally, finish the function with a closed parenthesis. <br>
+<img width="446" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9215fc9d-ecfd-4a4d-b71a-26ecd953648c"> <br>
+Our function should show up like this. Press "Enter." And now, we have a substring, which is the number part of the product code only. <br>
+<img width="444" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0e616797-2ad2-4b53-b7bc-c5bf334c1c91"> <br>
+Click and drag this function through the entire column to separate out the rest of the product codes by number only. 
 
-For that, we'll use the RIGHT function, and the next column will begin the function. The syntax is equals RIGHT, open parenthesis, the range, a comma and the number of characters we want. Then, we finish with a closed parenthesis. Let's key that in now. Equals right, open parenthesis, and the range is still A2. Add a comma. This time, we'll tell it that we want the first four characters from the right. Close up the parenthesis and press "Enter." Then, drag the function throughout the entire column.
+<img width="475" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/45424dde-6887-4580-b5f5-f9ae51461f7e"> <br>
+ Now, let's say our project only needs the four-character text identifier. 
+ For that, we'll use the RIGHT function, and the next column will begin the function. <br>
+<img width="215" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/699ffb83-1a9c-40a5-a957-884a88194b79"> <br>
+The syntax is equals RIGHT, open parenthesis, the range, a comma and the number of characters we want. Then, we finish with a closed parenthesis. 
 
-Now, we can analyze the product in our spreadsheet based on either substring. The five-digit numeric code or the four character text identifier. Hopefully, that makes it clear how you can use LEFT and RIGHT to extract substrings from the left and right sides of a string. Now, let's learn how you can extract something in between. Here's where we'll use something called MID. MID is a function that gives you a segment from the middle of a text string. This cosmetics company lists all of its clients using a client code. It's composed of the first three letters of the city where the client is located, its state abbreviation, and then a three- digit identifier. But let's say a data analyst needs to work with just the states in the middle. The syntax for MID is equals MID, open parenthesis, the range, then a comma. When using MID, you always need to supply a reference point. In other words, you need to set where the function should start. After that, place another comma, and how many middle characters you want. In this case, our range is D2. Let's start the function in a new column.
+Let's key that in now. Equals right, open parenthesis, and the range is still A2. Add a comma. <br>
+<img width="360" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1bf94da-46bc-410b-b865-77b7774056a5"> <br>
+In this time, we'll tell it that we want the first four characters from the right. <br>
+<img width="313" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c6db3579-1002-408b-8bb7-d5bfbae89330"> <br>
+Close up the parenthesis and press "Enter." <br>
+<img width="343" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/36c6ce28-f22f-477f-8514-36214d106e43"> <br>
+Then, drag the function throughout the entire column. <br>
+<img width="131" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1fefd53f-b2a3-4a56-83e2-0f4e10a8fe72"> <br>
+Now, we can analyze the product in our spreadsheet based on either substring. The five-digit numeric code or the four-character text identifier. So Hopefully, that makes it clear how you can use LEFT and RIGHT to extract substrings from the left and right sides of a string. 
 
-Type equals MID, open parenthesis, D2. Then the first three characters represent a city name, so that means the starting point is the fourth. Add a comma and four. We also need to tell the function how many middle characters we want. Add one more comma, and two, because the state abbreviations are two characters long. Press "Enter" and bam, we just get the state abbreviation. Continue the MID function through the rest of the column.
 
-We've learned about a few functions that help separate out specific text strings. But what if we want to combine them instead? For that, we'll use CONCATENATE, which is a function that joins together two or more text strings. The syntax is equals CONCATENATE, then an open parenthesis inside indicates each text string you want to join, separated by commas. Then finish the function with a closed parenthesis. Just for practice, let's say we needed to rejoin the left and right text strings back into complete product codes. In a new column, let's begin our function.
+Now, let's learn how you can extract something in between. Here's where we'll use something called MID. <br>
+<img width="400" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/72b1e49b-efec-4a5a-bd69-25b4e39c0d2f"> <br>
+MID is a function that gives you a segment from the middle of a text string. 
 
-Type equals CONCATENATE, then an open parenthesis. The first text string we want to join is in H2. Then add a comma. The second part is in I2. Add a closed parenthesis and press "Enter". Drag it down through the entire column,
+> <img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/da740d21-8d8e-4655-ad8d-6124fdb110bb"> <br>
+This cosmetics company lists all of its clients using a client code. It's composed of the first three letters of the city where the client is located, its state abbreviation, and then a three-digit identifier. But let's say a data analyst needs to work with just the states in the middle. <br>
+<img width="211" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5005a69-de68-48d4-93b7-d3debf46cf59"> <br>
+The syntax for MID is equals MID, open parenthesis, the range, then a comma. When using MID, you always need to supply a reference point. In other words, you need to set where the function should start. After that, place another comma, and how many middle characters you want. In this case, our range is D2. 
 
-and just like that, all of our product codes are back together.
+> Let's start the function in a new column. <br>
+<img width="218" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b3193978-c4bd-4f19-a5f2-58fba4731f2d"> <br>
+Type equals MID, open parenthesis, D2. Then the first three characters represent a city name, so that means the starting point is the fourth. Add a comma and four. <br>We also need to tell the function how many middle characters we want. Add one more comma, and two, because the state abbreviations are two characters long. <br>
+<img width="234" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d2b396e1-ea87-48ac-95ce-10e4e17c395d"> <br>
+ Press "Enter" and bam, we just get the state abbreviation.  <br>
+<img width="231" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/98e2e272-ff54-4e83-a923-0d36ce484f72"> <br>
+Continue the MID function through the rest of the column.
 
-The last function we'll learn about here is TRIM. TRIM is a function that removes leading, trailing, and repeated spaces in data. Sometimes when you import data, your cells have extra spaces, which can get in the way of your analysis.
+>> <img width="833" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/672a9716-d687-473f-9f09-2760bf5c3b10"> 
 
-For example, if this cosmetics maker wanted to look up a specific client name, it won't show up in the search if it has extra spaces. You can use TRIM to fix that problem. The syntax for TRIM is equals TRIM, open parenthesis, your range, and closed parenthesis. In a separate column,
 
-type equals TRIM and an open parenthesis. The range is C2, as you want to check out the client names. Close the parenthesis and press "Enter". Finally, continue the function down the column.
+ We've learned about a few functions that help separate out specific text strings. But what if we want to combine them instead?  <br>
+<img width="366" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c7bdd9cc-bb0e-457a-9557-d03688feeef4"> <br>
+For that, we'll use CONCATENATE, which is a function that joins together two or more text strings.  <br>
+<img width="205" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e35aef06-1f44-4f91-bb73-224615703d6e"> <br>
+The syntax as equals CONCATENATE, then an open parenthesis inside indicates each text string you want to join, separated by commas. Then finish the function with a closed parenthesis. 
 
+Just for practice, let's say we needed to rejoin the left and right text strings back into complete product codes. <br>
+<img width="217" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/509021ef-846f-41ea-8c76-888f07435e15"> <br>
+ In a new column, let's begin our function. <br>
+<img width="218" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/854b2331-19f0-49a6-94ea-6528ba0c3f35"> <br>
+Type equals CONCATENATE, then an open parenthesis. The first text string we want to join is in H2. Then add a comma. The second part is in I2. Add a closed parenthesis and press "Enter".  <br>
+<img width="349" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/85fac68a-a310-4528-97ae-570ce7349013"> <br>
+Drag it down through the entire column, and just like that, all of our product codes are back together.
+
+<img width="393" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/afbaf1ea-641b-468d-b46a-2140fff6cb75"> <br>
+The last function we'll learn about here is TRIM. TRIM is a function that removes leading, trailing, and repeated spaces in data.  <br>
+
+> Sometimes when you import data, your cells have extra spaces, which can get in the way of your analysis. <br>
+<img width="453" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6e207031-75a6-4d5b-8f13-077371dc5b9f"> <br>
+For example, if this cosmetics maker wanted to look up a specific client name, it won't show up in the search if it has extra spaces. You can use TRIM to fix that problem. <br>
+<img width="95" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7fe2ab56-e973-46cf-b3ba-31e8bef3a547"> <br>
+The syntax for TRIM is equals TRIM, open parenthesis, your range, and closed parenthesis.  <br>
+<img width="223" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d9013cf8-2f6a-4578-8e84-fb2652cb3036"> <br>
+In a separate column, type equals TRIM and an open parenthesis. <br>
+<img width="215" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/83700ed0-9aad-45f7-914e-c225ce17c724"> <br>
+The range is C2, as you want to check out the client names. Close the parenthesis and press "Enter". <br>
+<img width="289" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dbf5652b-2165-46c5-8e2c-9dffc6fc0ad1"> <br>
+Finally, continue the function down the column. <br>
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/238ba7c0-8631-4939-8231-9d7d100e7a60"> <br>
+TRIM fixed the extra spaces.
+
+Now we know some very useful functions that can make your data cleaning even more successful. This was a lot of information. As always, feel free to go back and review the video and then practice on your own. We'll continue building on these tools soon, and you'll also have a chance to practice. Pretty soon, these data-cleaning steps will become second nature, like brushing your teeth.
 
 
 ### Workflow automation
@@ -643,11 +772,9 @@ type equals TRIM and an open parenthesis. The range is C2, as you want to check 
 
 
 
-[Course 4 Module 2 Glossary]()
-
 ***
 
 
-
+[Course 4 Module 2 Glossary]()
 
 
