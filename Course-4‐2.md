@@ -221,7 +221,7 @@ This is part of data validation. Data validation is a tool for checking the accu
  Hi. Now that you're familiar with some of the most common types of dirty data, it's time to clean them up. As you've learned, clean data is essential to data integrity and reliable solutions and decisions. The good news is that spreadsheets have all kinds of tools you can use to get your data ready for analysis. <br>
  The techniques for data cleaning will be different depending on the specific data set you're working with. So we won't cover everything you might run into, but this will give you a great starting point for fixing the types of dirty data analysts find most often. Think of everything that's coming up as a teaser trailer of data cleaning tools. I'm going to give you a basic overview of some common tools and techniques, and then we'll practice them again later on. 
 
- Here, we'll discuss how to remove unwanted data, clean up text to remove extra spaces and blanks, fix typos, and make formatting consistent. 
+ Here, we'll discuss how to remove unwanted data, clean up text to remove extra spaces and blanks, fix typos, and make formatting consistent. <br>
 <img width="113" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/26aa9a28-8cd1-4edf-96e6-3b5c4619734d"> <br>
  However, before removing unwanted data, it's always a good practice to make a copy of the data set. That way, if you remove something that you end up needing in the future, you can easily access it and put it back in the data set. Once that's done, then you can move on to getting rid of the duplicates or data that isn't relevant to the problem you're trying to solve. <br>
  Typically, duplicates appear when you're combining data sets from more than one source or using data from multiple departments within the same business. <br>
@@ -265,19 +265,73 @@ Think about our association membership example again. <br>
  Like the other problems you've come across, you can also fix these problems manually. Or you can use spreadsheet tools, such as spellcheck, autocorrect, and conditional formatting to make your life easier. There are also easy ways to convert text to lowercase, uppercase, or proper case, which is one of the things we'll check out again later. 
 
 <img width="89" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdbe25d1-5de9-47eb-9b86-8e663fe685bb"> <br>
- All right, we're getting there. The next step is removing formatting. This is particularly important when you get data from lots of different sources. Every database has its own formatting, which can cause the data to seem inconsistent. Creating a clean and consistent visual appearance for your spreadsheets will help make it a valuable tool for you and your team when making key decisions. <br>
+ All right, we're getting there. The next step is removing formatting. This is particularly important when you get data from lots of different sources. <br>
 <img width="388" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/517747a5-c87b-4513-b85c-159a420c9aed"> <br>
-Most spreadsheet applications also have a "clear formats" tool, which is a great time saver. 
+Every database has its own formatting, which can cause the data to seem inconsistent. Creating a clean and consistent visual appearance for your spreadsheets will help make it a valuable tool for you and your team when making key decisions. Most spreadsheet applications also have a "clear formats" tool, which is a great time saver. 
 
  Cleaning data is an essential step in increasing the quality of your data. Now you know lots of different ways to do that. In the next video, you'll take that knowledge even further and learn how to clean up data that's come from more than one source. 
 
 
 ### Cleaning data from multiple sources
+Welcome back. So far you've learned a lot about dirty data and how to clean up the most common errors in a dataset. Now we're going to take that a step further and talk about cleaning up multiple datasets. 
 
+Cleaning data that comes from two or more sources is very common for data analysts, but it does come with some interesting challenges. <br>
+> <img width="378" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/82135934-e432-414c-9d0e-c03db5ce68a3"> <br>
+ A good example is a merger, which is an agreement that unites two organizations into a single new one. <br>
+>> In the logistics field, there's been lots of big changes recently, mostly because of the e-commerce boom. With so many people shopping online, it makes sense that the companies responsible for delivering those products to their homes are in the middle of a big shake-up. When big things happen in an industry, it's common for two organizations to team up and become stronger through a merger. 
 
+> You can review the spreadsheet data along with the instructor as she makes important points about merging data from different organizations. To use the spreadsheet templates, click the links below <br>
+- Links to templates: [International Logistics Association Memberships - Data to Merge](https://docs.google.com/spreadsheets/d/1Nu2iInYIg779zYvId2v2dkJnLlN6S2sIJviSLAqA-cc/template/preview#gid=1764281342) 
+- [Global Logistics Association - Data to Merge](https://docs.google.com/spreadsheets/d/16tkN0wpaSC3PlxQTGnOGyHWZy9Ui0C2NOIWxBY_gAv8/template/preview#gid=1764281342) 
 
+>> Let's talk about how that will affect our logistics association. 
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/60fbbaef-d9c1-4a90-95b3-f3a84fe39bba"> <br>
+<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f9676c3c-1459-4b57-a385-455947c31043"> <br>
+ As a quick reminder, this spreadsheet lists association member ID numbers, first and last names, addresses, how much each member pays in dues, when the membership expires, and the membership types. 
 
+>> <img width="425" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/26005f70-b149-41d5-bfbc-4d986a792afe"> <br>
+ Now, let's think about what would happen if the International Logistics Association decided to get together with the Global Logistics Association in order to help their members handle the incredible demands of e-commerce. 
 
+>> First, all the data from each organization would need to be combined using data merging. <br>
+<img width="372" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/782b4466-80b8-49f4-80cd-8aa3faea16c6"> <br>
+Data merging is the process of combining two or more datasets into a single dataset. This presents a unique challenge because when two totally different datasets are combined, the information is almost guaranteed to be inconsistent and misaligned. <br>
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1df27886-69d3-421c-b287-09d1a2dcb7a4"> <br>
+For example, the Global Logistics Association's spreadsheet has a separate column for a person's suite, apartment, or unit number, <br>
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e9cfd371-5083-4f51-8afd-6f302447c416"> <br>
+but the International Logistics Association combines that information with their street address. This needs to be corrected to make the number of address columns consistent.
+
+>> <img width="541" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aeab0e7f-c63c-442e-8248-c98d710a6c83"> <br>
+ Next, check out how the Global Logistics Association uses people's email addresses as their member ID, <br>
+<img width="543" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e03a0cb8-bb02-4b1d-8fa0-2954069e0423"> <br>
+while the International Logistics Association uses numbers. 
+
+>> This is a big problem because people in a certain industry, such as logistics, typically join multiple professional associations. There's a very good chance that these datasets include membership information on the exact same person, just in different ways. It's super important to remove those duplicates. Also, the Global Logistics Association has many more member types than the other organization. <br>
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e053fa7e-e0a1-4b2a-ad7b-95e061fcb0df"> <br>
+On top of that, it uses a term, "Young Professional"  <br>
+<img width="503" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0f38097d-6618-4612-8f40-6363c8b8e428"> <br>
+instead of "Student Associate." <br>
+But both describe members who are still in school or just starting their careers. If you were merging these two datasets, you'd need to work with your team to fix the fact that the two associations describe memberships very differently. 
+
+Now you understand why the merging of organizations also requires the merging of data, and that can be tricky. But there's lots of other reasons why data analysts merge datasets. <br>
+> <img width="489" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5c736225-75d6-40c7-a27c-0fc680c25db2"> <br>
+For example, in one of my past jobs, I merged a lot of data from multiple sources to get insights about our customers' purchases. The kinds of insights I gained helped me identify customer buying patterns. When merging datasets, I always begin by asking myself some key questions to help me avoid redundancy and to confirm that the datasets are compatible. 
+
+<img width="324" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/33091229-5b86-4511-9040-24994e0594dd"> <br>
+In data analytics, compatibility describes how well two or more datasets are able to work together. <br>
+> <img width="423" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fb310346-827e-42da-885a-1fef465ce82c">
+
+>> <img width="406" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1eb74a18-8b69-47b2-b0ce-ff5fa3ff3843"> <br>
+The first question I would ask is, do I have all the data I need? To gather customer purchase insights, I wanted to make sure I had data on customers, their purchases, and where they shopped. 
+
+>> Next I would ask, does the data I need exist within these datasets? As you learned earlier in this program, this involves considering the entire dataset analytically. Looking through the data before I start using it lets me get a feel for what it's all about, what the schema looks like, if it's relevant to my customer purchase insights, and if it's clean data. That brings me to the next question. 
+
+>> Do the datasets need to be cleaned, or are they ready for me to use? 
+
+>> Because I'm working with more than one source, I will also ask myself, are the datasets cleaned to the same standard? <br>
+For example, what fields are regularly repeated? How are missing values handled? How recently was the data updated? Finding the answers to these questions and understanding if I need to fix any problems at the start of a project is a very important step in data merging. 
+
+In both of the examples we explored here, data analysts could use either spreadsheet tools or SQL queries to clean up, merge, and prepare the datasets for analysis. Depending on the tool you decide to use, the cleanup process can be simple or very complex. <br>
+ Soon, you'll learn how to make the best choice for your situation. As a final note, programming languages like R are also very useful for cleaning data. You'll learn more about how to use R and other concepts we covered soon.
 
 
 
