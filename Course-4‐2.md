@@ -212,21 +212,8 @@ This is part of data validation. Data validation is a tool for checking the accu
 
 
 ### Practice Quiz: clean versus dirty data
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="650" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/53d1f5ad-4f22-4dc4-a30f-499618b85500"> <br>
+<img width="660" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/99c1e999-3a7b-464c-82b8-8752710dc70b">
 
 
 ## Begin cleaning data
