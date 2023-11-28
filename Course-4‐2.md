@@ -697,28 +697,126 @@ Now we know some very useful functions that can make your data cleaning even mor
 
 
 ### Workflow automation
+<img width="531" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9bb57486-a4b6-478a-a1b4-658a1b9bb7db">
 
+**What can be automated?** <br>
+<img width="550" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cea555fc-5a71-4246-996d-686f190ed8e0"> <br>
+> hashtags: Communicating with your team and stakeholders, Presenting your findings, Preparing and cleaning data, Data exploration, Modeling the data
 
+**More about automating data cleaning** <br>
+One of the most important ways you can streamline your data cleaning is to clean data where it lives. This will benefit your whole team, and it also means you don’t have to repeat the process over and over. For example, you could create a programming script that counted the number of words in each spreadsheet file stored in a specific folder. Using tools that can be used where your data is stored means that you don’t have to repeat your cleaning steps, saving you and your team time and energy. 
 
-
-
-
-
-
-
+**More resources** <br>
+There are a lot of tools out there that can help automate your processes, and those tools are improving all the time. Here are a few articles or blogs you can check out if you want to learn more about workflow automation and the different tools out there for you to use: <br>
+- Towards Data Science’s [Automating Scientific Data Analysis](https://towardsdatascience.com/automating-scientific-data-analysis-part-1-c9979cd0817e)
+- MIT News’ [Automating Big-Data Analysis](https://news.mit.edu/2016/automating-big-data-analysis-1021)
+- TechnologyAdvice’s [10 of the Best Options for Workflow Automation Software ](https://technologyadvice.com/blog/information-technology/top-10-workflow-automation-software/) <br>
+As a data analyst, automation can save you a lot of time and energy, and free you up to focus more on other parts of your project. The more analysis you do, the more ways you will find to make your processes simpler and more streamlined.
 
 
 ### Different data perspectives
+Hi, let's get into it. Motivational speaker Wayne Dyer once said, "If you change the way you look at things, the things you look at change." This is so true in data analytics. No two analytics projects are ever exactly the same. So it only makes sense that different projects require us to focus on different information differently.
+
+Here, we'll explore different methods that data analysts use to look at data differently and how that leads to more efficient and effective data cleaning.
+
+Some of these methods include sorting and filtering, pivot tables, a function called VLOOKUP, and plotting to find outliers.
+
+Let's start with sorting and filtering. As you learned earlier, sorting and filtering data helps data analysts customize and organize the information the way they need for a particular project. But these tools are also very useful for data cleaning.
+
+<img width="434" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8376ae85-6447-4fc0-bf55-6ca35f36de18"> <br>
+You might remember that sorting involves arranging data into a meaningful order to make it easier to understand, analyze, and visualize. <br>
+For data cleaning, you can use sorting to put things in alphabetical or numerical order, so you can easily find a piece of data. Sorting can also bring duplicate entries closer together for faster identification.
+
+<img width="379" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5fc367d0-e4ca-4833-9999-7be9c326fb64"> <br>
+Filters, on the other hand, are very useful in data cleaning when you want to find a particular piece of information. <br>
+You learned earlier that filtering means showing only the data that meets a specific criteria while hiding the rest. This lets you view only the information you need. <br>
+When cleaning data, you might use a filter to only find values above a certain number, or just even or odd values. Again, this helps you find what you need quickly and separates out the information you want from the rest. <br>
+That way you can be more efficient when cleaning your data.
 
 
+Another way to change the way you view data is by using pivot tables. <br>
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d2cbb995-c100-4cd0-91df-2cfb2bea87be"> <br>
+You've learned that a pivot table is a data summarization tool that is used in data processing. <br>
+Pivot tables sort, reorganize, group, count, total, or average data stored in the database. In data cleaning, pivot tables are used to give you a quick, clutter-free view of your data. You can choose to look at the specific parts of the data set that you need to get a visual in the form of a pivot table.
 
+Let's create one now using our cosmetic makers spreadsheet again.
 
+> _To follow along with the instructor using the same spreadsheet, click the link below_ <br>
+[Cosmetics, Inc. Data for Pivot Table and VLOOKUP](https://docs.google.com/spreadsheets/d/1J8wiEi7R9Jt3kNOjV1Bp-w1Zw1GvIbXgd78EeoXT9Mg/template/preview)
 
+> _The menu option has slightly changed. To insert a pivot table select Insert and Pivot Table._ <br>
+<img width="472" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/981f7875-0001-49c6-88a2-754bd151054d"> <br>
+To start, select the data we want to use. Here, we'll choose the entire spreadsheet. Select "Data" and then "Pivot table." <br>
+<img width="472" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e3db6dad-da46-4144-b715-a4ade658f35c"> <br>
+Choose "New sheet" and "Create." <br>
+<img width="475" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e10d7def-f766-4232-a793-00d0f4023731">
 
+Let's say we're working on a project that requires us to look at only the most profitable products. Items that earn the cosmetics maker at least $10,000 in orders. <br>
+<img width="192" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cd91f3a7-0a43-4dfe-880f-dfe3934e206f"> <br>
+So the row we'll include is "Total" for total profits. <br>
+<img width="477" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1cc1e1d2-1426-4ecb-9815-8b5e57c8d48f"> <br>
+We'll sort in descending order to put the most profitable items at the top. And we'll show totals. <br>
+<img width="477" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0e8cc4ad-102a-4d6f-85d8-b0d7ec2912cc">  <br>
+Next, we'll add another row for products so that we know what those numbers are about. <br>
+<img width="264" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a3b8d84e-5238-48e4-9d49-090ee72d9b25"> <br>
+We can clearly determine that the most profitable products have the product codes 15143 E-X-F-O and 32729 M-A-S-C. We can ignore the rest for this particular project because they fall below $10,000 in orders.
 
+Now, we might be able to use context clues to assume we're talking about exfoliants and mascaras. But we don't know which ones, or if that assumption is even correct. So we need to confirm what the product codes correspond to. And this brings us to the next tool. It's called VLOOKUP. <br>
+<img width="249" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f52ba8e7-458b-4294-8554-ca075ff816ea">  <br>
+VLOOKUP stands for vertical lookup.  <br>
+<img width="407" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f809270-70d1-4ccc-8c6c-a1319a65c445"> <br>
+It's a function that searches for a certain value in a column to return a corresponding piece of information. <br>
+When data analysts look up information for a project, it's rare for all of the data they need to be in the same place. Usually, you'll have to search across multiple sheets or even different databases. <br>
+<img width="202" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95c83d75-956a-4fa7-8383-0c1df893754f"> <br>
+The syntax of the VLOOKUP is equals VLOOKUP, open parenthesis, then the data you want to look up. Next is a comma and where you want to look for that data. <br>
+ In our example, this will be the name of a spreadsheet followed by an exclamation point. The exclamation point indicates that we're referencing a cell in a different sheet from the one we're currently working in. Again, that's very common in data analytics. <br>
+ Okay, next is the range in the place where you're looking for data, indicated using the first and last cell separated by a colon. After one more comma is the column in the range containing the value to return. <br>
+ Next, another comma and the word "false," which means that an exact match is what we're looking for. <br>
+ Finally, complete your function by closing the parentheses. To put it simply, VLOOKUP searches for the value in the first argument in the leftmost column of the specified location. Then the value of the third argument tells VLOOKUP to return the value in the same row from the specified column. The "false" tells VLOOKUP that we want an exact match. <br>
+ Soon you'll learn the difference between exact and approximate matches. But for now, just know that V lookup takes the value in one cell and searches for a match in another place.
 
+Let's begin. We'll type equals VLOOKUP. Then add the data we are looking for, which is the product data(A2).  <br>
+<img width="218" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c828cd6e-21bb-4218-afc3-3b88157e1c65"> <br>
+The dollar sign makes sure that the corresponding part of the reference remains unchanged. You can lock just the column, just the row, or both at the same time. <br>
+<img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9ec6ef25-1751-4ccc-b29e-759b9295eb23"> <br>
+<img width="180" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/28333b6a-2c2a-48aa-b88d-fd1d5d3b266c"> <br>
+Next, we'll tell it to look at Sheet 2, in both columns <br>
+<img width="169" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b97c7f1c-2ab6-4598-993a-4954166bc157"> <br>
+<img width="165" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4b563ba3-5186-49bd-a09e-55dcdbed15b9"> <br>
+We added 2 to represent the second column. The last term, "false," says we wanted an exact match.  <br>
+<img width="407" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b683cd8c-1864-43fa-8631-00545ffabd2e"> <br>
+With this information, we can now analyze the data for only the most profitable products. <br>
+Going back to the two most profitable products, we can search for 15143 E-X-F-O And 32729 M-A-S-C.  <br>
+<img width="435" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/97270a52-29dd-46ab-a867-ea55a7d0f023"> <br>
+<img width="469" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/de768dd6-7715-4d44-88cf-b75ccbf1a316"> <br>
+Go to Edit and then Find. Type in the product codes and search for them.
+<img width="473" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e586437f-e16e-4a6d-b015-4645b44d6c35"> <br>
+Now we can learn which products we'll be using for this particular project.
 
+The final tool we'll talk about is something called plotting. When you plot data, you put it in a graph chart, table, or other visual to help you quickly find what it looks like.
 
+Plotting is very useful when trying to identify any skewed data or outliers. <br>
+For example, if we want to make sure the price of each product is correct, we could create a chart. This would give us a visual aid that helps us quickly figure out if anything looks like an error. <br>
+<img width="448" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5956b97d-4953-4a01-b20f-e0607aacce46"> <br>
+So let's select the column with our prices. <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ae6664b4-7182-410f-8222-49f58ebedb08"> <br>
+Then we'll go to Insert and choose Chart. <br>
+<img width="461" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1beb1372-3157-4049-9534-6bd8cf64cb98"> <br>
+Pick a column chart as the type. <br>
+<img width="477" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/87ecff0c-709f-4c06-a9c3-3170634599ac"> <br>
+One of these prices looks extremely low.
+
+>> _When scrolling through the chart editor, it would be beneficial to hover over the data bar to get a better understanding of the data surrounding the outlier. After doing this, you will receive the data pop-up showing that the smallest data bar has a financial value at **$0.73**. <br>_
+_You may now use this information to help locate the outlier in the Price column, which can be identified as the **Greenest Mascara product**. _
+
+<img width="475" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/47747efd-8433-490e-945b-5cc2c77caed7"> <br>
+If we look into it, we discover that this item has a decimal point in the wrong place. <br>
+<img width="458" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/735bc5a2-181a-48ab-863d-31487295897d"> <br>
+It should be $7.30, not 73 cents.
+
+That would have a big impact on our total profits. So it's a good thing we caught that during data cleaning. Looking at data in new and creative ways helps data analysts identify all kinds of dirty data. 
+
+Coming up, you'll continue practicing these new concepts so you can get more comfortable with them. You'll also learn additional strategies for ensuring your data is clean, and we'll provide you with effective insights. Great work so far.
 
 
 ### Even more data-cleaning techniques
