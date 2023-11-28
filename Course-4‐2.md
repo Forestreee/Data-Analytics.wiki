@@ -218,14 +218,58 @@ This is part of data validation. Data validation is a tool for checking the accu
 
 ## Begin cleaning data
 ### Data-cleaning tools and techniques
+ Hi. Now that you're familiar with some of the most common types of dirty data, it's time to clean them up. As you've learned, clean data is essential to data integrity and reliable solutions and decisions. The good news is that spreadsheets have all kinds of tools you can use to get your data ready for analysis. <br>
+ The techniques for data cleaning will be different depending on the specific data set you're working with. So we won't cover everything you might run into, but this will give you a great starting point for fixing the types of dirty data analysts find most often. Think of everything that's coming up as a teaser trailer of data cleaning tools. I'm going to give you a basic overview of some common tools and techniques, and then we'll practice them again later on. 
+
+ Here, we'll discuss how to remove unwanted data, clean up text to remove extra spaces and blanks, fix typos, and make formatting consistent. 
+<img width="113" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/26aa9a28-8cd1-4edf-96e6-3b5c4619734d"> <br>
+ However, before removing unwanted data, it's always a good practice to make a copy of the data set. That way, if you remove something that you end up needing in the future, you can easily access it and put it back in the data set. Once that's done, then you can move on to getting rid of the duplicates or data that isn't relevant to the problem you're trying to solve. <br>
+ Typically, duplicates appear when you're combining data sets from more than one source or using data from multiple departments within the same business. <br>
+<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c1c73a86-d2a2-4181-ad5e-e6f1221369a8"> <br>
+ You've already learned a bit about duplicates, but let's practice removing them once more now using this spreadsheet, which lists members of a professional logistics association. Duplicates can be a big problem for data analysts. So it's really important that you can find and remove them before any analysis starts.  <br>
+> Here's an example of what I'm talking about. <br>
+<img width="425" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5fa2b35a-60d8-48f2-bc51-2c78aacf6821"> <br>
+Let's say this association has duplicates of one person's $500 membership in its database. <br>
+When the data is summarized, the analyst would think there was $1,000 being paid by this member and would make decisions based on that incorrect data. But in reality, this member only paid $500. <br>
+<img width="406" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a5a3fa6b-ed0f-4f39-a8b9-019a96f39523"> <br>
+These problems can be fixed manually, but most spreadsheet applications also offer lots of tools to help you find and remove duplicates.
+
+> Now, irrelevant data, which is data that doesn't fit the specific problem that you're trying to solve, also needs to be removed. <br>
+<img width="428" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e982d4b2-3ee0-4417-ba59-db07581d44af"> <br>
+Going back to our association membership list example, let's say a data analyst was working on a project that focused only on current members. They wouldn't want to include information on people who are no longer members, <br>
+<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/30ae2c4e-1726-4010-ad12-9c458b0d1aaa"> <br>
+or who never joined in the first place.
+
+Removing irrelevant data takes a little more time and effort because you have to figure out the difference between the data you need and the data you don't. But believe me, making those decisions will save you a ton of effort down the road.
 
 
+<img width="142" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a3eeca5f-b5b2-4f32-a18d-b40560614a21"> <br>
+The next step is removing extra spaces and blanks. Extra spaces can cause unexpected results when you sort, filter, or search through your data. And because these characters are easy to miss, they can lead to unexpected and confusing results.  <br>
+> <img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9024181c-a09e-4dd8-a44b-a13ec41e0f63"> <br>
+For example, if there's an extra space in a member ID number, <br>
+<img width="406" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e8590c41-00cf-48ec-a90a-cb9e54a8e400"> <br>
+when you sort the column from lowest to highest, this row will be out of place. <br>
+<img width="398" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5359f278-8312-417c-be5b-cefea0d4f5c3"> <br>
+To remove these unwanted spaces or blank cells, you can delete them yourself. Or again, you can rely on your spreadsheets, which offer lots of great functions for removing spaces or blanks automatically. 
 
 
+<img width="254" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2c7abce8-bc85-4e42-8bcf-58e62a47bd74"> <br>
+The next data cleaning step involves fixing misspellings, inconsistent capitalization, incorrect punctuation, and other typos. These types of errors can lead to some big problems. <br>
+> Let's say you have a database of emails that you use to keep in touch with your customers. If some emails have misspellings, a period in the wrong place, or any other kind of typo, not only do you run the risk of sending an email to the wrong people, you also run the risk of spamming random people. <br>
+<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/021417ab-2774-41b3-a1b7-894ad4706f95"> <br>
+Think about our association membership example again. <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/beb6f4ef-eb32-425b-aaf1-049509265055"> <br>
+<img width="422" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a8ef4bca-0361-4a2d-9a91-777d8ec29f4d"> <br>
+ Misspelling might cause the data analyst to miscount the number of professional members if they sorted this membership type and then counted the number of rows. <br>
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/16ac7253-6c2e-470b-91a4-fcaffe01796f"> <br>
+ Like the other problems you've come across, you can also fix these problems manually. Or you can use spreadsheet tools, such as spellcheck, autocorrect, and conditional formatting to make your life easier. There are also easy ways to convert text to lowercase, uppercase, or proper case, which is one of the things we'll check out again later. 
 
+<img width="89" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdbe25d1-5de9-47eb-9b86-8e663fe685bb"> <br>
+ All right, we're getting there. The next step is removing formatting. This is particularly important when you get data from lots of different sources. Every database has its own formatting, which can cause the data to seem inconsistent. Creating a clean and consistent visual appearance for your spreadsheets will help make it a valuable tool for you and your team when making key decisions. <br>
+<img width="388" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/517747a5-c87b-4513-b85c-159a420c9aed"> <br>
+Most spreadsheet applications also have a "clear formats" tool, which is a great time saver. 
 
-
-
+ Cleaning data is an essential step in increasing the quality of your data. Now you know lots of different ways to do that. In the next video, you'll take that knowledge even further and learn how to clean up data that's come from more than one source. 
 
 
 ### Cleaning data from multiple sources
