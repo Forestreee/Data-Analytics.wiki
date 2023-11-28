@@ -94,30 +94,128 @@ Ready to start? Let's do it.
 
 
 ### Angie: Why I love cleaning data
-
-
-
-
-
-
-
-
-
+ I am Angie. I'm a program manager of engineering at Google. I truly believe that cleaning Data is the heart and soul of data. It's how you get to know your data: its quirks, its flaws, its mysteries. I love a good mystery. I remember one time I found somebody had purchased, I think it was one million dollars worth of chicken sandwiches in one transaction. This mystery drove me nuts. I had all these questions. Could this have really happened? Or maybe it was a really big birthday party? How did they make a million dollars worth of chicken sandwiches? I was cleaning my data and trying to figure out where did it go wrong. We ended up finding out that we'd been squaring and multiplying all of our transactions for a very specific case. It took us about three days to figure this out. <br>
+<img width="371" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1159805-7f69-4ba0-a518-176df93c2de8"> <br>
+I will never forget the moment when it was like, aha! We got to the bottom of it. The result is our data was cleaned, and we had this great dataset that we could use for analysis. But what I loved was just the mystery of it and getting to know all these weird intricacies about my dataset. It felt like a superpower almost, like I was a detective, and I had gone in there and I had really solved something. I love cleaning data!
 
 
 ### What is dirty data? 
+Earlier, we discussed that dirty data is data that is incomplete, incorrect, or irrelevant to the problem you are trying to solve.  This reading summarizes: <br>
+- Types of dirty data you may encounter
+- What may have caused the data to become dirty
+- How dirty data is harmful to businesses
+
+<img width="520" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/37dcdfd6-f3c8-449e-aefa-4e2e594ec759">
+
+<img width="493" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/574f6e47-56c3-4452-b34e-d6a168f20e7f">
+
+**Duplicate data** <br>
+| Description                                                 |
+|-------------------------------------------------------------|
+| Any data record that shows up more than once                 |
+
+**Possible Causes**
+
+| Manual data entry                          |
+|--------------------------------------------|
+| Batch data imports                          |
+| Data migration                              |
+
+**Potential Harm to Businesses**
+
+| Skewed metrics or analyses                                |
+|-----------------------------------------------------------|
+| Inflated or inaccurate counts or predictions               |
+| Confusion during data retrieval                            |
+
+<br> Outdated data** <br>
+**Description**
+
+| Any data that is old that should be replaced with newer and more accurate information |
+
+**Possible Causes**
+
+| People changing roles or companies      |
+|----------------------------------------|
+| Software and systems becoming obsolete |
+
+**Potential Harm to Businesses**
+
+| Inaccurate insights, decision-making, and analytics |
+
+**Incomplete data** <br>
+**Description**
+
+| Any data that is missing important fields |
+
+**Possible Causes**
+
+| Improper data collection          |
+|-----------------------------------|
+| Incorrect data entry              |
+
+**Potential Harm to Businesses**
+
+| Decreased productivity                      |
+|--------------------------------------------|
+| Inaccurate insights                          |
+| Inability to complete essential services    |
+
+**Incorrect/inaccurate data** <br>
+**Description**
+
+| Any data that is complete but inaccurate |
+
+**Possible Causes**
+
+| Human error inserted during data input  |
+|----------------------------------------|
+| Fake information                       |
+| Mock data                              |
+
+**Potential Harm to Businesses**
+
+| Inaccurate insights or decision-making based on bad information |
+|-----------------------------------------------------------------|
+| Revenue loss due to decisions made on unreliable data           |
+
+**Inconsistent data** <br>
+**Description**
+
+| Any data that uses different formats to represent the same thing |
+
+**Possible Causes**
+
+| Data stored incorrectly                   |
+|-------------------------------------------|
+| Errors inserted during data transfer      |
+
+**Potential Harm to Businesses**
+
+| Contradictory data points leading to confusion                            |
+|-------------------------------------------------------------------------|
+| Inability to classify or segment customers due to inconsistent data formats |
 
 
-
-
-
-
-
-
-
+**Business impact of dirty data** <br>
+For further reading on the business impact of dirty data, enter the term “dirty data” into your preferred browser’s search bar to bring up numerous articles on the topic. Here are a few impacts cited for certain industries from a previous search: <br> 
+- Banking: Inaccuracies cost companies between 15% and 25% of revenue ([source](https://sloanreview.mit.edu/article/seizing-opportunity-in-data-quality/)). 
+- Digital commerce: Up to 25% of B2B database contacts contain inaccuracies ([source](https://www.demandgen.com/dirty-data-what-is-it-costing-you/)).
+- Marketing and sales: 99% of companies are actively tackling data quality in some way ([source](https://www.dqglobal.com/blog/why-bad-data-is-wasting-your-marketing-efforts/)). 
+- Healthcare: Duplicate records can be 10% and even up to 20% of a hospital’s electronic health records ([source](https://searchhealthit.techtarget.com/feature/Hospitals-battle-duplicate-medical-records-with-technology)).
 
 
 ### Recognize and remedy dirty data
+ Hey, there. Here, we'll focus on common issues associated with dirty data. These includes spelling and other texts errors, inconsistent labels, formats and field lane, missing data and duplicates. 
+ This will help you recognize problems quicker and give you the information you need to fix them when you encounter something similar during your own analysis. This is incredibly important in data analytics. 
+
+ Let's go back to our law office spreadsheet. As a quick refresher, we'll start by checking out the different types of dirty data it shows. 
+> <img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19030ee1-e909-421b-9bed-b743959cb92e">
+ Sometimes, someone might key in a piece of data incorrectly. 
+<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95ef0e40-9b8b-4bb3-b921-3881946c7c4b">
+ Other times, they might not keep data formats consistent.
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a2c5e72-f6c1-4406-8df4-d0acb07aea08">
+ It's also common to leave a field blank.
 
 
 
