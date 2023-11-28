@@ -206,26 +206,61 @@ For further reading on the business impact of dirty data, enter the term “dirt
 
 
 ### Recognize and remedy dirty data
- Hey, there. Here, we'll focus on common issues associated with dirty data. These includes spelling and other texts errors, inconsistent labels, formats and field lane, missing data and duplicates. 
+ Hey, there. Here, we'll focus on common issues associated with dirty data. These includes spelling and other texts errors, inconsistent labels, formats and field lane, missing data and duplicates. <br>
  This will help you recognize problems quicker and give you the information you need to fix them when you encounter something similar during your own analysis. This is incredibly important in data analytics. 
 
- Let's go back to our law office spreadsheet. As a quick refresher, we'll start by checking out the different types of dirty data it shows. 
-> <img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19030ee1-e909-421b-9bed-b743959cb92e">
- Sometimes, someone might key in a piece of data incorrectly. 
-<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95ef0e40-9b8b-4bb3-b921-3881946c7c4b">
- Other times, they might not keep data formats consistent.
-<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a2c5e72-f6c1-4406-8df4-d0acb07aea08">
- It's also common to leave a field blank.
+ Let's go back to our law office spreadsheet. As a quick refresher, we'll start by checking out the different types of dirty data it shows. <br>
+> <img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19030ee1-e909-421b-9bed-b743959cb92e"> <br>
+ Sometimes, someone might key in a piece of data incorrectly. <br> 
+<img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95ef0e40-9b8b-4bb3-b921-3881946c7c4b"> <br>
+ Other times, they might not keep data formats consistent. <br>
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a2c5e72-f6c1-4406-8df4-d0acb07aea08"> <br>
+ It's also common to leave a field blank. That's also called a null, which we learned about earlier. <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba43cf13-c69d-46d5-b44f-2e76842703d1"> <br>
+  If someone adds the same piece of data more than once, that creates a duplicate.
+
+Let's break that down. Then we'll learn about a few other types of dirty data and strategies for cleaning it. Misspellings, spelling variations, mixed-up letters, inconsistent punctuation, and typos in general, happen when someone types in a piece of data incorrectly. <br>
+ As a data analyst, you'll also deal with different currencies. For example, one dataset could be in US dollars and another in euros, and you don't want to get them mixed up. We want to find these types of errors and fix them like this. <br>
+> <img width="424" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fa2c1436-337f-4a18-8caf-47d1e2809f92"> <br>
+ You'll learn more about this soon. 
+
+Clean data depends largely on the data integrity rules that an organization follows, such as spelling and punctuation guidelines. <br>
+> <img width="58" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eadfdff7-5223-4e9b-be96-cbffb62b7f06"> <br>
+ For example, a beverage company might ask everyone working in its database to enter data about volume in fluid ounces instead of cups. It's great when an organization has rules like this in place. <br>
+
+It really helps minimize the amount of data cleaning required, but it can't eliminate it completely. Like we discussed earlier, there's always the possibility of human error. <br>
+
+> <img width="429" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0e4f6638-315e-417b-8f80-abba65514dea"> <br>
+ The next type of dirty data our spreadsheet shows is inconsistent formatting. In this example, something that should be formatted as currency is shown as a percentage. <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7ada10ff-c2f2-4c0f-8b54-fd0eed3d0fb7"> <br>
+ Until this error is fixed, like this, the law office will have no idea how much money this customer paid for its services. We'll learn about different ways to solve this and many other problems soon. <br>
+
+> <img width="423" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a366677-e92f-4184-82df-8d50a6e26226"> <br>
+ We discussed nulls previously, but as a reminder, nulls are empty fields. This kind of dirty data requires a little more work than just fixing a spelling error or changing a format. <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d7ce97da-c4f3-4a8d-8beb-14263b595e0f"> <br>
+ In this example, the data analysts would need to research which customer had a consultation on July 4th, 2020. Then when they find the correct information, they'd have to add it to the spreadsheet.
+
+> <img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7da4100e-d031-4c74-b163-93780d9039ef"> <br>
+ Another common type of dirty data is duplicated. Maybe two different people added this appointment on August 13th, not realizing that someone else had already done it or maybe the person entering the data hit copy and paste by accident. <br>
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9b4fd1b4-b53e-4f23-99b0-4326d46674f7"> <br>
+ Whatever the reason, it's the data analyst's job to identify this error and correct it by deleting one of the duplicates.
 
 
+Now, let's continue on to some other types of dirty data. The first has to do with labeling. <br>
+> <img width="334" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6ff91df2-d6ee-434e-bbdb-3c868cb50e2e"> <br>
+ To understand labeling, imagine trying to get a computer to correctly identify panda bears among images of all different kinds of animals. You need to show the computer thousands of images of panda bears. They're all labeled as panda bears. <br>
+<img width="318" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7408c3c6-8b9f-40f9-b891-6509f29c66a0"> <br>
+ Any incorrectly labeled picture, like the one here that's just bear, will cause a problem. 
 
 
-
-
-
-
-
-
+The next type of dirty data is having an inconsistent field length. You learned earlier that a field is a single piece of information from a row or column of a spreadsheet. <br>
+<img width="339" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f2268a80-db1e-40d6-972e-4922438a1e5b"> <br>
+ Field length is a tool for determining how many characters can be keyed into a field. <br>
+Assigning a certain length to the fields in your spreadsheet is a great way to avoid errors. For instance, if you have a column for someone's birth year, you know the field length is four because all years are four digits long. Some spreadsheet applications have a simple way to specify field lengths and make sure users can only enter a certain number of characters into a field. <br>
+> <img width="367" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e09ab3f1-8139-4cbd-b73c-a153cd5a8bdd"> <br>
+This is part of data validation. Data validation is a tool for checking the accuracy and quality of data before adding or importing it. Data validation is a form of data cleansing, which you'll learn more about soon. <br>
+<img width="483" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/51898137-b9b9-4ce9-b449-40dd57aa175d"> <br>
+ But first, you'll get familiar with more techniques for cleaning data. This is a very important part of the data analyst job. I look forward to sharing these data-cleaning strategies with you.
 
 
 ### Data integrity/Clean and Dirty
