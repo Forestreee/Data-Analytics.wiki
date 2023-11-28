@@ -110,91 +110,30 @@ Earlier, we discussed that dirty data is data that is incomplete, incorrect, or 
 <img width="493" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/574f6e47-56c3-4452-b34e-d6a168f20e7f">
 
 **Duplicate data** <br>
-| Description                                                 |
-|-------------------------------------------------------------|
-| Any data record that shows up more than once                 |
+
 
 **Possible Causes**
 
-| Manual data entry                          |
-|--------------------------------------------|
-| Batch data imports                          |
-| Data migration                              |
+
 
 **Potential Harm to Businesses**
 
-| Skewed metrics or analyses                                |
-|-----------------------------------------------------------|
-| Inflated or inaccurate counts or predictions               |
-| Confusion during data retrieval                            |
 
-<br> Outdated data** <br>
-**Description**
 
-| Any data that is old that should be replaced with newer and more accurate information |
+** Outdated data** <br>
 
-**Possible Causes**
 
-| People changing roles or companies      |
-|----------------------------------------|
-| Software and systems becoming obsolete |
-
-**Potential Harm to Businesses**
-
-| Inaccurate insights, decision-making, and analytics |
 
 **Incomplete data** <br>
-**Description**
 
-| Any data that is missing important fields |
 
-**Possible Causes**
-
-| Improper data collection          |
-|-----------------------------------|
-| Incorrect data entry              |
-
-**Potential Harm to Businesses**
-
-| Decreased productivity                      |
-|--------------------------------------------|
-| Inaccurate insights                          |
-| Inability to complete essential services    |
 
 **Incorrect/inaccurate data** <br>
-**Description**
 
-| Any data that is complete but inaccurate |
 
-**Possible Causes**
-
-| Human error inserted during data input  |
-|----------------------------------------|
-| Fake information                       |
-| Mock data                              |
-
-**Potential Harm to Businesses**
-
-| Inaccurate insights or decision-making based on bad information |
-|-----------------------------------------------------------------|
-| Revenue loss due to decisions made on unreliable data           |
 
 **Inconsistent data** <br>
-**Description**
 
-| Any data that uses different formats to represent the same thing |
-
-**Possible Causes**
-
-| Data stored incorrectly                   |
-|-------------------------------------------|
-| Errors inserted during data transfer      |
-
-**Potential Harm to Businesses**
-
-| Contradictory data points leading to confusion                            |
-|-------------------------------------------------------------------------|
-| Inability to classify or segment customers due to inconsistent data formats |
 
 
 **Business impact of dirty data** <br>
@@ -264,16 +203,12 @@ This is part of data validation. Data validation is a tool for checking the accu
 
 
 ### Data integrity/Clean and Dirty
-
-
-
-
-
-
-
-
-
-
+**Principles of data integrity** <br>
+<img width="392" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba1ed661-3d95-45fe-bf33-3ddb286401a6"> <br>
+<img width="513" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/560d8456-b5e2-433c-b934-dee93214d918"> <br>
+<img width="519" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/84522ae5-5c29-4678-a180-ffbdcccab01a"> <br>
+<img width="418" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f5728864-1d8b-4de4-8a31-c17c9b035f0d"> <br>
+<img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/190eb057-5c29-4367-9944-a3a902ed8051">
 
 
 ### Practice Quiz: clean versus dirty data
