@@ -281,7 +281,7 @@ Cleaning data that comes from two or more sources is very common for data analys
 >> In the logistics field, there's been lots of big changes recently, mostly because of the e-commerce boom. With so many people shopping online, it makes sense that the companies responsible for delivering those products to their homes are in the middle of a big shake-up. When big things happen in an industry, it's common for two organizations to team up and become stronger through a merger. 
 
 > You can review the spreadsheet data along with the instructor as she makes important points about merging data from different organizations. To use the spreadsheet templates, click the links below <br>
-- Links to templates: [International Logistics Association Memberships - Data to Merge](https://docs.google.com/spreadsheets/d/1Nu2iInYIg779zYvId2v2dkJnLlN6S2sIJviSLAqA-cc/template/preview#gid=1764281342) 
+- [International Logistics Association Memberships - Data to Merge](https://docs.google.com/spreadsheets/d/1Nu2iInYIg779zYvId2v2dkJnLlN6S2sIJviSLAqA-cc/template/preview#gid=1764281342) 
 - [Global Logistics Association - Data to Merge](https://docs.google.com/spreadsheets/d/16tkN0wpaSC3PlxQTGnOGyHWZy9Ui0C2NOIWxBY_gAv8/template/preview#gid=1764281342) 
 
 >> Let's talk about how that will affect our logistics association. 
@@ -415,8 +415,8 @@ Conditional formatting is a spreadsheet tool that changes how cells appear when 
 
 For cleaning data, knowing when the data doesn't follow the condition is very helpful. 
 
-> _Would you like to follow along with the instructor? To use the template for the spreadsheet, click the link below <br>_
-_Link to template: [International Logistics Association Memberships - Data for Cleaning](https://docs.google.com/spreadsheets/d/1jmxXS6ZJEMtaoli5__qApb9LE_nXkU2ysf5c8N1tiQA/template/preview?usp=sharing)_
+> Would you like to follow along with the instructor? To use the template for the spreadsheet, click the link below <br>
+[International Logistics Association Memberships - Data for Cleaning](https://docs.google.com/spreadsheets/d/1jmxXS6ZJEMtaoli5__qApb9LE_nXkU2ysf5c8N1tiQA/template/preview?usp=sharing)
 
 > <img width="998" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/23fe034d-89f8-4ac2-909d-41366fa603e0"> <br>
 <img width="999" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e58c2dd3-b7de-46ad-af6d-0ea968d36376"> <br>
@@ -493,8 +493,8 @@ But sometimes you might need to specify what the delimiter should be. You can do
 
  Splitting text to columns is also helpful for fixing instances of numbers stored as text. Sometimes values in your spreadsheet will seem like numbers, but they're formatted as text. This can happen when copying and pasting from one place to another or if the formatting is wrong. 
 
-> _To continue following along with the instructor, click the link to the spreadsheet template below <br> _
-_Link to template: [Cosmetics Inc. - Data for Cleaning] (https://docs.google.com/spreadsheets/d/12U9Y4IVAGwml7XWBBgC4j9l0cCjqIZlqJc9vu3jr6Ig/template/preview?resourcekey=0-ds9iuh8tsuB7PwGd2dHMDA#gid=0)_
+> To continue following along with the instructor, click the link to the spreadsheet template below <br> 
+[Cosmetics Inc. - Data for Cleaning] (https://docs.google.com/spreadsheets/d/12U9Y4IVAGwml7XWBBgC4j9l0cCjqIZlqJc9vu3jr6Ig/template/preview?resourcekey=0-ds9iuh8tsuB7PwGd2dHMDA#gid=0)
 
 <img width="397" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c791068-60eb-4525-b561-51f7ddf20545"> <br>
 <img width="278" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8ec5d7e9-4f4b-4b36-a217-cf9f2c47207d"> <br>
