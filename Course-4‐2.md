@@ -807,7 +807,7 @@ Pick a column chart as the type. <br>
 One of these prices looks extremely low.
 
 >> _When scrolling through the chart editor, it would be beneficial to hover over the data bar to get a better understanding of the data surrounding the outlier. After doing this, you will receive the data pop-up showing that the smallest data bar has a financial value at **$0.73**. <br>_
-_You may now use this information to help locate the outlier in the Price column, which can be identified as the **Greenest Mascara product**. _
+_You may now use this information to help locate the outlier in the Price column, which can be identified as the **Greenest Mascara product**._
 
 <img width="475" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/47747efd-8433-490e-945b-5cc2c77caed7"> <br>
 If we look into it, we discover that this item has a decimal point in the wrong place. <br>
@@ -820,13 +820,92 @@ Coming up, you'll continue practicing these new concepts so you can get more com
 
 
 ### Even more data-cleaning techniques
+Hello. So far you've learned about a lot of different tools and functions that analysts use to clean up data for analysis. Now we'll take a step back and talk about some of the really big-picture aspects of clean data. <br>
 
+Knowing how to fix specific problems, either manually with spreadsheet tools, or with functions, is extremely valuable. <br>
+<img width="177" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/13ff7ca5-9ea7-45b0-acfe-84c04e6d87cc"> <br>
+<img width="176" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e3e985da-1be8-4f35-88ac-5a372462b45f"> <br>
+But it's also important to think about how your data has moved between systems and how it's evolved along its journey to your data analysis project. <br>
+<img width="265" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/629384c7-a885-4960-b193-dca6bb2d1036"> <br>
+To do this, data analysts use something called data mapping.  <br>
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a7af1f4f-3045-412e-af2f-fa071ce15c52"> <br>
+Data mapping is the process of matching fields from one database to another. This is very important to the success of data migration, data integration, and lots of other data management activities. As you learned earlier, different systems store data in different ways. <br>
+<img width="198" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/108f5d52-eb33-4021-afa0-8805b0c593c3"> <br>
+ For example, the state field in one spreadsheet might show Maryland spelled out. 
+<img width="126" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/767ed56a-f0be-4f14-8645-68e16f784fbb"> <br>
+But another spreadsheet might store it as MD.
 
+Data mapping helps us note these kinds of differences so we know when data is moved and combined it will be compatible. <br>
+<img width="375" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/68e97ef8-a6b9-46c5-a248-e6adf123a1f0"> <br>
+As a quick reminder, compatibility describes how well two or more data sets are able to work together. <br>
+So the first step to data mapping is identifying what data needs to be moved. This includes the tables and the fields within them. We also need to define the desired format for the data once it reaches its destination. 
 
+To figure out how this works let's go back to the merger between our two logistics associations.
 
+>> Would you like to follow along with the instructor using the same spreadsheets? To use the spreadsheet templates, click the links below <br>
+NOTE: The Logistics Association Merger sheet is the final merged result in this video. You can examine it to spot-check the merged data. You will not need to merge it yourself. <br>
+- [International Logistics Association Memberships](https://docs.google.com/spreadsheets/d/1ST8zMU2NCVgWCfwOge-8iWJguZ-NwW8C8s5p3kfC2K0/template/preview)
+- [Global Logistics Association - Data for CONCATENATE](https://docs.google.com/spreadsheets/d/186Yx3S-ejZr1cJunsal2tUV9J1abixhBUDjXbUtQT7I/template/preview)
+- [Logistics Association Merger](https://docs.google.com/spreadsheets/d/1rWFRcunKBh2t6zy5zxOxcBrDyokyJZL9OJnZ5XH5tFw/template/preview)
 
+<img width="449" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56a7652a-3fe5-421b-b5ff-69118847776b"> <br>
+Starting with the first data field, we'll identify that we need to move both sets of member IDs. <br>
+<img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6c0a7330-03b8-42de-b155-3ab780d156db"> <br>
+To define the desired format, we'll choose whether to use numbers like this spreadsheet, <br>
+<img width="440" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/144ea8cd-91d8-4e16-be7a-eaa0639377b6"> <br>
+or email addresses like the other spreadsheet.
 
+ Next comes mapping the data. Depending on the schema and number of primary and foreign keys in a data source, data mapping can be simple or very complex. <br>
+<img width="423" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/71bebe68-e0e9-46db-9b13-a89b3fb0220d"> <br>
+As a reminder, a schema is a way of describing how something is organized. 
+<img width="440" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a615dbe8-4463-4c0c-8f40-e9ad4f9f6471"> <br>
+<img width="382" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c8c68f57-598d-493b-9765-cc32305440d0"> <br>
+A primary key references a column in which each value is unique and a foreign key is a field within a table that is a primary key in another table. 
 
+For more challenging projects there are all kinds of data mapping software programs you can use. These data mapping tools will analyze field by field how to move data from one place to another then they automatically clean, match, inspect, and validate the data. They also create consistent naming conventions, ensuring compatibility when the data is transferred from one source to another. <br>
+When selecting a software program to map your data, you want to be sure that it supports the file types you're working with, such as Excel, SQL, Tableau, and others. <br>
+Later on, you'll learn more about selecting the right tool for a particular task. For now, let's practice mapping data manually. 
+
+First, we need to determine the content of each section to make sure the data ends up in the right place. <br>
+<img width="450" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9436175f-179f-4611-b808-b17f7a6ea03d"> <br>
+<img width="464" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0dd8526c-db11-4f9c-aab8-37f5bd14bfe8"> <br>
+For example, the data on when memberships expire would be consolidated into a single column. <br>
+This step makes sure that each piece of information ends up in the most appropriate place in the merged data source. <br>
+<img width="454" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/37327407-da93-4ec4-bf52-5cbbaa66935b"> <br>
+Now, you might remember that some of the data was inconsistent between the two organizations, like the fact that one uses a separate column for suite apartment or unit number <br>
+<img width="475" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d14a9b62-bed3-4273-9cab-b44a5b069f9d"> <br>
+ but the other doesn't. <br>
+This brings us to the next step, transforming the data into a consistent format. This is a great time to use concatenate. <br>
+<img width="370" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bf3ec02f-2cde-4173-804c-19fa3591ed30"> <br>
+As you learned before, concatenate is a function that joins together two or more text strings, which is what we did earlier with our cosmetics company example. <br>
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/569e391d-23b8-4c2c-9af4-6f69ec7b782a"> <br>
+So we'll insert a new column 
+
+>> Pro Tip: Use CONCATENATE to help you format the data as it is merged. <br>
+Coming up, if you enter =**CONCATENATE(D2, E2)** as demonstrated by the instructor, the results will appear like this: **25 Dyas RdSte. 101** <br>
+You could manually clean the data later to add a space between Rd and Ste., but why not let CONCATENATE do the work for you? <br>
+Because CONCATENATE merges strings, you can enter an additional string to insert a space between Rd and Ste. <br>
+Enter =CONCATENATE(D2, " ", E2) instead and you will have an address that is formatted like this: 25 Dyas Rd Ste. 101 <br>
+Much better!
+
+<img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/db98d6de-d238-428a-96f3-562714bf756e"> <br>
+and then type equals concatenate, then the two text strings we want to make one. Drag that through the entire column. <br>
+<img width="477" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/365864bb-fdca-424a-a83e-d2d217875665"> <br>
+Now we have the consistency in the new merged association lists of member addresses.
+
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d54fd09f-440b-4de0-bef9-cdfc4fafcee8"> <br>
+Now that everything's compatible, it's time to transfer the data to its destination. There's a lot of different ways to move data from one place to another, including querying, import wizards, and even simple drag and drop. Here's our merged spreadsheet.
+
+>> <img width="874" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/29a4891c-112b-48b6-8c87-eedc8e358297"> <br>
+<img width="879" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3b40c80b-6170-4523-9138-97eef4511a57">
+
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/53c9a0a7-b863-41ae-a86b-9a027e475aa7"> <br>
+It looks good, but we still want to make sure everything was transferred properly. We'll go into the testing phase of data mapping. For this, you inspect a sample piece of data to confirm that it's clean and properly formatted. It's also a smart practice to do spot checks on things such as the number of nulls. 
+
+<img width="251" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d10c9eb-4513-4f12-8186-04d5326cb7ee"> <br>
+For the test, you can use a lot of the data-cleaning tools we discussed previously, such as data validation, conditional formatting, COUNTIF, sorting, and filtering. Finally, once you've determined that the data is clean and compatible, you can start using it for analysis. 
+
+Data mapping is so important because even one mistake when merging data can ripple throughout an organization, causing the same error to appear again and again. This leads to poor results. On the other hand, data mapping can save the day by giving you a clear road map you can follow to make sure your data arrives safely at its destination. That's why you learn how to do it.
 
 
 ### Hands-On Activity: Clean data with spreadsheet functions
