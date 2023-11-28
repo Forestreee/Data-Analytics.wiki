@@ -334,47 +334,192 @@ In both of the examples we explored here, data analysts could use either spreads
  Soon, you'll learn how to make the best choice for your situation. As a final note, programming languages like R are also very useful for cleaning data. You'll learn more about how to use R and other concepts we covered soon.
 
 
-
-
-
-
-
-
-
 ### Common data-cleaning pitfalls
+<img width="655" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8be11279-1f5c-499e-9cc4-934cead67a1e"> <br>
 
+**Common mistakes to avoid**
 
+- **Not checking for spelling errors**: Misspellings can be as simple as typing or input errors. Most of the time the wrong spelling or common grammatical errors can be detected, but it gets harder with things like names or addresses. For example, if you are working with a spreadsheet table of customer data, you might come across a customer named “John” whose name has been input incorrectly as “Jon” in some places. The spreadsheet’s spellcheck probably won’t flag this, so if you don’t double-check for spelling errors and catch this, your analysis will have mistakes in it. 
 
+- **Forgetting to document errors**: Documenting your errors can be a big time saver, as it helps you avoid those errors in the future by showing you how you resolved them. For example, you might find an error in a formula in your spreadsheet. You discover that some of the dates in one of your columns haven’t been formatted correctly. If you make a note of this fix, you can reference it the next time your formula is broken, and get a head start on troubleshooting. Documenting your errors also helps you keep track of changes in your work, so that you can backtrack if a fix didn’t work. 
 
+- **Not checking for misfielded values**: A misfielded value happens when the values are entered into the wrong field. These values might still be formatted correctly, which makes them harder to catch if you aren’t careful. For example, you might have a dataset with columns for cities and countries. These are the same type of data, so they are easy to mix up. But if you were trying to find all of the instances of Spain in the country column, and Spain had mistakenly been entered into the city column, you would miss key data points. Making sure your data has been entered correctly is key to accurate, complete analysis. 
 
+- **Overlooking missing values**: Missing values in your dataset can create errors and give you inaccurate conclusions. For example, if you were trying to get the total number of sales from the last three months, but a week of transactions were missing, your calculations would be inaccurate.  As a best practice, try to keep your data as clean as possible by maintaining completeness and consistency.
 
+- **Only looking at a subset of the data**: It is important to think about all of the relevant data when you are cleaning. This helps make sure you understand the whole story the data is telling, and that you are paying attention to all possible errors. For example, if you are working with data about bird migration patterns from different sources, but you only clean one source, you might not realize that some of the data is being repeated. This will cause problems in your analysis later on. If you want to avoid common errors like duplicates, each field of your data requires equal attention.
 
+- **Losing track of business objectives**: When you are cleaning data, you might make new and interesting discoveries about your dataset-- but you don’t want those discoveries to distract you from the task at hand. For example, if you were working with weather data to find the average number of rainy days in your city, you might notice some interesting patterns about snowfall, too. That is really interesting, but it isn’t related to the question you are trying to answer right now. Being curious is great! But try not to let it distract you from the task at hand.  
 
+- **Not fixing the source of the error**: Fixing the error itself is important. But if that error is actually part of a bigger problem, you need to find the source of the issue. Otherwise, you will have to keep fixing that same error over and over again. For example, imagine you have a team spreadsheet that tracks everyone’s progress. The table keeps breaking because different people are entering different values. You can keep fixing all of these problems one by one, or you can set up your table to streamline data entry so everyone is on the same page. Addressing the source of the errors in your data will save you a lot of time in the long run. 
+
+- **Not analyzing the system prior to data cleaning**: If we want to clean our data and avoid future errors, we need to understand the root cause of your dirty data. Imagine you are an auto mechanic. You would find the cause of the problem before you started fixing the car, right? The same goes for data. First, you figure out where the errors come from. Maybe it is from a data entry error, not setting up a spell check, lack of formats, or from duplicates. Then, once you understand where bad data comes from, you can control it and keep your data clean.
+
+- **Not backing up your data prior to data cleaning**: It is always good to be proactive and create your data backup before you start your data clean-up. If your program crashes, or if your changes cause a problem in your dataset, you can always go back to the saved version and restore it. The simple procedure of backing up your data can save you hours of work-- and most importantly, a headache. 
+
+- **Not accounting for data cleaning in your deadlines/process**: All good things take time, and that includes data cleaning. It is important to keep that in mind when going through your process and looking at your deadlines. When you set aside time for data cleaning, it helps you get a more accurate estimate for ETAs for stakeholders, and can help you know when to request an adjusted ETA. 
+
+**Key takeaways** <br>
+Data cleaning is essential for accurate analysis and decision-making. Common mistakes to avoid when cleaning data include spelling errors, misfielded values, missing values, only looking at a subset of the data, losing track of business objectives, not fixing the source of the error, not analyzing the system prior to data cleaning, not backing up your data prior to data cleaning, and not accounting for data cleaning in your deadlines/process. By avoiding these mistakes, you can ensure that your data is clean and accurate, leading to better outcomes for your business.
+
+**Additional resources** <br>
+Refer to these "top ten" lists for data cleaning in Microsoft Excel and Google Sheets to help you avoid the most common mistakes:
+- [Top ten ways to clean your data](https://support.microsoft.com/en-us/office/top-ten-ways-to-clean-your-data-2844b620-677c-47a7-ac3e-c2e157d1db19): Review an orderly guide to data cleaning in Microsoft Excel.
+- [10 Google Workspace tips to clean up data](https://support.google.com/a/users/answer/9604139?hl=en#zippy=): Learn best practices for data cleaning in Google Sheets.
 
 
 ### Hands-On Activity: Cleaning data with spreadsheets
+<img width="640" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/041230e2-494e-4cd7-a586-a1ea77899d79">
 
+Link to data spreadsheet: [Cleaning with spreadsheets](https://docs.google.com/spreadsheets/d/1PkAbgXC7C1g2dKzCCpaHBcAyPw-s1z7iUxIEJ0cCYWQ/template/preview)
 
+[my practice template](https://docs.google.com/spreadsheets/d/1iufHSKgAl15_V0DYGqnemFFMavX5LrbsOdfCb4RfznA/edit#gid=0)
 
+<img width="389" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e327c0a2-6ec8-4da8-8602-75d84884c5a1">
 
+<img width="387" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e9fdebf7-21dc-41b1-85f8-6b7f71511b76">
 
+<img width="393" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/26cb7a5b-c317-4689-9f21-d5840eed40f3">
 
+<img width="392" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/143f2b17-7b22-440b-867b-61f90b02afb3">
+
+<img width="407" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/91059b37-bdd0-44af-9d77-5ff9729fac9c">
+
+<img width="394" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f175ae53-690c-47f6-9a3a-ea6e344c2190">
+
+<img width="398" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/50524086-7db9-49f9-849a-2d1a348fde42">
+
+<img width="397" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/024bd84b-5c9e-42fa-a248-042c330c185e">
+
+<img width="390" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75b773d1-dc2b-410a-b5fe-ae301fb6907d">
+
+<img width="391" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d15da2e-4d24-447e-86d3-9f2d4778b05c">
+
+<img width="393" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1bbac0c5-ce72-4420-b4bb-a2a8a3389eb2">
+
+<img width="671" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/879eb41a-2b1d-4661-a3f2-9e6546216889">
 
 
 ### Practice Quiz: data-cleaning techniques
-
-
-
-
-
-
-
-
-
+<img width="651" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9e722c2f-dd44-410e-a2d4-ccafc5a981ee">
 
 
 ## Cleaning data in spreadsheets
 ### Data-cleaning features in spreadsheets
+ Hi again. As you learned earlier, there's a lot of different ways to clean up data. I've shown you some examples of how you can clean data manually, such as searching for and fixing misspellings or removing empty spaces and duplicates. We also learned that lots of spreadsheet applications have tools that help simplify and speed up the data cleaning process. <br>
+ There's a lot of great efficiency tools that data analysts use all the time, such as conditional formatting, removing duplicates, formatting dates, fixing text strings and substrings, and splitting text into columns. 
+
+ We'll explore those in more detail now. The first is something called conditional formatting. <br>
+<img width="362" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d7a229d3-036d-485d-9d7f-2e364a5153be"> <br>
+Conditional formatting is a spreadsheet tool that changes how cells appear when values meet specific conditions. Likewise, it can let you know when a cell does not meet the conditions you've set. Visual cues like this are very useful for data analysts, especially when we're working on a large spreadsheet with lots of data. Making certain data points stand out makes the information easier to understand and analyze. 
+
+For cleaning data, knowing when the data doesn't follow the condition is very helpful. 
+
+> _Would you like to follow along with the instructor? To use the template for the spreadsheet, click the link below <br>_
+_Link to template: [International Logistics Association Memberships - Data for Cleaning](https://docs.google.com/spreadsheets/d/1jmxXS6ZJEMtaoli5__qApb9LE_nXkU2ysf5c8N1tiQA/template/preview?usp=sharing)_
+
+> <img width="998" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/23fe034d-89f8-4ac2-909d-41366fa603e0"> <br>
+<img width="999" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e58c2dd3-b7de-46ad-af6d-0ea968d36376"> <br>
+<img width="1008" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc92451f-c804-4261-aaf9-ecc8e3f34e55">
+
+
+Let's return to the logistics association spreadsheet to check out conditional formatting in action. We'll use conditional formatting to highlight blank cells. That way, we know where there's missing information so we can add it to the spreadsheet. <br>
+<img width="450" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c780dd03-d519-4cb9-afd1-aae4177ab8c4"> <br> 
+ To do this, we'll start by selecting the range we want to search. For this example, we're not focused on address 3 and address 5. The fields will include all the columns in our spreadsheets, except for F and H. 
+
+<img width="440" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/706b1c51-fd26-416f-8134-5041c225379c"> <br>
+Next, we'll go to Format and choose Conditional formatting.
+
+![image](https://github.com/Forestreee/Data-Analytics/assets/127470270/2ef98dd4-68c7-4be0-9ee9-eff6a62cf87e) <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/91a24c91-ccfe-4dd4-9048-8e984d24bcf2"> <br>
+<img width="411" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/61f87f40-8bd0-4b4b-a435-9e64154fb6d8"> <br>
+ Great. Our range is automatically indicated in the field. The format rule will be to format cells if the cell is empty. Finally, we'll choose the formatting style. I'm going to pick a shade of bright pink, so my blanks really stand out. 
+
+> _You can select more than one range, A:E, G:G, and I:L by clicking "Add Another Range" to produce the same result in the video._
+
+> <img width="512" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5139669-bc58-4fc8-a52c-2162e25d2dc4">
+
+<img width="444" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fb28ce41-d29c-4a9e-a7c1-4068c30a54d0"> <br>
+ Then click "Done," and the blank cells are instantly highlighted.
+
+
+The next spreadsheet tool removes duplicates. <br>
+<img width="366" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/70e1d867-e5fc-441b-bf1c-b71ed4ddd41b"> <br>
+As you've learned before, it's always smart to make a copy of the data set before removing anything. Let's do that now. 
+
+> _The instructor will right-click the bottom tab for the sheet and select Duplicate._
+
+Great, now we can continue. You might remember that our example spreadsheet has one association member listed twice. <br>
+<img width="392" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/85c204e4-8ee4-4d3c-8765-a29979a09fb7"> <br>
+To fix that, go to Data and select "Remove duplicates." 
+
+> <img width="384" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ca9c4f7f-5bc0-4c3a-a91d-4b2101aad926"> <br>
+"Remove duplicates" is a tool that automatically searches for and eliminates duplicate entries from a spreadsheet. 
+
+<img width="393" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/59c90b06-4739-463f-ada5-2a5712c33552"> <br>
+Choose "Data has header row" because our spreadsheet has a row at the very top that describes the contents of each column. Next, select "All" because we want to inspect our entire spreadsheet. Finally, "Remove duplicates." <br>
+You'll notice the duplicate row was found and immediately removed. 
+
+
+Another useful spreadsheet tool enables you to make formats consistent. 
+<img width="344" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c134afc0-a26b-46d6-9fdd-44fec7ad6993"> <br>
+ For example, some of the dates in this spreadsheet are in a standard date format. <br>
+ This could be confusing if you wanted to analyze when association members joined, how often they renewed their memberships, or how long they've been with the association. <br>
+<img width="391" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3183f7c7-90d0-4420-8a8b-a05da96b23b3"> <br>
+To make all of our dates consistent, first select column J, then go to "Format," select "Number," then "Date." <br>
+<img width="397" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/29490162-9f67-4ad4-9caa-8bbb2f00abe5"> <br>
+Now all of our dates have a consistent format. 
+
+Before we go over the next tool, I want to explain what a text string is. 
+<img width="339" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e75e9fa-5ec2-463a-808d-ba856df9b6af"> <br>
+In data analytics, a text string is a group of characters within a cell, most often composed of letters. An important characteristic of a text string is its length, which is the number of characters in it. You'll learn more about that soon. For now, it's also useful to know that a substring is a smaller subset of a text string. 
+
+<img width="378" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc55389b-50c1-45ae-b5cd-8ad61b9dea20"> <br>
+ Now let's talk about Split. Split is a tool that divides a text string around the specified character and puts each fragment into a new and separate cell. Split is helpful when you have more than one piece of data in a cell and you want to separate them out. <br>
+ This might be a person's first and last name listed together, or it could be a cell that contains someone's city, state, country, and zip code, but you actually want each of those in its own column. 
+
+Let's say this association wanted to analyze all of the different professional certifications its members have earned. To do this, you want each certification separated out into its own column. <br>
+<img width="321" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/86d80eda-fdb9-45f3-ba26-2f1b7fb51bdf"> <br>
+Right now, the certifications are separated by a comma.  <br>
+<img width="257" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fef36290-6586-4c50-b65e-fe71261f93b1"> <br>
+That's the specified text separating each item, also called the delimiter. 
+
+<img width="394" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e4172c1b-437e-43ff-a9ab-fef32a7231c5"> <br>
+Let's get them separated. Highlight the column, then select "Data," and "Split text to columns." <br>
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1c9d53f-26b3-4cb8-875e-848086b9a594"> <br>
+This spreadsheet application automatically knew that the comma was a delimiter and separated each certification. <br>
+<img width="383" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8e8b3742-4f93-4327-a6fd-a8d8c3cb7c94"> <br>
+But sometimes you might need to specify what the delimiter should be. You can do that here.
+
+ Splitting text to columns is also helpful for fixing instances of numbers stored as text. Sometimes values in your spreadsheet will seem like numbers, but they're formatted as text. This can happen when copying and pasting from one place to another or if the formatting is wrong. 
+
+> _To continue following along with the instructor, click the link to the spreadsheet template below <br> _
+_Link to template: [Cosmetics Inc. - Data for Cleaning] (https://docs.google.com/spreadsheets/d/12U9Y4IVAGwml7XWBBgC4j9l0cCjqIZlqJc9vu3jr6Ig/template/preview?resourcekey=0-ds9iuh8tsuB7PwGd2dHMDA#gid=0)_
+
+<img width="397" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c791068-60eb-4525-b561-51f7ddf20545"> <br>
+<img width="278" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8ec5d7e9-4f4b-4b36-a217-cf9f2c47207d"> <br>
+<img width="350" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d8b280f8-7db9-4bde-b5c6-78c8eb13fdc6"> <br>
+For this example, let's check out our new spreadsheet from a cosmetics maker. If a data analyst wanted to determine total profits, they could add up everything in column F. <br>
+<img width="330" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9a4da74a-59be-4163-bb0e-8c9de3880a79"> <br>
+But there's a problem; one of the cells has an error. <br>
+<img width="284" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9458ed9f-3c99-4074-911c-f4e8de8b7227"> <br>
+   If you check into it, you learn that the "707" in this cell is text and can't be changed into a number. When the spreadsheet tries to multiply the cost of the product by the number of units sold, it's unable to make the calculation. But if we select the orders column and choose "Split text to columns," <br>
+<img width="269" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9c7aef1c-8251-4558-9a28-b0ccd47bf815"> <br>
+the error is resolved because now it can be treated as a number. 
+
+Coming up, you'll learn about a tool that does just the opposite. 
+<img width="345" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/47d31e12-855a-408d-ac9e-cabb7cb4b8bc"> <br>
+CONCATENATE is a function that joins multiple text strings into a single string.
+
+ Spreadsheets are a very important part of data analytics. They save data analysts time and effort and help us eliminate errors each and every day. <br>
+ Here, you've learned about some of the most common tools that we use. But there's a lot more to come. Next, we'll learn even more about data cleaning with spreadsheet tools. Bye for now!
+
+> <img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06023af6-2cc1-48ef-ab65-c7dc694ce1d8">
+
+
+
+
+
 
 
 
@@ -475,6 +620,7 @@ In both of the examples we explored here, data analysts could use either spreads
 [Course 4 Module 2 Glossary]()
 
 ***
+
 
 
 
