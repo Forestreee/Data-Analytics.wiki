@@ -556,17 +556,9 @@ Participation is optional
 
 
 ### Self-Reflection: Challenges with SQL
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/03e6ff2a-6788-4bc5-a3e8-1e1190d3129e">
 
-
-
-
-
-
-
-
-
-
-
+<img width="523" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fc45d77a-3d79-4430-b7be-72591686238e">
 
 
 ## Module 3 challenge
@@ -589,8 +581,7 @@ Participation is optional
 ***
 
 
-
-[Course 4 Module 3 Glossary]()
+[Course 4 Module 3 Glossary](https://docs.google.com/document/d/1wSW8yJuNz6UQC0Q8SurFzeoFQA-UzHygkPPXQLOj7Gw/template/preview)
 
 
 
