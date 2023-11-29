@@ -592,6 +592,12 @@ Margin of error is used to determine how close your sample’s result is to what
 
 <img width="693" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc070634-2e23-4c0f-9f16-b0218321c20b">
 
+<img width="523" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b046fdee-51b5-45e8-9252-75e774606516">
+
+<img width="540" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8377fce1-542b-439d-8fe0-bcf6e0a1a093">
+
+<img width="540" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba6905ea-0fc7-471a-a5c1-91ecd6b37f5b">
+
 
 ***
 
