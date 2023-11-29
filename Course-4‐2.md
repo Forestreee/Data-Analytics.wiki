@@ -909,34 +909,38 @@ Data mapping is so important because even one mistake when merging data can ripp
 
 
 ### Hands-On Activity: Clean data with spreadsheet functions
+<img width="544" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d9409bc-0c52-47ca-a2cb-99c185ce6960">
 
+> [spreadsheet(sf_boba_tea_shop_location_info)](https://docs.google.com/spreadsheets/d/1cgPRKDW--Eck62WswwnL2-dI0sgk-EVJ6pdKEAEai2Q/edit#gid=1684461879)
 
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56ff227f-3c11-4b46-8678-7be2950e0b1c">
 
+<img width="519" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/705d63f3-d88d-436d-952b-b9751941fc5f">
 
+<img width="517" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4d7f9bb7-6c75-4c2b-96dc-655539dc7a0e">
 
+<img width="518" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/37cf86f0-7611-467e-a3cd-8cb09006c434">
 
+<img width="520" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/91722ec7-ef0b-431b-8522-1ab396658dcf">
 
+<img width="511" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/975fe649-5b87-4b99-8a03-3b4f64b064bb">
 
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4d4c57b6-1ab3-4c10-adc3-9ca4329c11ac">
+
+<img width="528" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6d02dcbd-7470-4ae8-816d-1f5116cc6715">
 
 
 ### Learning Log: Develop your approach to cleaning data
 
+template: [Develop your approach to data cleaning](https://docs.google.com/document/d/18XxBG9CDoSjY4VY1OunNrarUdC8eGXLob76V2c9IpT8/template/preview)
 
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5926764f-d74a-4774-91ec-3fb08d6e59e8">
 
-
-
-
-
+<img width="494" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4614d20b-54bb-4da3-b57c-6d54215a786e">
 
 
 ### Practice Quiz: cleaning data in spreadsheets
-
-
-
-
-
-
-
+<img width="524" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/53b1acd8-e777-453a-ae3a-643a43158212">
 
 
 ## Module 2 challenge
@@ -952,6 +956,6 @@ Data mapping is so important because even one mistake when merging data can ripp
 ***
 
 
-[Course 4 Module 2 Glossary]()
+[Course 4 Module 2 Glossary](https://docs.google.com/document/d/1bdwobtiQ4NJGkaMghHPlj4z6V-knT6B-o6GGI4xsiDM/template/preview)
 
 
