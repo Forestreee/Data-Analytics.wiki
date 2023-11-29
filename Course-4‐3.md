@@ -564,10 +564,15 @@ Participation is optional
 
 ## Module 3 challenge
 
+<img width="534" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/87500bb9-6ffd-4028-a57b-d4ba2a6dd704">
 
+<img width="534" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1c4bb2c2-31ed-42c7-b008-de297b3fb887">
 
+<img width="540" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6002675f-6453-4a77-b886-955b4caaa980">
 
+<img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8d0f9180-c70d-4e8a-ae8a-b80a3498e30b">
 
+<img width="533" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5662223c-2d0b-4677-abe7-8f72abe7b4d1">
 
 
 
@@ -583,26 +588,6 @@ Participation is optional
 
 
 [Course 4 Module 3 Glossary](https://docs.google.com/document/d/1wSW8yJuNz6UQC0Q8SurFzeoFQA-UzHygkPPXQLOj7Gw/template/preview)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
