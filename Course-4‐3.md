@@ -183,7 +183,7 @@ personal project name.customer_data.customer_address <br>
 Where, your personally customized project name will be inserted before the dataset name. If you don't insert your personal project name, it may cause an error to occur in your query. <br>
 Keep this technique in mind for future lessons anytime you are typing a local file path name in the FROM section of a query.
 
-<img width="283" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cf7515de-10ac-4b23-9ba7-7238a17ac5c5">
+<img width="283" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cf7515de-10ac-4b23-9ba7-7238a17ac5c5"> <br>
  So SELECT and FROM help specify what data we want to extract from the database and use.
 
 > <img width="404" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5b15ea24-081e-4e6d-babd-29cb633f9238">
