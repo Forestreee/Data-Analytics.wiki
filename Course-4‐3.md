@@ -347,22 +347,30 @@ Next up, we'll check out some other ways you can work with strings and more adva
 
 
 ### Hands-On Activity: Clean data using SQL
+<img width="446" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/556016c9-9d5b-4a48-af88-0f7a7e4581dc"> <br>
+> link to data: [data](https://docs.google.com/spreadsheets/d/1sWKUDFJ_x5hA_12jSKS69YhbaJSKHJpDfv6LtmYbiFE/edit#gid=521164630)
 
-
-
-
-
-
+<img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8b6f063c-114a-4348-ae9b-f936e262942c"> <br>
+<img width="438" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c720e73-d563-4b5b-949e-5b56abfc0aa0"> <br>
+<img width="435" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e4eb1d03-b5a3-49cb-9e31-1f133316afe2"> <br>
+<img width="446" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0abee8b8-6c94-4b2b-a3e0-e93abf07846e"> <br>
+<img width="441" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1703a768-28eb-48f4-8fda-29c199b2c939"> <br>
+<img width="448" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1f9b9f80-9bbb-43a7-acc8-7c08b5a7caa1"> <br>
+> [data’s description](https://archive.ics.uci.edu/ml/datasets/Automobile) <br>
+<img width="447" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d17ea782-172d-4396-8e38-9b7d515ed899"> <br>
+<img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e057bda8-82f4-4c2c-9c3d-4319751d3ae3"> <br>
+<img width="439" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/720de001-1f3c-4ebd-b036-6703513cf67f"> <br>
+<img width="442" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a3722fb0-3598-4c9b-9c82-4a506eefe743"> <br>
+<img width="442" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4c827228-3ef2-4bd2-8c81-ad403fd2ba74"> <br>
+<img width="439" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4886c97b-a0d3-4973-aa8f-27da528bff23"> <br>
+<img width="444" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0263e2d2-a9f6-4ada-b5e2-e583bd6e351a"> <br>
+<img width="632" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b845da31-00ba-453f-9d5d-6de843ec6e46">
 
 
 ### Practice Quiz: SQL queries
-
-
-
-
-
-
-
+<img width="665" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6e4ac415-d18e-4a74-82d2-6e78bca8000a"> <br>
+<img width="659" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/abf2f6ef-5416-45bb-a1fe-14df7c661bd9"> <br>
+<img width="660" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/71d0d459-9475-4fce-867a-f4b3b0775696">
 
 
 ## Transforming data
@@ -377,56 +385,174 @@ Next up, we'll check out some other ways you can work with strings and more adva
 
 
 ### Advanced data-cleaning functions, part 1
+Hi there and welcome back. So far we've gone over some basic SQL queries and functions that can help you clean your data. We've also checked out some ways you can deal with string variables in SQL to make your job easier. Get ready to learn more functions for dealing with strings in SQL. Trust me, these functions will be really helpful in your work as a data analyst. <br>
+
+<img width="61" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3be18d5d-cf00-4cea-9a3d-0c17f5fb9a91"> <br>
+Here, we'll check out strings again and learn how to use the cast function to correctly format data. When you import data that doesn't already exist in your SQL tables, the data types from the new dataset might not have been imported correctly. This is where the CAST function comes in handy. <br>
+<img width="350" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0dc9e677-ae36-4647-aaa4-2cd8c9974584"> <br>
+Basically, CAST can be used to convert anything from one data type to another. <br>
 
 
+Let's check out an example. Imagine we're working with Lauren's Furniture Store. <br>
+<img width="517" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/008bfabe-4f16-421f-97d2-19a9b2ee8425"> <br>
+The owner has been collecting transaction data for the past year, <br>
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/89b4fab1-dfc7-4c38-987f-f982213d6ade"> <br>
+but she just discovered that they can't actually organize their data because it hadn't been formatted correctly. So we'll help her by converting her data to make it useful again. For example, let's say we want to sort all purchases by purchase_price in descending order. That means we want the most expensive purchase to show up first in our results. <br>
 
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1044a083-9c69-42fe-91ea-60b610a9aeed"> <br>
+> To write the SQL query, we start with the basic SQL structure. SELECT, FROM, WHERE, we know the data is stored in the customer_purchase table in the customer_dataset. So we write customer_data.customer_purchase after FROM. <br>
 
+> <img width="929" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/645e7792-c2e3-4a40-b9ab-3030474b7cf9"> <br>
 
+> Next, we tell SQL what data to give us in the select clause. <br>
 
+> We want to see the purchase_price data, so we type purchase_price after SELECT. <br>
 
+> Next is the where clause. We are not filtering out any data since we want all purchase prices shown, so we can take out the where clause. <br>
 
+> Finally, to sort the purchase_price in descending order, we type ORDER BY purchase_price DESC at the end of our query. Let's run this query. <br>
 
+<img width="536" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b2c8af6e-ab17-4320-91a9-ff23986cd799"> <br>
+We see that 89.85 shows up at the top with 799.99 below it, but we know that 799.99 is a bigger number than 89.85. The database doesn't recognize that these are numbers, so it didn't sort them that way. <br>
+
+<img width="544" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3c009145-b990-4709-98ef-5abb91ba7f61"> <br>
+If we go back to the customer_purchase table and take a look at its schema, we can see what data type the database thinks purchase_price is. It says here the database thinks purchase_price is a string, <br>
+<img width="335" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/12dc36a6-160e-49b8-80c3-854429228680"> <br>
+when in fact it is a float, which is a number that contains a decimal. That is why 89.85 shows up before 799.99. <br>
+<img width="423" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fb9ed3bb-d0cc-489f-9833-cea492782239"> <br>
+When we sort letters, we start from the first letter before moving on to the second letter. So if we want to sort the words apple and orange in descending order, we start with the first letters a and o. Since o comes after a, orange will show up first, then apple. <br>
+<img width="449" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/43468b04-6f28-4a0f-80a3-061f4c2c64cf"> <br>
+The database did the same with 89.85 and 799.99. <br>
+<img width="452" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/870f603c-89b8-4961-bd95-9164dc6f8dfb"> <br>
+It started with the first letter, which in this case was 8 and 7 respectively. Since 8 is bigger than 7, the database sorted 89.85 first and then 799.99 because the database treated these as text strings. The database doesn't recognize these strings as floats because they haven't been typecast to match that data type yet. <br>
+<img width="425" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c3045b37-c26b-4fd5-a01d-5e92e0aaf96c"> <br>
+Typecasting means converting data from one type to another, which is what we'll do with the CAST function. <br>
+
+<img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/44e344e0-716d-4aba-8a10-58f319a7b722"> <br>
+ We use the CAST function to replace purchase_price with a new purchase_price that the database recognizes as float instead of string. <br>
+<img width="483" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/df0e7212-20c4-41e6-a01c-a11fd5d843fd"> <br>
+We start by replacing purchase_price with CAST. Then we tell SQL the field we want to change, which is the purchase_price field. Next is a data type we want to change purchase_price to, which is the FLOAT data type. BigQuery stores numbers in a 64 bit system, so the FLOAT data type is referenced as float 64 in our query. This might be slightly different in other SQL platforms, but basically the 64 and float 64 just indicates that we're casting numbers in the 64 bit system as FLOATs. <br>
+<img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e2d721d5-5a94-4234-b266-3700e2bf9499"> <br>
+We also need to sort this new field so we change purchase_price after ORDER BY to CAST purchase_price as FLOAT64. This is how we use the cast function to allow SQL to recognize the purchase_price column as FLOATs instead of text strings. <br>
+<img width="473" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ef28f13e-d2f3-4cfb-a6b4-f5e5140a13b2"> <br>
+Now we can sort our purchases by purchase_price. And just like that, Lauren's Furniture Store has data that can actually be used for analysis. <br>
+
+> <img width="939" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/728b2e72-8d88-491e-a4a5-de025650cd50">
+
+As a data analyst, you'll be asked to locate and organize data a lot, which is why you want to make sure you convert between data types early on. Businesses like our Furniture Store are interested in timely sales data, and you need to be able to account for that in your analysis. The CAST function can be used to change strings into other data types too, like date and time. <br>
+As a data analyst, you might find yourself using data from various sources. Part of your job is making sure the data from those sources is recognizable and usable in your database so that you won't run into any issues with your analysis. And now you know how to do that. The CAST function is one great tool you can use when you're cleaning data. 
+
+And coming up, we'll cover some other advanced functions that you can add to your toolbox. See you soon.
 
 
 ### Advanced data-cleaning functions, part 2
+Hey there. Great to see you again. So far, we've seen some SQL functions in action. 
+
+<img width="71" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ad6ed8be-af39-46b0-bcfe-da92afb6d984"> <br>
+Here, we'll go over more uses for CAST, and then learn about CONCAT and COALESCE. Let's get started. 
+<img width="472" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/40d8ad30-50ff-461c-b8a9-404ca32235cc"> <br>
+Earlier we talked about the CAST function, which let us typecast text strings into floats. I called out that the CAST function can be used to change into other data types too. <br>
+
+Let's check out another example of how you can use CAST in your own data work. We've got the transaction data we were working with from our Lauren's Furniture Store example. But now, we'll check out the purchase date field. <br>
+
+The furniture store owner has asked us to look at purchases that occurred during their sales promotion period in December. Let's write a SQL query that will pull date and purchase_price for all purchases that occurred between December 1st, 2020, and December 31st, 2020. <br>
+
+<img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc02e950-7316-4b7d-b4f4-e5b7e60be32d"> <br>
+> We start by writing the basic SQL structure: SELECT, FROM, and WHERE. 
+
+> We know the data comes from the customer_purchase table in the customer_data dataset, so we write customer_data.customer_purchase after FROM. 
+
+> <img width="904" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/20cdaa4f-66c0-4d1d-b48e-2460d7f42737">
+
+> Next, we tell SQL what data to pull. Since we want date and purchase_price, we add them into the SELECT statement.
+
+> Finally, we want SQL to filter for purchases that occurred in December only. We type date BETWEEN '2020-12-01' AND '2020-12-31' in the WHERE clause. 
+
+<img width="459" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8749e1ae-1438-4a3d-9b4e-aa85ed9efffc"> <br>
+Let's run the query. Four purchases occurred in December, but the date field looks odd. That's because the database recognizes this date field as datetime, which consists of the date and time. Our SQL query still works correctly, even if the date field is datetime instead of date. <br>
+But we can tell SQL to convert the date field into the date data type so we see just the day and not the time. To do that, we use the CAST() function again. 
+
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7b426685-b1ea-4e35-90de-9df606c131aa"> <br>
+We'll use the CAST() function to replace the date field in our SELECT statement with the new date field that will show the date and not the time. We can do that by typing CAST() and adding the date as the field we want to change. Then we tell SQL the data type we want instead, which is the date data type.
+<img width="452" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1c17e059-fe77-4868-843e-17b18ea2b46f"> <br>
+There. Now we can have cleaner results for purchases that occurred during the December sales period. CAST is a super useful function for cleaning and sorting data, which is why I wanted you to see it in action one more time.  <br>
+<img width="437" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b55172df-af06-4b0b-8e42-9c1fd7e67dcd"> <br>
+Next up, let's check out the CONCAT function. CONCAT lets you add strings together to create new text strings that can be used as unique keys. 
 
 
+<img width="495" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/00595c80-0354-42df-b230-ebd742ed61fe"> <br>
+ Going back to our customer_purchase table, we see that the furniture store sells different colors of the same product. The owner wants to know if customers prefer certain colors, so the owner can manage store inventory accordingly. <br>
+<img width="436" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d11b61f6-c77e-4cda-9145-ab7203fea230"> <br>
+The problem is, the product_code is the same, regardless of the product color. We need to find another way to separate products by color, so we can tell if customers prefer one color over the others. So we'll use CONCAT to produce a unique key that'll help us tell the products apart by color and count them more easily. <br>
+
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fabf78e6-236d-4c20-a115-7e9e3e0e5852"> <br>
+> Let's write our SQL query by starting with the basic structure: SELECT, FROM, and WHERE. <br>
+
+> We know our data comes from the customer_purchase table and the customer_data dataset. We type "customer_data.customer_purchase" after FROM. <br>
+
+> Next, we tell SQL what data to pull. We use the CONCAT() function here to get that unique key of product and color. So we type CONCAT(), the first column we want, product_code, and the other column we want, product_color. <br>
+
+> Finally, let's say we want to look at couches, so we filter for couches by typing product = 'couch' in the WHERE clause. <br>
+
+<img width="384" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b9dc2df-a494-476b-847c-0463a2722fc1"> <br>
+Now we can count how many times each couch was purchased and figure out if customers preferred one color over the others. <br>
+
+With CONCAT, the furniture store can find out which color couches are the most popular and order more. <br>
 
 
+<img width="414" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cd023c88-d2d9-4f56-8283-e8ebeb67328c"> <br>
+I've got one last advanced function to show you, COALESCE. COALESCE can be used to return non-null values in a list. Null values are missing values. If you have a field that's optional in your table, it'll have null in that field for rows that don't have appropriate values to put there. 
 
+Let's open the customer_purchase table so I can show you what I mean. <br>
+<img width="506" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0cc77264-44fc-4754-afe9-581b60f8bb6c"> <br>
+In the customer_purchase table, we can see a couple rows where product information is missing. That is why we see nulls there. <br>
+<img width="505" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ee9627ad-d2ab-498d-b0b0-9a28549f4b52"> <br>
+But for the rows where product name is null, we see that there is product_code data that we can use instead. <br>
+<img width="507" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f556033-0f65-4354-87e0-080c6befb971"> <br>
+We'd prefer SQL to show us the product name, like bed or couch, because it's easier for us to read. But if the product name doesn't exist, we can tell SQL to give us the product_code instead. That is where the COALESCE function comes into play. 
 
+Let's say we wanted a list of all products that were sold. We want to use the product_name column to understand what kind of product was sold. <br>
+<img width="504" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/51e29d60-d203-4654-8913-1b5372e24ead"> <br>
+> We write our SQL query with the basic SQL structure: Select, From, AND Where. 
 
+> We know our data comes from customer_purchase table and the customer_data dataset. We type "customer_data.customer_purchase" after FROM. 
 
+> Next, we tell SQL the data we want. We want a list of product names, but if names aren't available, then give us the product code. Here is where we type "COALESCE." then we tell SQL which column to check first, product, and which column to check second if the first column is null, product_code. We'll name this new field as product_info. 
 
+> Finally, we are not filtering out any data, so we can take out the WHERE clause. 
 
+<img width="456" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8933cf4b-1fc1-40a8-8837-d94ba88e35b3"> <br>
+This gives us product information for each purchase. Now we have a list of all products that were sold for the owner to review.  <br>
+COALESCE can save you time when you're making calculations too by skipping any null values and keeping your math correct. Those were just some of the advanced functions you can use to clean your data and get it ready for the next step in the analysis process. You'll discover more as you continue working in SQL. But that's the end of this video and this module. Great work. We've covered a lot of ground. 
 
+You learned the different data-cleaning functions in spreadsheets and SQL and the benefits of using SQL to deal with large datasets. We also added some SQL formulas and functions to your toolkit, and most importantly, we got to experience some of the ways that SQL can help you get data ready for your analysis. After this, you'll get to spend some time learning how to verify and report your cleaning results so that your data is squeaky clean and your stakeholders know it. 
+
+But before that, you've got another weekly challenge to tackle. You've got this. Some of these concepts might seem challenging at first, but they'll become second nature to you as you progress in your career. It just takes time and practice. Speaking of practice, feel free to go back to any of these videos and rewatch or even try some of these commands on your own. Good luck. I'll see you again when you're ready.
+
+<img width="426" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/96cfaa79-76fc-4f88-b421-35370fd1bd9b">
 
 
 ### Debugging SQL code
 
+You’ve been learning how to use SQL to query databases and clean your data. When using a programming language, it’s common to make coding errors. For example, if you use improper syntax, the database won’t know what you’re trying to communicate. Everyone makes coding errors, from experienced programmers to new learners. So it’s helpful to know some strategies for resolving errors. 
 
+Think about some of the errors you have encountered when working with SQL. Then, explain why you chose these errors. Next, write down your top three tips for resolving them. Feel free to find more information online before you start writing. 
+[Stack Overflow](https://stackoverflow.com/) is a great place to start, or you can search online to find other helpful resources.
 
+Please submit two or more paragraphs (150-200 words) in your written response. Then, go to the 
+[discussion forum](https://www.coursera.org/learn/process-data/discussions) to read what other learners have written, and choose at least two posts to comment on and discuss.
 
-
-
-
-
-
-
-
+Participation is optional
 
 
 ### Data cleaning with SQL
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2260181c-2ee0-4a25-b393-75afbb994768">
 
+<img width="480" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b03b1d72-73b9-4716-9273-31308b33e94e">
 
+<img width="487" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4ca29441-bb01-4579-ad68-21df6411c92b">
 
-
-
-
-
-
-
-
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1e6fd0fb-8145-408b-9b79-a96ed4b2ab58">
 
 
 ### Self-Reflection: Challenges with SQL
