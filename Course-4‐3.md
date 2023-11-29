@@ -574,14 +574,17 @@ Participation is optional
 
 <img width="533" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5662223c-2d0b-4677-abe7-8f72abe7b4d1">
 
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/04b9e980-b5ae-476c-bde3-c6faeef32511">
 
+<img width="544" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f34b03f-fb47-4dc3-9afe-6a3810185f2b">
 
+<img width="616" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/91bddcf2-3e48-438c-b73e-c9ff4f7c3678">
 
+<img width="519" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dfc360ca-128e-493d-a143-8f46bb8de942">
 
+<img width="541" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cfca95d5-859a-4c06-8c6e-f9359577f2d8">
 
-
-
-
+<img width="528" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/976c37f9-cfdd-4e1d-b96d-657659ab23c0">
 
 
 ***
