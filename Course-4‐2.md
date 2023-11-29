@@ -944,18 +944,15 @@ template: [Develop your approach to data cleaning](https://docs.google.com/docum
 
 
 ## Module 2 challenge
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/963a7b9c-f16d-43fb-bf73-b6c92a6af552">
 
+<img width="530" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a4019d50-1301-4acb-8c78-72e74b2bc0fd">
 
-
-
-
-
-
+<img width="526" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/91961db9-aec3-4f6a-8c5e-e1b73dacb299">
 
 
 ***
 
 
 [Course 4 Module 2 Glossary](https://docs.google.com/document/d/1bdwobtiQ4NJGkaMghHPlj4z6V-knT6B-o6GGI4xsiDM/template/preview)
-
 
