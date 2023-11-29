@@ -226,41 +226,124 @@ You probably won't be deleting existing tables very often. After all, that's the
 Coming up we'll learn even more about queries and Sequel and how to use them to clean our data see you next time.
 
 
-
-
-
-
-
-
-
-
-
 ### Evan: Having fun with SQL
-
-
-
-
-
-
-
-
-
-
+Hi, I'm Evan. I'm a learning portfolio manager here at Google. I don't think I'm a computer science or super engineering type, but I really, really like working with numbers, so actually, I went into accounting. And about after two years of accounting I said, "Wow, I really don't want to do all this by hand," so I took my first information systems class, where they taught me the language SQL or S-Q-L, and it completely opened up my mind. <br>
+Between a working knowledge of spreadsheets where you change one cell and the whole spreadsheet changes because those amazing calculated fields and SQL where I can query billions of rows of data in a matter of second, I was completely sold on my love for data. I've dedicated my life and my career to just communicating that passion and getting folks excited about the things that they can do with their data. <br>
+Why is SQL such an amazing first language to pick up? Well, there's so many things that you can do with it. I will first caveat and say, I am not a computer science major. I don't know deep down Java and Python, 
+<img width="354" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4edde999-bf72-44b7-ab12-f794f531352e"> <br>
+and I was a little bit apprehensive of learning a computer language. It's like a pseudo-programming language, but in reality, you can write your first SQL statement as you're going to find out here in just five minutes or less. <br>
+SQL, honestly, it's one of those languages that's easy to learn and even more fun to master. I've been learning SQL for 15 years. I've been teaching it for 10. As you're going to see in some of these hands-on labs you'll be working through, it's very easy to return data from within a database or a data set. Just select whatever columns from whichever database that you're pulling from, and immediately you get the data back. <br>
+Now, the really fun part is actually teasing apart and saying, I wonder if I change my query, add these more columns, filter this data set a different way, share with my colleagues. It's meant to be an interactive querying language, and "query" means "asking a question." <br>
+If I can challenge you one thing, it's that the syntax for picking up SQL, much like the rules of a chess game, are very easy to pick up. But the hard part is actually not the syntax writing, much like with any programming language, but the actual what question do you want to ask of your data? <br>
+<img width="335" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8ea8b2f4-05d2-49da-9440-6ce812024c1c"> <br>
+What I would encourage you to do is be super curious about whatever data set that you're given. Spend a lot of time, even before you touch your keyboard, in thinking about what data set or what insights you can get from your data. And then start having fun. There's many different ways to write the same correct SQL statement, so try one out, share it with your friends and then start returning that data back for insights. Good luck. 
 
 
 ### Cleaning string variables using SQL
+It's so great to have you back. Now that we know some basic SQL queries and spent some time working in a database, let's apply that knowledge to something else we've been talking about: preparing and cleaning data. 
 
+You already know that cleaning and completing your data before you analyze it is an important step. Here, I'll show you some ways SQL can help you do just that, including how to remove duplicates, as well as four functions to help you clean string variables. 
 
+Earlier, we covered how to remove duplicates in spreadsheets using the Remove Duplicates tool. <br>
+<img width="320" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/23e1589e-0b0b-4129-aa49-dfc40006270d"> <br>
+In SQL, we can do the same thing by including DISTINCT in our SELECT statement. 
 
+For example, let's say the company we work for has a special promotion for customers in Ohio. <br>
+<img width="527" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f012bcb2-9b39-4811-aa9b-14eef5bf297f"> <br>
+We want to get the customer IDs of customers who live in Ohio. But some customer information has been entered multiple times. We can get these customer IDs by writing SELECT customer_id FROM customer_data.customer_address. 
 
+> <img width="884" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d23db101-1cf2-4e35-a3aa-b3c65f605cbe">
 
+<img width="500" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f61bde00-c3b3-48f7-9517-79ab0ffc1bdb"> <br>
+This query will give us duplicates if they exist in the table. If customer ID 9080 shows up three times in our table, our results will have three of that customer ID.  <br>
+<img width="522" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/89ac540e-bf3f-491d-9c52-4213fe87e84f"> <br>
+But we don't want that. We want a list of all unique customer IDs. To do that, we add DISTINCT to our SELECT statement by writing, SELECT DISTINCT customer_id FROM customer_data.customer_address. <br>
+Now, the customer ID 9080 will show up only once in our results. 
 
+> <img width="545" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b350c617-69f3-4b63-83d3-0dc58c69ad01"> 
 
+<img width="335" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/af105f19-961a-46eb-8224-23e3d7121d65"> <br>
+You might remember we've talked before about text strings as a group of characters within a cell, commonly composed of letters, numbers, or both. These text strings need to be cleaned sometimes. Maybe they've been entered differently in different places across your database, and now they don't match.
 
+In those cases, you'll need to clean them before you can analyze them. So here are some functions you can use in SQL to handle string variables. You might recognize some of these functions from when we talked about spreadsheets. Now it's time to see them work in a new way. Pull up the data set we shared right before this video. And you can follow along step-by-step with me during the rest of this video.
 
+<img width="91" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/80e75375-a45b-4fd8-9d21-1a403a266b17"> <br>
+The first function I want to show you is LENGTH, which we've encountered before. If we already know the length our string variables are supposed to be, we can use LENGTH to double-check that our string variables are consistent. <br>
+<img width="55" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7a718aae-2f63-4865-af67-fb8992971161"> <br>
+For some databases, this query is written as LEN, but it does the same thing. 
 
+Let's say we're working with the customer_address table from our earlier example. We can make sure that all country codes have the same length by using LENGTH on each of these strings. So to write our SQL query, let's first start with SELECT and FROM.  <br>
+<img width="536" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cda096a1-fbb4-45f2-9456-bce7e9845748"> <br>
+We know our data comes from the customer_address table within the customer_data data set. So we add customer_data.customer_address after the FROM clause. Then under SELECT, we'll write LENGTH, and then the column we want to check, country. To remind ourselves what this is, we can label this column in our results as letters_in_country. So we add AS letters_in_country, after LENGTH(country). <br>
+<img width="496" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fce54d0c-134f-4146-8f02-41e7db69ad53"> <br>
+The result we get is a list of the number of letters in each country listed for each of our customers. It seems like almost all of them are 2s, which means the country field contains only two letters. <br>
+<img width="452" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f534cf8-4619-4bbf-b8a3-5f7706b84bfe"> <br>
+But we notice one that has 3. That's not good. We want our data to be consistent.
 
+So let's check out which countries were incorrectly listed in our table. <br>
+<img width="538" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/918eda98-6e7d-4062-a98e-62848542b4d5"> <br>
+We can do that by putting the LENGTH(country) function that we created into the WHERE clause. Because we're telling SQL to filter the data to show only customers whose country contains more than two letters. <br>
+So now we'll write SELECT country FROM customer_data.customer_address WHERE LENGTH(country) greater than 2.
+<img width="499" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eb15a741-bc8c-43f9-b4f4-5918bddceb83"> <br>
+When we run this query, we now get the two countries where the number of letters is greater than the 2 we expect to find. The incorrectly listed countries show up as USA instead of US. If we created this table, then we could update our table so that this entry shows up as US instead of USA. But in this case, we didn't create this table, so we shouldn't update it. 
 
+We still need to fix this problem so we can pull a list of all the customers in the US, including the two that have USA instead of US. <br>
+<img width="101" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/995e5ee2-f038-41a6-a717-2ef5843db501"> <br>
+The good news is that we can account for this error in our results by using the substring function in our SQL query. 
+
+<img width="534" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c9a1c312-3e90-4b7a-be6c-8b306f9646b0"> <br>
+To write our SQL query, let's start by writing the basic structure, SELECT, FROM, WHERE. We know our data is coming from the customer_address table from the customer_data data set.  <br>
+So we type in customer_data.customer_address, after FROM.  <br>
+Next, we tell SQL what data we want it to give us. We want all the customers in the US by their IDs. So we type in customer_id after SELECT. <br>
+Finally, we want SQL to filter out only American customers. So we use the substring function after the WHERE clause. We're going to use the substring function to pull the first two letters of each country so that all of them are consistent and only contain two letters. To use the substring function, we first need to tell SQL the column where we found this error, country. Then we specify which letter to start with. We want SQL to pull the first two letters, so we're starting with the first letter, so we type in 1. Then we need to tell SQL how many letters, including this first letter, to pull. Since we want the first two letters, we need SQL to pull two total letters, so we type in 2. This will give us the first two letters of each country. We want US only, so we'll set this function to equals US. 
+
+<img width="490" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aa751233-1f15-4b3f-bb6f-fee53d32963d"> <br>
+When we run this query, we get a list of all customer IDs of customers whose country is the US, including the customers that had USA instead of US. <br>
+<img width="493" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fe33a2d6-e460-4feb-80dd-e1191ef28099"> <br>
+Going through our results, it seems like we have a couple duplicates where the customer ID is shown multiple times. 
+
+<img width="98" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/89dbaadb-d776-43a1-926a-b4dbffd078d4"> <br>
+Remember how we get rid of duplicates? <br>
+<img width="536" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1f14282-3f3f-4992-8cfa-5bab3edbd78b"> <br>
+We add DISTINCT before customer_id.<br>
+<img width="487" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d85502a6-5d8c-45f3-a3d4-002362f5333d"> <br>
+So now when we run this query, we have our final list of customer IDs of the customers who live in the US. 
+
+<img width="72" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cecfb88b-b279-43ad-99f1-b50ac92e8ac5"> <br>
+Finally, let's check out the TRIM function, which you've come across before. This is really useful if you find entries with extra spaces and need to eliminate those extra spaces for consistency. <br>
+> <img width="537" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0286dbbb-c134-44e2-8327-2e16c23a3511"> <br>
+For example, let's check out the state column in our customer_address table. Just like we did for the country column, we want to make sure the state column has the consistent number of letters. <br>
+So let's use the LENGTH function again to learn if we have any state that has more than two letters, which is what we would expect to find in our data table. <br>
+We start writing our SQL query by typing the basic SQL structure of SELECT, FROM, WHERE. We're working with the customer_address table in the customer_data data set. <br>
+So we type in customer_data.customer_address after FROM. <br>
+Next, we tell SQL what we want it to pull. We want it to give us any state that has more than two letters, so we type in state, after SELECT. <br>
+Finally, we want SQL to filter for states that have more than two letters. This condition is written in the WHERE clause. So we type in LENGTH(state), and that it must be greater than 2 because we want the states that have more than two letters. <br>
+<img width="507" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b3a7acc3-95f8-40c7-843d-1a9c6e6f9806"> <br>
+We want to figure out what the incorrectly listed states look like, if we have any. When we run this query, we get one result. We have one state that has more than two letters. But hold on, how can this state that seems like it has two letters, O and H for Ohio, have more than two letters? <br>
+<img width="535" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3b4ef9c8-6f93-4b94-aa4e-61e89dfbbbce"> <br>
+We know that there are more than two characters because we used the LENGTH(state) > 2 statement in the WHERE clause when filtering out results. So that means the extra characters that SQL is counting must then be a space. <br>
+<img width="425" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3bab5b5d-8565-48c9-bde6-f81479b9ef0c"> <br>
+There must be a space after the H. 
+
+This is where we would use the TRIM function. 
+
+The TRIM function removes any spaces. So let's write a SQL query that accounts for this error. Let's say we want a list of all customer IDs of the customers who live in "OH" for Ohio. <br>
+<img width="535" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/97ec2220-b0c3-4706-9dc3-c244d1664f25"> <br>
+We start with the basic SQL structure: SELECT, FROM, WHERE. We know the data comes from the customer_address table in the customer_data data set, so we type in customer_data.customer_address after FROM. <br>
+Next, we tell SQL what data we want. We want SQL to give us the customer IDs of customers who live in Ohio, so we type in customer_id after SELECT. <br>
+Since we know we have some duplicate customer entries, we'll go ahead and type in DISTINCT before customer_id to remove any duplicate customer IDs from appearing in our results. <br>
+Finally, we want SQL to give us the customer IDs of the customers who live in Ohio. We're asking SQL to filter the data, so this belongs in the WHERE clause. Here's where we'll use the TRIM function.  <br>
+To use the TRIM function, we tell SQL the column we want to remove spaces from, which is state in our case. And we want only Ohio customers, so we type in = 'OH'.  <br>
+<img width="483" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d672c3b2-4b6c-4032-8c8e-c8153a80deac"> <br>
+That's it. We have all customer IDs of the customers who live in Ohio, including that customer with the extra space after the H.
+
+> <img width="939" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/493ac286-3dd8-40da-94d9-7efc6deefdae">
+
+Making sure that your string variables are complete and consistent will save you a lot of time later by avoiding errors or miscalculations. That's why we clean data in the first place. <br>
+<img width="70" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/387df281-9254-4a91-a4b5-c7ea76c23a9e"> <br>
+Hopefully functions like length, substring, and trim will give you the tools you need to start working with string variables in your own data sets. 
+
+Next up, we'll check out some other ways you can work with strings and more advanced cleaning functions. Then you'll be ready to start working in SQL on your own. See you soon.
 
 
 ### Hands-On Activity: Clean data using SQL
