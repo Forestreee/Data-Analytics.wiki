@@ -130,32 +130,100 @@ Note that there is an error in this blog article. The comparison table incorrect
 
 
 ### Hands-On Activity: Processing time with SQL
+<img width="555" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0a8b8a55-f4ac-4a7d-bd33-26e89dc82b47"> <br>
 
+<img width="547" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b08df0ab-743d-4375-9a67-7980c529d9a6">
 
+<img width="558" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fad9ac26-ecd5-4bb4-b209-c72f0365488f">
 
+<img width="546" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1301edaa-ff73-49de-b987-651bea898d2c">
 
-
+<img width="543" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/07c8ed3a-23e9-40c7-8725-5697b912e168">
 
 
 ### Practice Quiz: SQL
+<img width="487" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54ee7840-fc9e-4199-8777-862c02d5830f">
 
-
-
-
-
+<img width="522" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a1cc9c4-d4b2-410d-b150-efbda66887cc">
 
 
 ## Learn basic SQL queries
 ### Optional: Upload the customer dataset to BigQuery
+<img width="456" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/42816965-3ce6-42a6-b61a-3d7798d46d21">
+> [Using BigQuery](https://www.coursera.org/learn/data-preparation/supplement/DYOQK/using-bigquery) -> Course3 Module3, Working with large datasets in SQL, Using BigQuery
 
+<img width="471" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/470dd365-5690-41ec-a114-e33a8db46126">
 
-
-
-
-
+<img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f02b6233-a4b8-45d0-ac42-87908ace5719">
 
 
 ### Widely used SQL queries
+ Hey, welcome back! So far we've learned that SQL has some of the same tools as spreadsheets, but on a much larger scale. Here, we'll learn some of the most widely used SQL queries that you can start using for your own data cleaning and eventual analysis. Let's get started. 
+
+We've talked about queries as requests you put into the database to ask it to do things for you. Queries are a big part of using SQL. It's a structured query language, after all. Queries can help you do a lot of things, but there are some common ones that data analysts use all the time. So let's start there. 
+
+<img width="75" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/14d6fc14-9f81-42d3-beb8-82fa4b717d17">
+First, I'll show you how to use the SELECT query. I've called this one out before but now I'll add some new things for us to try out. 
+<img width="587" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c2e16534-ea26-46a0-b3e3-99611ace296e">
+Right now the table viewer is blank because we haven't pulled anything from the database yet. 
+
+For this example, the store we're working with, is hosting a giveaway for customer's in certain cities. 
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0130d5b6-b969-4a53-810a-751d526c6891">
+We have a database containing customer information that we can use to narrow down which customers are eligible for the giveaway. So let's do that now. 
+
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6bd9d7c5-db73-459f-81ac-eef5289f5aaf">
+We can use SELECT to specify exactly what data we want to interact with in a table, and if we combine SELECT with FROM we can pull data from any table in this database as long as they know what the columns and rows are named. 
+
+<img width="591" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d04ce09e-0ded-4eb4-88c8-bec9d7ffcb2f">
+We might want to pull the data about customer names and cities from one of the tables. To do that we can input SELECT name, comma city, FROM customer underscore data, customer underscore address to get this information from the customer underscore address table which lives in the customer underscore data data set.
+
+> If you are following along with your own BigQuery dataset, you may have noticed there is some information missing before the customer_data.customer_address query line in the video. You can find the full Table ID in the top line of the DETAILS tab. <br>
+Anytime an uploaded local dataset name is typed in the FROM section of a BigQuery query, the dataset and data table file path name will always be preceded by the project name. Here is a template of the file path structure: <br>
+personal project name.customer_data.customer_address <br>
+Where, your personally customized project name will be inserted before the dataset name. If you don't insert your personal project name, it may cause an error to occur in your query. <br>
+Keep this technique in mind for future lessons anytime you are typing a local file path name in the FROM section of a query.
+
+<img width="283" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cf7515de-10ac-4b23-9ba7-7238a17ac5c5">
+ So SELECT and FROM help specify what data we want to extract from the database and use.
+
+> <img width="404" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5b15ea24-081e-4e6d-babd-29cb633f9238">
+
+ We can also insert new data into a database or update existing data. For example, maybe we have a new customer that we want to insert into this table. 
+<img width="103" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/657492ea-84cc-4817-a5b4-0fb5319affdd">
+We can use the insert into the query to put that information in.
+> <img width="884" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7051f4c4-0ef7-4924-97bd-953709ecc68b"> <br>
+To set up a free trial account, follow the [step-by-step instructions](https://scribehow.com/shared/2e98bf922-42d6-48c2-998f-6057389d0ccb) referenced in the [Using BigQuery](https://www.coursera.org/learn/data-preparation/supplement/DYOQK/using-bigquery) reading.
+
+<img width="401" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/264324eb-7a3d-4d99-8bcf-1793b6bf86f6">
+So let's start with where we're trying to insert this data: the customer underscore address table. We also want to specify which columns were adding this data too, by typing their names in the parentheses. 
+<img width="398" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/11831eec-44f1-4798-8d2b-d1da73deb3dd">
+That way the SQL can tell the database exactly where we're inputting new information. 
+<img width="513" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5039e4a9-8352-4226-a432-01bd218b2a9b">
+Then we'll tell it what values we're putting in.
+
+<img width="508" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/abca567c-630b-4203-bd4c-454c4834f6aa">
+Run the query and just like that it added it to our table for us. 
+
+Now, let's say we just need to change the address of a customer. Well, we can tell the database to update it for us. 
+<img width="511" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b7cfc6ea-faeb-4622-9082-f5f2da57881a">
+To do that we need to tell it we're trying to update the customer underscore address table. Then we need to let it know what value we're trying to change. But we also need to tell it where we're making that change specifically so that it doesn't change every address in the table. 
+<img width="505" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9b4f6d20-4117-459a-a6cc-d0ac2ac91a51"> 
+There, now this one customer's address has been updated. 
+
+> <img width="939" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3154ce42-488c-4dd9-b3bc-a8251eaa4a07">
+
+<img width="172" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bfc02ec6-7db8-4373-8024-e1482ec6644e">
+If we want to create a new table for this database, we can use the create table if not exists statement. Keep in mind just running a SQL query doesn't actually create a table for the data we extract, it just stores it in our local memory. To save it will need to download it as a spreadsheet or say the results into a new table. 
+
+As a data analyst, there are a few situations where you might need to do just that. It really depends on what kind of data you're pulling and how often. If you're only using a total number of customers, you probably don't need a CSV file or new table in your database. 
+If you're using the total number of customers per day to do something like track a weekend promotion in a store, you might download that data as a CSV file so you can visualize it in a spreadsheet, but if you're being asked to pull this trend on a regular basis, you can create a table that will automatically refresh with the query you've written. That way, you can directly download the results whenever you need them for a report. 
+
+<img width="176" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/55e22865-23a2-4b91-8495-21ea1ad71a79">
+Another good thing to keep in mind, if you're creating lots of tables within a database you'll want to use the drop table if exists statement to clean up after yourself, it's good housekeeping. 
+
+You probably won't be deleting existing tables very often. After all, that's the company's data, and you don't want to delete important data from their database. But you can make sure you're cleaning up the tables you've personally made so that there aren't old or unused tables with redundant information cluttering the database. There, now you've seen some of the most widely used SQL queries in action. There are definitely more query keywords for you to learn and unique combinations that will help you work within databases, but this is a great place to start. 
+
+Coming up we'll learn even more about queries and Sequel and how to use them to clean our data see you next time.
 
 
 
