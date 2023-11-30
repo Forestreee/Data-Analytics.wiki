@@ -440,8 +440,11 @@ Link to make a copy of the sheet: [FILTER examples](https://docs.google.com/spre
 
 <img width="751" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5385d6e9-d278-44c2-8461-740b82840647">
 
+<img width="403" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/11597932-6df1-4efe-a005-178cfbeaf631">
 
+<img width="571" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6cb9d5e0-7ea5-44ae-8068-ac31a06c16df">
 
+<img width="577" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/afda3c9b-d0e1-4fc9-b70a-1af3d25c5aa3">
 
 
 
