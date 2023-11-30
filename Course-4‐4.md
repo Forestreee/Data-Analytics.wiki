@@ -289,22 +289,25 @@ Stick around, and you'll learn some easy ways to share your documentation and ma
 
 <img width="637" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ceda926f-d3f9-4984-815a-2a6ce14b7e2a">
 
-<img width="641" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9f315a61-04ae-4725-aea3-f6b0ad4fc86d">
+<img width="641" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9f315a61-04ae-4725-aea3-f6b0ad4fc86d"> <br>
 > [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
->> # Changelog
->> This file contains the notable changes to the project
 
->> Version 1.0.0 (02-23-2019) 
--- ##) New <br>
+```
+# Changelog
+This file contains the notable changes to the project
+
+Version 1.0.0 (02-23-2019) 
+## New 
     - Added column classifiers (Date, Time, PerUnitCost, TotalCost, etc. ) <br>
     - Added Column “AveCost” to track average item cost <br>
->> ##) Changes <br>
-    -- Changed date format to MM-DD-YYYY <br>
-    -- Removal of whitespace (cosmetic) <br>
->> ##) Fixes <br>
-    -- Fixed misalignment in Column "TotalCost" where some rows did not match with correct dates <br>
-    -- Fixed SUM to run over entire column instead of partial
+## Changes 
+    - Changed date format to MM-DD-YYYY <br>
+    - Removal of whitespace (cosmetic) <br>
+## Fixes
+    - Fixed misalignment in Column "TotalCost" where some rows did not match with correct dates <br>
+    - Fixed SUM to run over entire column instead of partial
+```
 
 
 **What to record in a changelog** <br>
@@ -378,12 +381,10 @@ Refer to the [Google support page for IMPORTRANGE](https://support.google.com/do
 **Example of using IMPORTRANGE** <br>
 An analyst monitoring a fundraiser needs to track and ensure that matching funds are distributed. They use **IMPORTRANGE** to pull all the matching transactions into a spreadsheet containing all of the individual donations. This enables them to determine which donations eligible for matching funds still need to be processed. Because the total number of matching transactions increases daily, they simply need to change the range used by the function to import the most up-to-date data. 
 
-On Tuesday, they use the following to import the donor names and matched amounts:
-
+On Tuesday, they use the following to import the donor names and matched amounts: <br> 
 =IMPORTRANGE(“https://docs.google.com/spreadsheets/d/abcd123abcd123", "sheet1!A1:C10”, “Matched Funds!A1:B4001”)
 
-On Wednesday, another 500 transactions were processed. They increase the range used by 500 to easily include the latest transactions when importing the data to the individual donor spreadsheet:
-
+On Wednesday, another 500 transactions were processed. They increase the range used by 500 to easily include the latest transactions when importing the data to the individual donor spreadsheet: <br> 
 =IMPORTRANGE(“https://docs.google.com/spreadsheets/d/abcd123abcd123”, “Matched Funds!A1:B4501”)
 
 _Note: The above examples are for illustrative purposes only. Don't copy and paste them into your spreadsheet. To try it out yourself, you will need to substitute your own URL (and sheet name if you have multiple tabs) along with the range of cells in the spreadsheet that you have populated with data._ 
