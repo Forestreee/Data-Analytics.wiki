@@ -216,7 +216,7 @@ A lot of times, the forensic scientist is called to court to testify about that 
 <br>
 
 Having a record of how a data set evolved does three very important things. 
-<img width="253" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9967cfde-db49-4580-acf8-f7f59cfae8d6">
+<img width="253" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9967cfde-db49-4580-acf8-f7f59cfae8d6"> <br>
 
 > First, it lets us recover data-cleaning errors. <br>
 Instead of scratching our heads, trying to remember what we might have done three months ago, we have a cheat sheet to rely on if we come across the same errors again later. It's also a good idea to create a clean table rather than overriding your existing table. This way, you still have the original data in case you need to redo the cleaning. 
