@@ -185,111 +185,252 @@ As I mentioned, a CASE statement can cover multiple cases. If we wanted to searc
 
 
 ### Data-cleaning verification: A checklist
+<img width="606" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bd5ed7db-41c8-4c42-9ead-76b8d60605e6">
 
+**Correct the most common problems** <br>
+<img width="613" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/342cdaa6-d678-4c43-a738-c93863202763">
 
-
-
-
-
-
+**Review the goal of your project** <br>
+<img width="616" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ccba79c6-9a67-40bf-ad57-313d9e8ae48f">
 
 
 ### Test your knowledge on manual data cleaning
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/59530fc1-3e19-47c0-8861-eaa91a7e0aa2">
 
-
-
-
-
-
-
-
-
-
-
-
+<img width="577" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8684494c-8fac-411d-8da3-ce9e88fa3bd0">
 
 
 ## Documenting results and the cleaning process
 ### Capturing cleaning changes
+Hi again. Now that you've learned how to make your data squeaky clean, it's time to address all the dirt you've left behind. When you clean your data, all the incorrect or outdated information is gone, leaving you with the highest-quality content. But all those changes you made to the data are valuable too. In this video, we'll discuss why keeping track of changes is important to every data project and how to document all your cleaning changes to make sure everyone stays informed. 
 
+<img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f3d5ce6b-4700-4fb2-b618-b4a2d3a22ad3"> <br>
+This involves documentation which is the process of tracking changes, additions, deletions, and errors involved in your data cleaning effort. 
 
+<img width="518" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/63c4d05c-fec8-464d-ab8f-fb7dee2f95c0"> <br>
+You can think of it like a crime TV show. Crime evidence is found at the scene and passed on to the forensics team. They analyze every inch of the scene and document every step, so they can tell a story with the evidence. <br>
+<img width="523" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7debc851-d3c0-4355-bb2a-ce8ac577250c"> <br>
+A lot of times, the forensic scientist is called to court to testify about that evidence, and they have a detailed report to refer to. The same thing applies to data cleaning. <br>
+> Data errors are the crime, data cleaning is gathering evidence, and documentation is detailing exactly what happened for peer review or court. 
 
+<br>
 
+Having a record of how a data set evolved does three very important things. 
+<img width="253" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9967cfde-db49-4580-acf8-f7f59cfae8d6">
 
+> First, it lets us recover data-cleaning errors. <br>
+Instead of scratching our heads, trying to remember what we might have done three months ago, we have a cheat sheet to rely on if we come across the same errors again later. It's also a good idea to create a clean table rather than overriding your existing table. This way, you still have the original data in case you need to redo the cleaning. 
 
+> Second, documentation gives you a way to inform other users of changes you've made. If you ever go on vacation or get promoted, the analyst who takes over for you will have a reference sheet to check in with. 
 
+> Third, documentation helps you to determine the quality of the data to be used in analysis. <br>
+The first two benefits assume the errors aren't fixable. But if they are, a record gives the data engineer more information to refer to. It's also a great warning for ourselves that the data set is full of errors and should be avoided in the future. If the errors were time-consuming to fix, it might be better to check out alternative data sets that we can use instead.
+
+> <img width="667" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/065f5e21-5f6b-4b62-8a34-ac49aff13e36">
+
+<br>
+
+<img width="405" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ef1b8fae-ae3f-48c1-95ef-347b47cfa8e5"> <br>
+ Data analysts usually use a changelog to access this information. As a reminder, a changelog is a file containing a chronologically ordered list of modifications made to a project. You can use and view a changelog in spreadsheets and SQL to achieve similar results. 
+
+<img width="360" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3fcfcdcd-1bf5-4ba0-b06a-1ed05c7185be"> <br>
+Let's start with the spreadsheet. We can use Sheet's version history, which provides a real-time tracker of all the changes and who made them from individual cells to the entire worksheet. <br>
+<img width="377" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ffc489de-01d8-4851-b9d7-909afcc677df"> <br>
+To find this feature, click the File tab, and then select Version history. <br>
+<img width="267" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/97cb87e5-d207-400b-9115-66466b378555"> <br>
+<img width="291" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/762df1e0-accd-4e56-9c5a-2ac696d6e59c"> <br>
+In the right panel, choose an earlier version. <br>
+<img width="287" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8ff12e4a-d097-453c-a7e1-72b754dc81e5"> <br>
+We can find who edited the file and the changes they made in the column next to their name.
+<img width="378" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2774b187-8152-4044-9817-ad72c7f0d9cf"> <br>
+To return to the current version, go to the top left and click "Back." 
+<img width="313" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/74a7ceb0-4040-4146-bf39-97d6a757c44a"> <br>
+If you want to check out changes in a specific cell, we can right-click and select Show Edit History.
+<img width="319" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d4d53587-2236-4b51-bcbc-cdefcdbc700e"> <br>
+That's it. <br>
+Also, if you want others to be able to browse a sheet's version history, you'll need to assign permission.
+
+Now let's switch gears and talk about SQL. The way you create and view a changelog with SQL depends on the software program you're using. Some companies even have their own separate software that keeps track of changelogs and important SQL queries. This gets pretty advanced. But essentially, all you have to do is specify exactly what you did and why when you commit a query to the repository as a new and improved query. This lets(allows) the company to revert back to a previous version if something you've done crashes the system, which has happened to me before. 
+
+Another option is to just add comments as you go while you're cleaning data in SQL. This will help you construct your changelog after the fact. 
+
+<br>
+
+<img width="523" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d9e8663c-fbc6-4696-96ba-cad6bc61907f"> <br>
+For now, we'll check out query history, which tracks all the queries you've run. <br>
+<img width="521" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/40563c12-1089-49e4-bbf0-3ce144e10c58"> <br>
+You can click on any of them to revert back to a previous version of your query or to bring up an older version to find what you've changed. Here's what we've got. I'm in the Query history tab. Listed on the bottom right are all the queries that run by date and time. <br>
+<img width="523" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c96aafaf-c7b7-4fd6-863b-b9711a803b07"> <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/34d0e9a5-a5ab-4e16-bbd7-a03090c1e89a"> <br>
+You can click on this icon to the right of each individual query to bring it up to the Query editor. 
+
+Changelogs like these are a great way to keep yourself on track. It also lets your team get real-time updates when they want them. But there's another way to keep the communication flowing, and that's reporting. 
+
+Stick around, and you'll learn some easy ways to share your documentation and maybe impress your stakeholders in the process. See you in the next video.
 
 
 ### Embrace changelogs
+<img width="628" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1bed3273-a593-4be0-ae1b-b506453b7912">
+
+**Automated version control takes you most of the way** <br>
+<img width="630" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1702349-cd75-4c21-8b7f-7448e924644b">
 
 
+**Changelogs take you down the last mile** <br>
+<img width="614" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e620f4db-d745-4cd9-bbb0-ad6fd520ba5e">
 
 
-
-
-
-
-
-
-
+**What also happens IRL (in real life)** <br>
+<img width="621" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a7e0492e-0ff9-47cc-b7dc-d3eb753ce73b">
 
 
 ### Self-Reflection: Creating a changelog
+<img width="644" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a0430c05-0154-45c0-97da-05ef8b2f30ea">
+
+<img width="637" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ceda926f-d3f9-4984-815a-2a6ce14b7e2a">
+
+<img width="641" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9f315a61-04ae-4725-aea3-f6b0ad4fc86d">
+> [Markdown](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+>> # Changelog
+>> This file contains the notable changes to the project
+
+>> Version 1.0.0 (02-23-2019) 
+>> ## New <br>
+    -- Added column classifiers (Date, Time, PerUnitCost, TotalCost, etc. ) <br>
+    -- Added Column “AveCost” to track average item cost <br>
+>> ## Changes <br>
+    -- Changed date format to MM-DD-YYYY <br>
+    -- Removal of whitespace (cosmetic) <br>
+>> ## Fixes <br>
+    -- Fixed misalignment in Column "TotalCost" where some rows did not match with correct dates <br>
+    -- Fixed SUM to run over entire column instead of partial
 
 
+**What to record in a changelog** <br>
+<img width="638" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c6236ee-0e96-46a1-acd6-ac52fa3fe069">
 
 
-
-
-
-
+**Reflection** <br>
+<img width="634" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/020fafc2-dd9a-42e2-b23d-105d875b219d">
 
 
 ### Why documentation is important
+Great, you're back. Let's set the stage. The crime is dirty data. We've gathered the evidence. It's been cleaned, verified, and cleaned again. 
+
+Now it's time to present our evidence. We'll retrace the steps and present our case to our peers. As we discussed earlier, data cleaning, verifying, and reporting is a lot like crime drama. Now it's our day in court. Just like a forensic scientist testifies on the stand about the evidence, data analysts are counted on to present their findings after a data cleaning effort. 
+
+Earlier, we learned how to document and track every step of the data-cleaning process, which means we have solid information to pull from. As a quick refresher, documentation is the process of tracking changes, additions, deletions, and errors involved in a data cleaning effort, changelogs are good example of this. Since it's staged chronologically, it provides a real-time account of every modification.
+
+Documenting will be a huge time saver for you as a future data analyst. It's basically a cheatsheet you can refer to if you're working with the similar data set or need to address similar errors. While your team can view changelogs directly, stakeholders can't and have to rely on your report to know what you did. <br>
 
 
+Lets check out how we might document our data cleaning process using example we worked with earlier. <br>
+<img width="563" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/77ff75c9-287d-4671-a558-8f83507f914a"> <br>
+In that example, we found that this association had two instances of the same membership for $500 in its database. <br>
+<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c671d1e7-ca1b-4f4d-8b0f-38dfb070843e"> <br>
+We decided to fix this manually by deleting the duplicate info.
 
+<br>
 
+There're plenty of ways we could go about documenting what we did. One common way is to just create a doc listing out the steps we took and the impact they had. <br>
+<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/db7fbead-c88f-4a7d-8a13-9bf21b8901e8"> <br>
+For example, first on your list would be that you remove the duplicate instance, which decreased the number of rows from 33 to 32, and lowered the membership total by $500.
 
-
-
-
-
+If we were working with SQL, we could include a comment in the statement describing the reason for a change without affecting the execution of the statement. That's something a bit more advanced, which we'll talk about later. <br>
+Regardless of how we capture and share our changelogs, we're setting ourselves up for success by being 100 percent transparent about our data cleaning. This keeps everyone on the same page and shows project stakeholders that we are accountable for effective processes. In other words, this helps build our credibility as witnesses who can be trusted to present all the evidence accurately during testimony. For dirty data, it's an open and shut case.
 
 
 ### Feedback and cleaning
+Welcome back. By now it's safe to say that verifying, documenting and reporting are valuable steps in the data-cleaning process. You have proof to give stakeholders that your data is accurate and reliable. And the effort to attain it was well-executed and documented. The next step is getting feedback about the evidence and using it for good, which we'll cover in this video.
 
+Clean data is important to the task at hand. But the data-cleaning process itself can reveal insights that are helpful to a business. The feedback we get when we report on our cleaning can transform data collection processes, and ultimately business development. 
 
+<img width="297" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/24c9fbe4-4665-4061-8e3b-cb0a58f8e519"> <br>
+For example, one of the biggest challenges of working with data is dealing with errors. Some of the most common errors involve human mistakes like mistyping or misspelling, flawed processes like poor design of a survey form, and system issues where older systems integrate data incorrectly. Whatever the reason, data-cleaning can shine a light on the nature and severity of error-generating processes.
 
+With consistent documentation and reporting, we can uncover error patterns in data collection and entry procedures and use the feedback we get to make sure common errors aren't repeated. Maybe we need to reprogram the way the data is collected or change specific questions on the survey form.
 
+In more extreme cases, the feedback we get can even send us back to the drawing board to rethink expectations and possibly update quality control procedures. For example, sometimes it's useful to schedule a meeting with a data engineer or data owner to make sure the data is brought in properly and doesn't require constant cleaning.
 
+Once errors have been identified and addressed, stakeholders have data they can trust for decision-making. And by reducing errors and inefficiencies in data collection, the company just might discover big increases to its bottom line. 
 
-
-
+Congratulations! You now have the foundation you need to successfully verify a report on your cleaning results. Stay tuned to keep building on your new skills.
 
 
 ### Advanced functions for speedy data-cleaning
+<img width="630" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/664b3e07-9d26-4983-b0dd-179e0cf3ad00">
 
 
+****Keeping data clean and in sync with a source**** <br>
+The [IMPORTRANGE](https://support.google.com/docs/answer/3093340?hl=en) function in Google Sheets and the [Paste Link](https://professor-excel.com/how-to-paste-cell-links/) feature (a Paste Special option in Microsoft Excel) both allow you to insert data from one sheet to another. Using these on a large amount of data is more efficient than manual copying and pasting. They also reduce the chance of errors being introduced by copying and pasting the wrong data. They are also helpful for data cleaning because you can “cherry pick” the data you want to analyze and leave behind the data that isn’t relevant to your project. Basically, it is like canceling noise from your data so you can focus on what is most important to solve your problem. This functionality is also useful for day-to-day data monitoring; with it, you can build a tracking spreadsheet to share the relevant data with others. The data is synced with the data source so when the data is updated in the source file, the tracked data is also refreshed. 
+
+In Google Sheets, you can use the IMPORTRANGE function. It enables you to specify a range of cells in the other spreadsheet to duplicate in the spreadsheet you are working in. You must allow access to the spreadsheet containing the data the first time you import the data.
+
+_The URL shown below is for syntax purposes only. Don't enter it in your own spreadsheet. Replace it with a URL to a spreadsheet you have created so you can control access to it by clicking the Allow access button._
+
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7dab143a-993f-4695-8f93-04a124c9fee4">
+
+Refer to the [Google support page for IMPORTRANGE](https://support.google.com/docs/answer/3093340?hl=en#) for the sample usage and syntax
+
+<br> 
+
+**Example of using IMPORTRANGE** <br>
+An analyst monitoring a fundraiser needs to track and ensure that matching funds are distributed. They use **IMPORTRANGE** to pull all the matching transactions into a spreadsheet containing all of the individual donations. This enables them to determine which donations eligible for matching funds still need to be processed. Because the total number of matching transactions increases daily, they simply need to change the range used by the function to import the most up-to-date data. 
+
+On Tuesday, they use the following to import the donor names and matched amounts:
+
+=IMPORTRANGE(“https://docs.google.com/spreadsheets/d/abcd123abcd123", "sheet1!A1:C10”, “Matched Funds!A1:B4001”)
+
+On Wednesday, another 500 transactions were processed. They increase the range used by 500 to easily include the latest transactions when importing the data to the individual donor spreadsheet:
+
+=IMPORTRANGE(“https://docs.google.com/spreadsheets/d/abcd123abcd123”, “Matched Funds!A1:B4501”)
+
+_Note: The above examples are for illustrative purposes only. Don't copy and paste them into your spreadsheet. To try it out yourself, you will need to substitute your own URL (and sheet name if you have multiple tabs) along with the range of cells in the spreadsheet that you have populated with data._ 
 
 
+<br> 
 
 
+****Pulling data from other data sources**** <br>
+The [**QUERY**](https://support.google.com/docs/answer/3093343?hl=en) function is also useful when you want to pull data from another spreadsheet. The **QUERY** function's SQL-like ability can extract specific data within a spreadsheet. For a large amount of data, using the QUERY function is faster than filtering data manually. This is especially true when repeated filtering is required. For example, you could generate a list of all customers who bought your company’s products in a particular month using manual filtering. But if you also want to figure out customer growth month over month, you have to copy the filtered data to a new spreadsheet, filter the data for sales during the following month, and then copy those results for the analysis. With the QUERY function, you can get all the data for both months without a need to change your original dataset or copy results.
+
+The **QUERY** function syntax is similar to **IMPORTRANGE**. You enter the sheet by name and the range of data that you want to query from, and then use the SQL **SELECT** command to select the specific columns. You can also add specific criteria after the **SELECT** statement by including a **WHERE** statement. But remember, all of the SQL code you use has to be placed between the quotes!
+
+Google Sheets run the Google Visualization API Query Language across the data. Excel spreadsheets use a query wizard to guide you through the steps to connect to a data source and select the tables. In either case, you are able to be sure that the data imported is verified and clean based on the criteria in the query.
+
+<br>
+
+**Examples of using QUERY** <br>
+
+Check out the [Google support page for the QUERY function](https://support.google.com/docs/answer/3093343?hl=en) with sample usage, syntax, and examples you can download in a Google sheet.
+
+Link to make a copy of the sheet: [QUERY examples](https://docs.google.com/spreadsheets/d/1815H5TCe91LLT6tD6FmxMHmeJAAkr4o5Q6rNpV6xiFk/copy)
+
+**The solution** <br>
+Analysts can use SQL to pull a specific dataset into a spreadsheet. They can then use the **QUERY** function to create multiple tabs (views) of that dataset. For example, one tab could contain all the sales data for a particular month and another tab could contain all the sales data from a specific region. This solution illustrates how SQL and spreadsheets are used well together.
 
 
+<br>
+
+
+**Filtering data to get what you want** <br>
+The [FILTER](https://support.google.com/docs/answer/3093197?hl=en) function is fully internal to a spreadsheet and doesn’t require the use of a query language. The FILTER function lets you view only the rows (or columns) in the source data that meet your specified conditions. It makes it possible to pre-filter data before you analyze it.
+
+The **FILTER** function might run faster than the **QUERY** function. But keep in mind, the **QUERY** function can be combined with other functions for more complex calculations. For example, the **QUERY** function can be used with other functions like **SUM** and **COUNT** to summarize data, but the **FILTER** function can't. 
+
+<br>
+
+**Example of using FILTER** <br>
+Check out the [Google support page for the FILTER function](https://support.google.com/docs/answer/3093197?hl=en) with sample usage, syntax, and examples you can download in a Google sheet.
+
+Link to make a copy of the sheet: [FILTER examples](https://docs.google.com/spreadsheets/d/1caULJLQvQuzBnCN7rO9utg0xSKrYms7wM0Ph7A2JXY4/copy)
 
 
 ### Test your knowledge on documenting the cleaning process
+<img width="539" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ea2947dc-4a60-48d8-90ef-b90a0cffe4c2">
 
-
-
-
-
-
-
-
-
-
+<img width="545" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2ecbb7cf-35b5-41e4-be3b-a00367869ae2">
 
 
 ## Module 4 challenge
@@ -312,6 +453,5 @@ As I mentioned, a CASE statement can cover multiple cases. If we wanted to searc
 ***
 
 
-
-[Course 4 Module 4 Glossary]()
+[Course 4 Module 4 Glossary](https://docs.google.com/document/d/1WicDnBSCvoxP-hu3ZyM8tH6XRupW7HAeIiA2Vpfbycs/template/preview)
 
