@@ -434,8 +434,11 @@ Link to make a copy of the sheet: [FILTER examples](https://docs.google.com/spre
 
 
 ## Module 4 challenge
+<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8af31160-b97f-4e37-9685-075d4108c7a9">
 
+<img width="574" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7a7d9009-1918-4f44-b63d-56d894b3808c">
 
+<img width="751" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5385d6e9-d278-44c2-8461-740b82840647">
 
 
 
