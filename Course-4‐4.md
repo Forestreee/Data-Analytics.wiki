@@ -215,7 +215,7 @@ A lot of times, the forensic scientist is called to court to testify about that 
 
 <br>
 
-Having a record of how a data set evolved does three very important things. 
+Having a record of how a data set evolved does three very important things. <br>
 <img width="253" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9967cfde-db49-4580-acf8-f7f59cfae8d6"> <br>
 
 > First, it lets us recover data-cleaning errors. <br>
