@@ -296,13 +296,13 @@ Stick around, and you'll learn some easy ways to share your documentation and ma
 >> This file contains the notable changes to the project
 
 >> Version 1.0.0 (02-23-2019) 
->> ## New <br>
-    -- Added column classifiers (Date, Time, PerUnitCost, TotalCost, etc. ) <br>
-    -- Added Column “AveCost” to track average item cost <br>
->> ## Changes <br>
+-- ##) New <br>
+    - Added column classifiers (Date, Time, PerUnitCost, TotalCost, etc. ) <br>
+    - Added Column “AveCost” to track average item cost <br>
+>> ##) Changes <br>
     -- Changed date format to MM-DD-YYYY <br>
     -- Removal of whitespace (cosmetic) <br>
->> ## Fixes <br>
+>> ##) Fixes <br>
     -- Fixed misalignment in Column "TotalCost" where some rows did not match with correct dates <br>
     -- Fixed SUM to run over entire column instead of partial
 
@@ -446,14 +446,11 @@ Link to make a copy of the sheet: [FILTER examples](https://docs.google.com/spre
 
 <img width="577" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/afda3c9b-d0e1-4fc9-b70a-1af3d25c5aa3">
 
+<img width="570" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f66dd35a-bbed-4dac-8a8c-c7407864ef73">
 
+<img width="576" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fd499517-5f56-4207-82af-ca0264b62f64">
 
-
-
-
-
-
-
+<img width="571" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0dca94c2-bf67-4b3c-8650-a0b8c17d6026">
 
 
 ***
