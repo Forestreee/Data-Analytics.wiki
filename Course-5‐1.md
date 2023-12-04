@@ -193,88 +193,238 @@ If you're performing your analysis in a spreadsheet, you want to make sure that 
 
 
 ### More on sorting and filtering
+Hey, great to see you again. Earlier we talked about why you should organize your data no matter what part of the life cycle it's in. Just like any collection, it's easier to manage and care for a group of things when they're structured around them. 
+
+Now we should keep in mind that organization isn't just about making things look orderly, it's also about making it easier to search and locate the data you need in a quick and easy way. As a data analyst, you’ll find yourself rearranging and sifting through databases pretty often. Two of the most common ways of doing this are with sorting and filtering. We briefly discussed sorting and filtering before and it's important you know exactly what each one does. 
+
+<img width="441" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc29399e-52b1-4ae3-83ac-2429de6c76c7"> <br>
+Sorting is when you arrange data into a meaningful order to make it easier to understand, analyze and visualize. <br>
+Sorting ranks your data based on a specific metric that you can choose. You can sort data and spreadsheets and databases that use SQL. We'll get to all the cool functions you can use in both a little later on. <br>
+A common way to sort items when you're shopping on a website is from lowest to highest price, but you can also sort by alphabetical order like books in a library or you can sort from newest to oldest like the order of text messages in a phone, or nearest to furthest away like when you're searching for restaurants online. 
 
 
+<img width="447" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4062b260-32b2-4ee4-af4c-ae2d72a425c5"> <br>
+Another way to organize information is with a filter. Filtering is showing only the data that meets a specific criteria while hiding the rest. Typically you can use filters when you want to narrow down the amount of data you want to sift through. 
+
+<img width="457" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9f2c143e-262e-4928-a857-3e79d24204f6"> <br>
+Say you’re searching for green sneakers online. To save time, you filter the green shoes only. Using a filter slims down larger data sets to smaller subsets that are relevant to what you need. 
+
+Sorting and filtering are two actions you probably perform a lot online, whether you're sorting movie showtimes from earliest to latest, or filtering your search results to just images, you're probably already familiar with how helpful they can be for making sense of data. 
 
 
+Now let's take that knowledge and apply it when it comes to sifting through large disorganized piles of data, filters are your friend. You might remember from a previous video that you can use filters and spreadsheet programs like excel and sheets to only display data from rows that match the range or condition you set. 
+
+<img width="140" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b391d949-0156-48e3-813a-32532b96a403"> <br>
+You can also filter data into SQL using the WHERE Clause. The WHERE Clause works similarly to filtering in a spreadsheet because it returns rows based on a condition you name. Let's learn how you can use a WHERE Clause in a database. We'll use BigQuery to access the database and run our query. If you're joining us open up your tool of choice for using SQL and reference the earlier resource on how to access the data set. 
+
+> To follow along with the instructor, you should have already uploaded the movie data to BigQuery as a CSV file. If you haven't, follow the instructions in [Optional: Upload the movie dataset to BigQuery](https://www.coursera.org/learn/analyze-data/supplement/sBFZn/optional-upload-the-movie-dataset-to-bigquery). 
+
+Otherwise watch as the WHERE Clause does its thing. 
+
+<img width="679" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a459b9d9-10c2-4dac-ad3d-18a450352086"> <br>
+Here's the database. You might recognize it from past videos. Basically, it's a long list of movies. Each row includes an entry for the columns named movie title, released date, genre, director, cast members, budget and total revenue. It also includes a link to the film's Wikipedia page. If you scroll down the list, the list goes on for a long time. Of course, we won't need to go through everything to find the data we want, that's the beauty of a filter. 
 
 
+In this case, we'll use the WHERE Clause to filter the database and narrow down the list to movies in the comedy genre. <br>
+<img width="606" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/64a76b8d-b00c-43b4-ba15-7ee14beedda9"> <br>
+> To start, we’ll use the SELECT command followed by an asterisk. In SQL, an asterisk selects all of the data. 
+
+> On a new line, we'll type FROM and the name of the database movie_data.movies. To filter the movies by comedy. 
+
+> We're going to type WHERE, then list the condition which is genre. Genre is a column in the data set and we only want to select rows where the cell in the genre column exactly matches comedy.
+
+> Next, we'll type the equal sign and write the specific genre we're filtering for, which is comedy. Since the data and the genre column is a string format we have to use single or double quotations when writing it, and keep in mind that capitalization matters here, so we have to make sure that the letter casing matches the column name exactly, and now we can click RUN to check out the results. 
+
+<img width="677" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a19aac1a-e7d1-4eeb-9300-8e6852d16509"> <br>
+What we're left with is a shorter list of comedy movies, pretty cool right? 
+
+Here's something else that you should know. You can apply multiple filters to a database, you can even sort and filter data at the same time for even more precise results. As a data analyst, knowing how to sort and filter data will make you a superstar, that's all for now. 
+
+Coming up we'll get down to the nitty-gritty of sorting functions and spreadsheets. See you there.
 
 
-
+<img width="941" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8bd06720-b2a7-4096-96f1-c047280808b7"> <br>
+<img width="931" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/545745d8-ab57-4156-850c-a820405954d8">
 
 
 
 ### Practice Quiz: organizing data
-
-
-
-
-
-
-
-
-
-
-
+<img width="589" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/596893cb-6981-432b-90c0-8be0e8e4e34a"> <br>
+<img width="669" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ac99bc5b-6136-4bd7-a987-377ca3b90b0d">
 
 
 
 ## Sort data in spreadsheets
 ### Sort data in spreadsheets
+Hey there, data pro! Happy to see you back and ready to explore more of the organizational side of data analysis. In this video, we'll learn how to sort data in spreadsheets. We've done some sorting in spreadsheets earlier in the program. 
+
+Now it's time to build on what we've covered and introduce some more advanced sorting techniques. Sorting is amazing. Not only does it add order and meaning to your spreadsheets, it also gives you the power to reimagine data altogether. When you sort data based on a specific metric, you can uncover new patterns and relationships within datasets you might not have otherwise noticed. This is especially true for spreadsheets, which you'll use a lot in your work as a data analyst. 
+
+Knowing how to sort data in spreadsheets can make you a stronger and more confident analyst. In many ways, sorting relies on your creativity to reimagine the information you have in front of you. In spreadsheets, you can sort data by ascending or descending order using numbers or letters. If cells are labeled with color, you can sort them by color, too. 
+
+When sorting data in a spreadsheet, you can choose to "Sort sheet" or "Sort range." 
+> <img width="406" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/20acf1fd-7cc2-4ba3-bbac-d98edc5c4275"> <br> 
+If "Sort sheet" is applied, all of the data in a spreadsheet is sorted by the conditions of a single column, but the related information across each row stays together. 
+
+> On the other hand, "Sort range" doesn't keep the information across rows together. 
+<img width="409" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/23c7642e-7ea0-4a35-be2c-744fe150ea5d"> <br>
+When you sort a range, you're selecting a specific collection of cells or the range that you want the sorting limited to. Nothing else on the spreadsheet gets rearranged but the specified cells. 
+
+There are two methods for sorting spreadsheet data: one involves using the menu; the other involves writing out the sort function. For now, we'll focus on sorting with the menu. We'll get to writing out functions later on. Now, depending on the program you use, the process might seem slightly different, but the instructions and concepts we discuss will be basically the same. 
 
 
+Back to sorting with the data menu. To give you an idea of how to do it, we'll use the movie spreadsheet.
+
+> Would you like to follow along with the instructor using a similar spreadsheet? If so, you may click the link below <br>
+[movie spreadsheet](https://docs.google.com/spreadsheets/d/1FLaUmMn62YlHYihV6pK1DJqWcFYCnuoqoxFWmm_o5b0/template/preview)
+
+<img width="588" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d71e50ef-0ee3-4358-ab98-3018a968253b"> <br>
+ Let's check it out. In this example, we'll sort movies by release date. We'll head to column B, which is listed as "Release Date." Click on the "B" button to highlight all the cells in the column. From there, we'll head to the Data tab in the menu. Now you have two choices: sort a sheet or a range of data. You'll notice that we've selected just the release dates, but these release dates are specifically related to the movies in their row.
+
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b87bbdbb-5ffd-4669-9710-b4880b8c6815"> <br>
+In this case, you want the release date and the movie title to stay in the same row as you sort because they're related. To do this, you'll want to "Sort sheet."
+
+<img width="591" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7a07fd84-84f4-4c3a-973d-f360479df188"> <br>
+ This will keep all the data together by row, no matter how you sort it. Depending on the order you want the release dates to be in, you can sort from A to Z, which will also rank the dates numerically. Or you can sort from Z to A, which will sort data the opposite way. 
+
+<img width="589" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f20749dd-e201-45d7-9173-d9f6ace394df"> <br>
+ Since we want the release dates to be in order, we'll click "Sort sheet by column B" from A to Z. 
+<img width="589" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/074d654c-e14f-47f8-a25a-4098db103502"> <br>
+And there you go. You just sorted a sheet of data using the menu. Now the movies are arranged in chronological order based on release date. 
+
+> <img width="937" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1fbda80d-b2f3-4999-ac67-b5465dd62fb6">
 
 
+<br>
 
 
+Let's say you want to sort data in a specific column, but don't need the cells in that column tied to a specific row of information. Instead, you want to isolate the column's data and sort it on its own without affecting how the rest of the sheet's arranged. 
+
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0ec1aad9-048d-4648-ae11-41577b8db6d6"> <br>
+For fun, we'll use the Movie Title column in this example. First, we'll select the column we want to sort: column A. Clicking on column A highlights all the cells in the column which contain the movie titles. 
+
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc8060ca-85b7-4ffe-823b-237e82e861e1"> <br>
+Then we'll go to the menu and click Data because we're isolating the column from the rest of the sheet. When we sort this time, we'll click "Sort range by column A." For this example, we'll sort the movie titles alphabetically from A to Z. (not by range but sheet / error to be fixed) <br>
+<img width="477" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/09a67758-a574-4bf8-8679-725e82f1ebae"> <br>
+And that's it! You'll notice that "Sort range" doesn't keep the rows together, so the data are a bit jumbled. 
+
+> <img width="930" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b781465-31aa-454e-9c76-58bdb9074916">
+
+You'll probably end up using "Sort sheet" more often, but it's important to understand them both so you don't accidentally get them mixed up. You've just sorted data in a spreadsheet using the menu, and you've learned how to sort data by an entire sheet or by a range of cells. That's something you'll be able to take with you wherever you go as a data analyst.
+
+Coming up, we'll learn about the second way to sort in a spreadsheet: by writing out a function. We'll also take sorting to the next level by custom sorting your data. See you there!
 
 
-
-
-
-
+<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/97e30441-9026-42a1-9568-61c4deb98272"> <br>
+<img width="731" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/662fbc0a-81a0-45b5-a301-660d40c66c58">
 
 
 
 ### The SORT function
+Happy to have you back. Earlier in the program, we covered some basics of sorting in spreadsheets. We learned the differences between sorting a range and an entire sheet, and how to sort a spreadsheet using the menu. <br>
+Now that we've laid the groundwork, it's time to move on to more advanced ways to sort information. We've talked about how there's two methods of sorting data in spreadsheets. 
+The first method uses the Data tab in the menu of your spreadsheet program. <br>
+<img width="144" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a5725cd3-2f99-4d1a-8f4f-dce773f037c7"> <br>
+The second way to store information in a spreadsheet is by writing a SORT function. In spreadsheets, functions are preset commands that perform a specific process. So in this case, the SORT function, as you might be able to guess, sorts your data.
 
 
+Let's check out this spreadsheet of party plans to witness the SORT function in action. <br>
+> If you would like to follow along with the instructor in this video, you can use the same spreadsheet in Google Sheets. To use the spreadsheet template, click the link below <br>
+[Party Plan Spreadsheet](https://docs.google.com/spreadsheets/d/1L1Z6b3X9WCpwzisHcxvjC5-Qett-BOMo9yg8Cz36NME/template/preview)
+
+<img width="453" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/28d68071-d879-4a8b-8895-0ad9b8a0782a"> <br>
+<img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f58fb129-0ce2-4fc4-acbd-cdd0ca8ef6f8"> <br>
+ The first arranged set of data is our original dataset of guests and some information about them. So let's say you want to sort the party guests by table to get an idea of who will be sitting where. 
+
+To do that, start by typing a function in an empty cell. Just like any function, you do this by typing the equal sign, and then write SORT after it. <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bfa4e6cc-eddc-43d4-9c16-41e621c98ab7"> <br>
+> After your first open parenthesis, reference the first cell in which data is collected from. In this case, that's A2. Then you'll include a colon and write the last cell you want included in the function, which is D6. A2 colon D6 is the range for this function. 
+
+> Next, write a comma to separate the range from what we're sorting by, which is column B. You should keep in mind that this part of the function doesn't recognize column letters. So in this case, we use the corresponding number instead, which is 2, since column B is the second column in our range. Now add another comma.
+
+> In this next part you'll need to decide whether you want the data in this column to be in ascending or descending order. A TRUE statement is in ascending order, and FALSE is descending. Because we want the tables to be listed starting from table number one, we'll write TRUE for ascending, and then end the function with a closed parenthesis. Now, let's see our function play out.
+
+> <img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7090e785-3689-46d7-8f7f-61e2aa5b943d"> <br>
+<img width="635" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/31e7590a-685a-4336-bfe4-92f4cdc9831c"> <br>
+Our party guests are now sorted by which table they're seated. Once you have an idea of the data you want to be sorted and how, applying functions to your data is simple. Now, you have two different tools in your tool belt for sorting data. 
+
+<br>
+
+<img width="372" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6478695b-399f-4357-ae48-b219cabfe80a"> <br>
+After you've tackled writing SORT functions, you'll want to customize sort orders, too. A customized sort order is when you sort data in a spreadsheet using multiple conditions. This means that sorting will be based on the order of the conditions you select. 
 
 
+Let's go back to our party spreadsheet. <br>
+<img width="464" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/27303afc-108f-443d-b03c-fc4153322f80"> <br>
+Imagine you want the guests to be sorted by whether or not they've been sent an invitation. <br>
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2dcdd471-8056-460e-bede-00a356c936b9"> <br>
+And based on that, we want those guest names to be listed alphabetically. You can do that easily with the "Sort range" option under Data.
+
+> <img width="407" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/825698cc-85a2-435f-905e-43899ea8826b"> <br>
+First, highlight all the data in the set from cells A1 to D6. 
+
+> <img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bc614e91-adb1-47e2-8796-465c34b13ba4"> <br>
+Then under the Data tab in the menu, click "Sort range." <br>
+>> _The menu option has slightly changed. Click Data, then Sort range, then Advanced range sorting options._
+
+> <img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bb5ca2f3-ddc1-4930-ae4c-5dd6a1a6fda3"> <br>
+In this case, check "Data has a header row," which makes sure that the title of the column isn't mixed into the sorting. Then, we'll make sure it's being sorted by "Sent invitation." Here, we want the "No" responses first and the "Yes" responses second, so we'll make sure A to Z is clicked to sort the responses in that order. Because we want to add an additional sorting condition, we'll now click on "Add another sort column." The guest names should be in alphabetical order. So let's select "Guest Names" and sort from A to Z.
+
+> <img width="397" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b9017265-c8b5-446f-9152-582a8b316f00"> <br>
+Then we'll click Sort. And voilà! You've officially applied a custom sort order like a champ.
+
+Okay, so you've tackled sorting in spreadsheets by sheet, by range, through the menu, and by using a function. On top of all that, you've added to your organizational skills by learning how to create custom-sort orders. Pretty soon you'll learn another powerful tool: how to sort data using SQL. Even though databases can sometimes be a lot to digest, learning these skills gives you the power to rearrange data in a way that makes sense to you. Once you've sorted data in a way that really clicks, you'll understand why it's so valuable to you as a data analyst. Bye for now!
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="875" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e64f63cf-9a8b-4ebb-82d0-c1ab31961bb1"> <br>
+- The sort from a spreadsheet's Data tab overwrites the cells containing the unsorted data with the sorted data, while a written SORT function inserts the sorted data in a different cell range. 
+- The sort from a spreadsheet's Data tab can exclude a header row in the data range from being sorted, while the data range for a written SORT function should never contain a header row.
 
 
 
 ### Sorting and filtering in Sheets and Excel
+<img width="555" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c7db718-0375-4474-a4dd-faa07d26bfca">
 
+**Sorting and filtering in Sheets** <br>
+Sorting in Google Sheets helps you quickly spot trends in numbers. One trend might be gross revenue by sales region. In this case, you could sort the gross revenue column in descending (Z to A) order to spot the top performing regions at the top, or sort the gross revenue column in ascending (A-Z) order to spot the lowest performing regions at the top. Although an alphabetical order is implied, these sorting options do sort numbers, as our gross revenue example highlighted.
 
+If you want to learn more about the set menu options for sorting and filtering, start with these resources: <br> 
+- [Sort and filter data](https://support.google.com/docs/answer/3540681)
+ (Google Help Center): instructions to sort data in alphabetical or numerical order and create filter views.
+- [Sort data by selecting a range of data in a column](https://www.youtube.com/watch?v=VcRBHXBMKBU): video of steps to achieve the task.
+- [Sort a range of data using sort criteria for multiple columns](https://blog.sheetgo.com/google-sheets-formulas/sort-formula-google-sheets/): technical tip instructions by SheetGo company to sort data across multiple columns.
 
+In addition to the standard menu options, there is a SORT function for more advanced sorting. Use this function to create a custom sort. You can sort the rows of a given range of data by the values in one or more columns. And you get to set the sort criteria per column. Refer to the 
+[SORT function](https://support.google.com/docs/answer/3093150?hl=en)
+ page for the syntax. 
 
+And like the SORT function, you can use the [FILTER function](https://support.google.com/docs/answer/3093197?hl=en) to filter by any matching criteria you like. This creates a custom filter. 
 
+You might recall that you can filter data and then sort the filtered results. Using the FILTER and SORT functions together in a range of cells can programmatically and automatically achieve these results for you.
 
+**Sorting and filtering in Excel** <br>
+You can also sort in ascending (A-Z) and descending (Z-A) order in Microsoft Excel. Excel offers **Smallest to Largest** and **Largest to Smallest** sorting when you are working with numbers. 
 
+Similar to the SORT function in Google Sheets, Excel includes custom sort capabilities that are available from the menu. After you select the data range, click the **Sort & Filter** button to select the criteria for sorting. You can even sort by the data in rows instead of by the data in columns if you select **Sort left to right** under Options. (**Sort top to bottom** is the default setting to sort the data in columns.)
 
+If you want to learn more about sorting and filtering in Excel, start with these resources:
+- [Sort data in a range or table](https://support.microsoft.com/en-us/office/sort-data-in-a-range-or-table-62d0b95d-2a90-4610-a6ae-2e545c4a4654) (Microsoft Support): instructions and video to perform sorting in 11 different use cases 
+- [Excel training: sort and filter data](https://support.microsoft.com/en-us/office/video-sort-data-in-a-range-or-table-ffb9fcb0-b9cb-48bf-a15c-8bec9fd3a472#ID0EAABAAA=Transcript) (Microsoft Support): sorting and filtering videos with transcripts
+- [Excel: sorting data](https://www.youtube.com/watch?v=Ep5q1cUhQas): video of how to use the Sort & Filter and Data menu options for sorting 
+
+Excel also has [SORT](https://support.microsoft.com/en-us/office/sort-function-22f63bd0-ccc8-492f-953d-c20e8e44b86c), [SORTBY](https://support.microsoft.com/en-us/office/sortby-function-cd2d7a62-1b93-435c-b561-d6a35134f28f), and [FILTER](https://support.microsoft.com/en-us/office/filter-function-f4f7cb66-82eb-4767-8f7c-4877ad80c759) functions. Explore how you can use these functions to automatically sort and filter your data in spreadsheets without having to select any menu options at all.
 
 
 
 ### Emma: Journey to a meaningful career
+I'm Emma, and I'm a product analyst on Google Health. The product that I am helping analyze data for is a tool for clinicians, and what this is going to allow clinicians to do is find their patients' health data just as easily as you can find data on Google Search.
 
+What I specifically focus on is standardizing health care data, analyzing it to find anomalies or data quality issues, and talking to product managers about which features we should launch and why. I've worked on problems from solving locomotive failures in predicting them before they happen, to forecasting sales for handbags before the handbag is even launched, to now working with health care data to try to allow clinicians to easily have their patients' data at their fingertips. 
 
+I was really interested in working in data analytics, but I was trying to figure out what type of data I wanted to work with or what field within data analytics I wanted to focus on because there are so many. I was ultimately drawn towards working with health care data. I just really fell in love with all of the problems that we have today in health care and how just this vast amount of data that's available in the health care industry could be better utilized to help patients, to help clinicians, to improve population health. 
+
+<img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc935b19-64f1-4b23-808f-3a969600069b"> <br>
+Working with meaningful datasets is what really makes me excited to come to work every day and excited to solve these problems. What I've found in my career is that following the datasets that interested me, the types of problems that interested me, always yielded better results because I was just that much more driven to go to work every day to do my best to solve these interesting problems because it's just what interested me. The amazing thing is there's data everywhere, there are data problems at every company in every field, and you really get to just follow what you're passionate about.
 
 
 
