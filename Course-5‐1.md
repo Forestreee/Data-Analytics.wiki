@@ -428,30 +428,14 @@ Working with meaningful datasets is what really makes me excited to come to work
 
 
 
-
-
-
-
-
-
-
-
 ### Practice Quiz: sorting in spreadsheets
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aba21546-3b24-423e-8000-99de914620a0">
 
+- Sort Sheet is used to sort all data in a spreadsheet by the ranking of a specific sorted column.
 
+- Sorting a range and sorting a sheet can both be done from the menu and written as a function. Analysts can work from the Data tab in the menu or type a function directly into an empty cell.
 
-
-
-
-
-
-
-
-
-
-
-
-
+- To sort a spreadsheet in descending order using the SORT function, the analyst types FALSE at the end of their sort function. 
 
 
 
