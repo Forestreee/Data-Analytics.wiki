@@ -441,32 +441,99 @@ Working with meaningful datasets is what really makes me excited to come to work
 
 ## Sort data using SQL
 ### Sorting queries in SQL
+Hello, there. If you're hoping to learn about sorting and SQL this time, you've definitely come to the right place. So far, we've sorted spreadsheets to the menu and with a written function, which brings us to the next part of our learning, more sort functions, but this time in SQL. 
+
+Data analysts love playing with the way data is presented. Sorting is a useful way to rearrange data because it can help you understand the data you have in a different light. As you've probably already noticed a lot of things you can do in spreadsheets can also be done in SQL. Sorting is one of those things. We've talked about using SQL with large data sets before. When a spreadsheet has too much data you can get error messages or it can cause your program to crash, that's definitely something we want to avoid. SQL shorten processes that would otherwise take a very long time or be impossible to complete in a spreadsheet. 
+
+Personally I use SQL to pull and combine different data tables, it's much quicker than a spreadsheet and that usually comes in handy. Here's something pretty helpful you can do with SQL. 
+
+<img width="87" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/248f532b-f5d6-425c-9da1-69e87fb49c7b"> <br>
+You can use the order by clause to sort results return in a query. 
+
+Let's go back to our movie spreadsheet to get a better idea of how this works. <br>
+<img width="619" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c4fee47-1896-4b92-8675-7baa032e074f"> <br>
+Feel free to follow along in a SQL tool of your choice as we go. 
+
+<img width="663" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c6922e99-efb5-4c8f-a088-e867f1ba8863"> <br>
+As a quick refresher, we have a database of movies listed with data like release date, director and more. We can sort this table and lots of different ways using the order by function. 
+
+For this example, let's sort by release date. 
+
+<img width="663" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e60b9af3-b70b-4f1f-a646-605a51b23efb">
+
+> First we have the select function and an asterisk. Keep in mind that the asterisk means all columns are selected, then we have FROM, and the name of the database and table were in right now. 
+
+>> _If you are following along in BigQuery you may notice there is some information missing before the 'movie_data.movies' query line in the video. You can find the full Table ID in the top line of the DETAILS tab. In the case of this video example, the project name is oval-flow-286322._ <br>
+_Anytime a Table ID is being typed in the FROM section of a SQL query, the dataset and data table file path name will always be preceded by the project name. Here is a template of the file path structure in this lecture example:_ <br> 
+_personal project name.customer_data.customer_purchase_ <br>
+_Keep in mind that the created project name, unique to each learner, will be inserted before the dataset name. If you don't insert your personal project name, it will most likely cause an error to occur when the query is run._
+
+> Now let's check out the next line. It's empty, but that's where we write our ORDER BY function. The ORDER BY command is usually the last clause in your query. So back to the actual sorting, we'll type ORDER BY with the space. With this clause, you can choose to order data by fields in a certain column. 
+
+> Because we want to sort by release date, we'll type Release_Date. By default, the ORDER BY clause sorts data in ascending order. If you run the query as it is right now, the movies will be sorted from oldest to the most recent release dates. 
+
+<img width="552" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b120c6d0-96d5-453e-9d98-b5670c1d273f"> 
+
+> Let's run the query and see what we've got. 
+
+> You can also sort the release date and the reverse order from the most recent dates to the oldest.  <br>
+<img width="207" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2d8f4941-3e0f-45a3-baae-e6fb33223cf1"> <br>
+To do this just specify descending order in the order by command written as DESC, d e s c. Let's run this query. <br>
+<img width="639" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/27be58f4-75bc-4b7d-a54f-8d68822e4870"> <br>
+As you'll notice the most recently released films, are now at the top of the database. 
+
+In a spreadsheet, you can combine sorts and filters to display information differently. You can do something similar in SQL too. You might remember that while sorting puts data in a specific order, filters narrow down data, so you only see data that fits in the filter. 
+
+<img width="545" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/185fbf9f-6d14-492d-a84c-978bbb8ff864"> <br>
+For example, let's say we want to filter movies by genre, so that we're only working with comedies, but we still won't release dates to be sorted in descending order, from most recent to oldest films. We can do this with the WHERE clause. Let's try that now. 
+
+> <img width="228" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f15f0bb-2448-41e1-aec7-b60b93159be3"> <br>
+First we'll check that the order by clause is always the last line. That makes sure that all the results of the query you're running are sorted by that clause. 
+
+<img width="237" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c99d6913-b601-49aa-a19d-660fcec54bdc"> <br>
+> Then we'll add a new line for the WHERE clause after from and before order by. Here's what we've got so far. From there we want to type the column or filtering for. In this case, we want to filter the database for comedies, so after the WHERE clause, we’ll type the column list name as Genre. Now we'll add an equal sign after genre because we only want to include genres that match what we're filtering for. In this case, we're filtering for comedy, so we'll type comedy between two apostrophes. 
+
+> Now if you check out the entire query as a whole, you'll notice that we're selecting all columns, and we know it's all columns because that's what an asterisk means. The FROM clause specifies the name of the movie database for using, and the WHERE clause filters the data to include entries whose genre is specified as comedy, and then in the last line we have the ORDER BY clause, which will sort the data we've chosen to filter by release dates in descending order. This means when we run the query it will only have comedy movies listed from newest releases to oldest releases. 
+
+So let's run it and figure out if that's the case.  <br>
+<img width="656" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a485155-5fb5-4a4a-b791-fcd1ac61167d"> <br>
+Cool, check out all those comedy movies and the way those dates are sorted. 
+
+<br>
+
+Now let's take these queries a step further. We’ll filter for two conditions at once using the AND filter. Working off the query we've been using, we'll add a second condition in the WHERE clause. We'll keep the Sorting the same. Let's say you wanted to filter by comedy movies and movies that earned over 300 million in the box office. 
+
+<img width="267" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ed3d9f88-1bea-4277-981d-c464e94ee638"> <br>
+> In this case, after the AND function, you add the revenue condition by typing Revenue. From there, you'll specify that you only want to return films with revenues over 300 million dollars. To do that, type the greater than sign and then the complete number of 300 million without commas. 
+
+Now let's run the query. 
+
+<img width="600" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/22366e01-f345-4423-a621-f7b7d66ad83a"> <br>
+<img width="508" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/133bd4fa-fffd-4a39-84f8-54453fa312a4"> <br>
+Here, the data only shows comedy movies with revenues of over 300 million dollars and it is sorted in descending order by release date. It looks really good. You just filtered and sorted a database, like it's your job, and with practice, one day, it can be. 
 
 
+> <img width="934" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e8fafc4b-2b7c-4fd3-8066-63857c0b9670"> <br>
+<img width="680" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4d58c6c6-4a64-4099-9a45-ab0ff64d35f4">
 
+And just like that you finish another step and your data analyst Journey. By now, you really dug and learned about the analysis process, with a special emphasis on how organization can change how you go through your data. 
 
+> <img width="937" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a205a8ff-e4c9-47c1-b1c4-6cdd17162590"> <br>
+<img width="677" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc731674-bcef-46b3-a07d-e23164f512da">
 
+You also learned about both spreadsheets and SQL and how to sort and filter data in both types of programs. To help you get more comfortable using spreadsheet and SQL features, you'll be getting some materials you can use as a resource. 
 
-
-
+Coming up, we'll check out how an organizational mindset can take your analytical skills even further. well also cover converting, formatting, and adjusting data to combine information in a way that makes sense. Learning those skills early on can make your work as a data analyst much more efficient and effective in the long run. See you soon 
 
 
 
 ### Optional Refresher: Using BigQuery
 
+As a quick refresher, 
+[BigQuery](https://cloud.google.com/bigquery/docs) is a data warehouse on Google Cloud that data analysts can use to query, filter large datasets, aggregate results, and perform complex operations. 
 
-
-
-
-
-
-
-
-
-
-
-
-
+In the next activity, you will use BigQuery to sort data using SQL queries. In case you jumped around in a few courses, set up a BigQuery account by following the instructions in 
+[Using BigQuery](https://www.coursera.org/learn/data-preparation/supplement/DYOQK/using-bigquery) from the Prepare Data for Exploration course. If you already have a BigQuery account, you may mark this reading as complete and begin the next activity.
 
 
 
