@@ -265,23 +265,90 @@ Coming up, you'll learn about more of these common challenges. Everything you le
 
 
 ### VLOOKUP core concepts
+<img width="650" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7c06b26c-0347-4fbe-b273-1d3ab5c2c649">
+
+**When do you need to use VLOOKUP?**
+Two common reasons to use VLOOKUP are: <br>
+- Populating data in a spreadsheet 
+- Merging data from one spreadsheet with data in another  
+
+<br>
+
+**VLOOKUP syntax** <br>
+<img width="653" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cb73edce-0d14-428e-b116-8e4e345914b8">
+
+**search_key** <br> 
+-The value to search for. 
+- For example, 42, "Cats", or I24.
+
+**range** <br>
+- The range to consider for the search. 
+- The first column in the range is searched to locate data matching the value specified by search_key.
+
+**index** <br> 
+- The column index of the value to be returned, where the first column in range is numbered 1. 
+- If index is not between 1 and the number of columns in range, #VALUE! is returned.
+
+**is_sorted** <br> 
+- Indicates whether the column to be searched (the first column of the specified range) is sorted. TRUE by default.
+- It’s recommended to set is_sorted to FALSE. If set to FALSE, an exact match is returned. If there are multiple matching values, the content of the cell corresponding to the first value found is returned, and #N/A is returned if no such value is found.
+- If is_sorted is TRUE or omitted, the nearest match (less than or equal to the search key) is returned. If all values in the search column are greater than the search key, #N/A is returned.
+
+<br>
+
+**What if you get #N/A?** <br>
+<img width="651" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/50c09f0e-5558-4f98-97dd-e31443a83d14">
+
+**value** <br>
+- This is a required value.
+- The function checks if the cell value matches the value; such as #N/A.
+
+**value_if_na** <br>
+- This is a required value.
+- The function returns this value if the cell value matches the value in the first argument; it returns this value when the cell value is #N/A.
+
+**Helpful VLOOKUP reminders** <br>
+- TRUE means an approximate match, FALSE means an exact match on the search key. If the data used for the search key is sorted, TRUE can be used.
+
+- You want the column that matches the search key in a VLOOKUP formula to be on the left side of the data. VLOOKUP only looks at data to the right after a match is found. In other words, the index for VLOOKUP indicates columns to the right only. This may require you to move columns around before you use VLOOKUP.
+
+- After you have populated data with the VLOOKUP formula, you may copy and paste the data as values only to remove the formulas so you can manipulate the data again. 
 
 
+**VLOOKUP resources for Microsoft Excel** <br>
+VLOOKUP may slightly differ in Microsoft Excel, but the overall concepts can still be generally applied. Refer to the following resources if you are working with Excel.
 
+- [How to use VLOOKUP in Excel](https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1): This tutorial includes a video to help you get a general understanding of how the VLOOKUP function works in Excel, as well as practical examples to look through.
 
+- [VLOOKUP in Excel tutorial](https://www.youtube.com/watch?v=d3BYVQ6xIE4): Follow along in this video lesson and learn how to write a VLOOKUP formula in Excel and master time-saving useful tips and tricks.
 
+- [23 things you should know about VLOOKUP in Excel](https://exceljet.net/things-you-should-know-about-vlookup): Explore this list of 23 VLOOKUP facts as well as challenges you might run into, and start to learn how to master them.
 
+- [How to use Excel's VLOOKUP function](https://edu.gcfglobal.org/en/excel-tips/how-to-use-excels-vlookup-function/1/): This article shares a specific example around how to apply VLOOKUP in your searches.
 
-
-
-
+- [VLOOKUP in Excel vs Google Sheets](https://infoinspired.com/sheets-vs-excel-formula/vlookup-formula-in-excel-and-google-sheets/): This guide offers a VLOOKUP comparison of Excel and Google Sheets.
 
 
 
 ### Hands-On Activity: Using VLOOKUP
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e9decf4-9831-46b7-860a-be28334cad2e"> <br>
+> [VLOOKUP Practice Worksheet](https://docs.google.com/spreadsheets/d/1Js6kRVYy6Nx6VENibaX9dmNOAP_7CXWuOqUjUz9cBtA/template/preview)
 
+<img width="604" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/38bc0226-539a-41b1-a697-69e490459379"> <br>
+<img width="606" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/94e49381-8602-4484-a588-61899c496424">
 
+<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b237209a-275a-4221-8f43-901d7caab3e4"> <br> 
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1d9cece-8a35-4986-822b-2aeb270190b4">
+<img width="613" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eaeda891-32a4-4a32-a515-0757b9bc1655">
+<img width="612" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7919726d-76d1-4763-bfb8-77f1ab669b00">
+<img width="614" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ad9880ff-5847-4265-8414-ac8f44e0c603">
 
+<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/570342b3-f666-48e8-9f78-ad0e874f41e2"> <br>
+> [documentation for how to manually create a Pivot Table in Excel](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576).
+<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/09affef0-187f-4926-86d6-7b4f7de2653d">
+<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4fe8db0f-d58d-41b3-93d9-fa823d772d48">
+<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8f9b270c-9570-4842-9e25-96230c10198a">
+<img width="615" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/346700d4-7ef7-4497-b045-8c261eb036f0">
 
 
 
