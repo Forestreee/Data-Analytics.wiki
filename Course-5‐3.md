@@ -332,8 +332,8 @@ VLOOKUP may slightly differ in Microsoft Excel, but the overall concepts can sti
 
 ### Hands-On Activity: Using VLOOKUP
 <img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e9decf4-9831-46b7-860a-be28334cad2e"> <br>
-> [VLOOKUP Practice Worksheet](https://docs.google.com/spreadsheets/d/1Js6kRVYy6Nx6VENibaX9dmNOAP_7CXWuOqUjUz9cBtA/template/preview)
-
+> [VLOOKUP Practice Worksheet](https://docs.google.com/spreadsheets/d/1Js6kRVYy6Nx6VENibaX9dmNOAP_7CXWuOqUjUz9cBtA/template/preview) <br>
+>> [my practice](https://docs.google.com/spreadsheets/d/1SLmqUalBe27P-1VfwMRCg6itkirk3BPclL3qkzk1DCQ/edit#gid=0)
 <img width="604" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/38bc0226-539a-41b1-a697-69e490459379"> <br>
 <img width="606" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/94e49381-8602-4484-a588-61899c496424">
 
