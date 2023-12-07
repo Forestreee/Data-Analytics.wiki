@@ -767,47 +767,97 @@ You'll take everything you've learned, using VLOOKUP, different JOINS, and subqu
 
 
 ### Using subqueries to aggregate data
-알겠습니다. 주어진 텍스트를 정리하고 수정해 보겠습니다.
+Hey there! So, we've got some experience nesting subqueries into our SQL statements to perform more complicated queries. 
 
----
+<img width="170" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6d1f16a5-0760-4b7c-b6fe-e313d18d754a">
+Now, it's time to talk about how to aggregate data with subqueries. Coming up, we'll learn about some new subcore statements and use them to aggregate data. The query we're going to build in this video is pretty advanced; it's going to be a little complicated, but I know you've got what it takes. Let's get started!
 
-Hey there! So, we've got some experience nesting subqueries into our SQL statements to perform more complicated queries. Now, it's time to talk about how to aggregate data with subqueries. Coming up, we'll learn about some new subcore statements and use them to aggregate data. The query we're going to build in this video is pretty advanced; it's going to be a little complicated, but I know you've got what it takes. Let's get started!
+<img width="88" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ebb2f0ad-c901-4126-8317-88a31cb6eb81">
+We've used functions like WHERE to filter our data before, but the WHERE function can't be used with aggregate functions. For example, you can use WHERE on a statement and follow it with GROUP BY. However, when you want to use GROUP BY first and then use WHERE on that output, you'll need a different function.
 
-We've used functions like WHERE to filter our data before, but the WHERE function can't be used with aggregate functions. For example, you can use WHERE on a statement and follow it with GROUP BY. However, when you want to use GROUP BY first and then use WHERE on that output, you'll need a different function. This is where HAVING comes in. HAVING basically allows you to add a filter to your query instead of the underlying table when you're working with aggregate functions. That way, it only returns records that meet your specific conditions.
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0442c1d8-5f3d-47f0-81d1-933685d01b83">
+ This is where HAVING comes in. HAVING basically allows you to add a filter to your query instead of the underlying table when you're working with aggregate functions. That way, it only returns records that meet your specific conditions.
 
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2ba37a8f-3a8c-4fd3-81cb-3330be1ac8aa">
 Similarly, CASE returns records with your conditions by allowing you to include If/Then statements in your query. So, let's try to aggregate our data with subqueries and test out these new functions.
 
-Let's say we're working with the company that makes socks that we talked about earlier. We've been asked to calculate what percentage of the orders are fulfilled by each warehouse. Basically, we're interested in knowing which warehouses are delivering the most orders.
+Let's say we're working with the company that makes socks that we talked about earlier. 
 
-We've seen these tables before, but as a quick refresher, in the Orders table, we have columns such as Order ID, Customer ID, Warehouse ID, Order Date, and Ship Date. If we pull up the Warehouse table, we can check out its columns: Warehouse ID, Warehouse Alias, Maximum Capacity, Total Number of Employees, and the State where the warehouse is located.
+>> _To follow along with the instructor, you will need the Warehouse Orders dataset in BigQuery. If you didn't previously upload the CSV files for this dataset, follow the instructions in the_ [Optional: Upload the warehouse dataset to BigQuery](https://www.coursera.org/learn/analyze-data/supplement/HuXCc/optional-upload-the-warehouse-dataset-to-bigquery) _reading before you continue with this video._
 
-Before we start building the rest of our query, we'll want to alias our table names. As a reminder, aliasing is when you temporarily name a table or column in your query to make it easier to read and write. This example query is a little bit more complicated than the ones we've seen before, so aliasing will help save us some time.
+We've been asked to calculate what percentage of the orders are fulfilled by each warehouse. Basically, we're interested in knowing which warehouses are delivering the most orders.
 
-We'll start by aliasing the Warehouse table in our FROM statement. The FROM statement in this query is near the end, but we'll build this first so that we can use the alias everywhere else. We'll simplify it to just "Warehouse" for the rest of this query.
+<img width="383" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b4a2eee2-f6f6-4b1f-9b6e-ccb18defe3df">
+<img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/92e1a975-013f-480b-8ec8-663c31a6a446">
 
-We know that we're going to join these tables together, so let's add that while we're working on this part of the query. We're using a LEFT JOIN here because we want all the information from our Warehouse data, even if it doesn't show up in the Orders table. Then, we'll alias the Orders table as part of the statement.
+We've seen these tables before, but as a quick refresher, here's the Orders table, you can see the columns here, Order ID(order_id), Customer ID(customer_id), Warehouse ID(warehouse_id), Order Date(order_date), and Ship Date(ship_date). 
+<img width="276" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc403c0d-3022-4e6f-9491-7f16d4353933">
+If we pull up the Warehouse table, we can check out its columns: 
+<img width="441" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9227e910-4760-49c5-8ef9-97238db704d4">
+we have the Warehouse ID(warehouse_id), Warehouse Alias(warehouse_alias), Maximum Capacity(maximum capacity), Total Number of Employees(employee_total), and the State(state) where the warehouse is located.
 
-Now both of our tables have temporary names we can use, and we've already finished a JOIN statement. But before we can build the beginning of this query, let's go ahead and add our GROUP BY statement. After this JOIN, we'll GROUP these by the Warehouse ID and Name.
+Before we start building the rest of our query, we'll want to alias our table names. 
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6115e3bb-4c1e-4c1b-bb6c-c6cbbc7e4451">
+As a reminder, aliasing is when you temporarily name a table or column in your query to make it easier to read and write. This example query is a little bit more complicated than the ones we've seen before, so aliasing will help save us some time.
 
-Now we'll go back to the beginning of the query. We'll SELECT the Warehouse ID. Then we'll use CONCAT to combine the strings with the Warehouse's State and alias it as the Warehouse Name. Next, we'll use COUNT to get the number of orders per Warehouse.
+We'll start by aliasing the Warehouse table in our FROM statement. The FROM statement in this query is near the end, but we'll build this first so that we can use the alias everywhere else. 
+<img width="299" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d22e22fe-3ed0-4c20-9b9b-7033d8adce18">
+We'll simplify it to just "Warehouse" for the rest of this query.
 
-Then, we'll build in a subquery to pull the total number of orders placed across all warehouses. We'll input SELECT again and then write the subquery in parentheses. We'll put an asterisk after COUNT to indicate that we want to include everything from the Orders table. Finally, we'll close out the subquery and use AS to name this column "Total Orders."
+<img width="236" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b471592b-fde7-4b6a-9ff5-ac8c72525935">
+We know that we're going to join these tables together, so let's add that while we're working on this part of the query anyway. We're using a LEFT JOIN here because we want all the information from our Warehouse data, even if it doesn't show up in the Orders table. Then, we'll alias the Orders table as part of the statement.
 
-Now that our subquery logic is complete, we can use a CASE statement to create categories for our warehouses based on how many orders they fulfill. We'll represent these as percentages. You should notice COUNT in the statement a few times. We'll start by saying when the number of orders from our Orders table is less than or equal to 0.2, then the table will say "Fulfilled 0 to 20% of orders." We'll use WHEN again to indicate that when the number of orders is greater than 0.2 and less than or equal to 0.6, it'll say "Fulfilled 21% to 60% of orders." After that, we can use ELSE to have everything that doesn't meet the criteria of our CASE statement say "Fulfilled more than 60% of orders." Then we'll use END AS to name this column "Fulfillment Summary."
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3fb219c0-b7b0-44be-8ff6-085fa115fc3d">
+Now both of our tables have temporary names we can use, and we've already finished a JOIN statement. 
+<img width="522" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4abc2266-415c-4a57-9950-4a063d60cf43">
+But before we can build the beginning of this query, let's go ahead and add our GROUP BY statement. After this JOIN, we'll GROUP these by the Warehouse ID and Name.
 
-That brings us back to the portion of the query we've already written, but we're going to add a HAVING statement at the very end of this query. Our Warehouse table has warehouses that are currently being built, and we want to filter those out since they aren't fulfilling orders yet. We can use HAVING to only include warehouses that have at least one order.
+<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f3d762b-4d54-4298-889e-6774d463538e">
+<img width="565" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a9ca27f5-9eae-428b-a3e6-c6297c2f12da"> 
+Now we'll go back to the beginning of the query. We'll SELECT the Warehouse ID. Then we'll use CONCAT to combine the strings with the Warehouse's State and alias as the Warehouse Name. Then we'll use COUNT to get the number of orders per Warehouse.
 
-Now, before we execute this query, let's take a moment to look at the whole thing. We have an outer SELECT, a COUNT subquery, a CASE statement, a JOIN, and HAVING all wrapped into one query. We've built a really complex query, so let's run it to see the new table.
+<img width="575" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/efba1fcc-8226-423a-93d1-723141ddac7a">
 
-And there! Now we can easily identify what percentage of our company's total orders are being fulfilled by each Warehouse. This Warehouse has met our criteria, and we can see here in the Fulfillment Summary column the percentage categories we outlined in our CASE statement. Obviously, since we included a HAVING statement to specify only warehouses with at least one order, there aren't any warehouses currently under construction in this table.
+Next, we'll build in a subquery to pull the total number of orders placed across all warehouses. We'll input SELECT again and then write the subquery in parentheses. We'll put an asterisk after COUNT to indicate that we want to include everything from the Orders table. 
 
-That really complicated query we wrote created the specific table of data we can use to easily compare how these warehouses are performing. There you go! That's a quick taste of what it's like to work with subqueries and data aggregation. Clauses like HAVING and CASE, paired with subqueries, will help you build more and more complex queries, which lets you do more and more complex things in SQL.
-
-
-
+<img width="572" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1ab4ad5-c5af-46ab-ad4a-6af487a2bc03">
+Finally, we'll close out the subquery and use AS to name this column "Total Orders."
 
 
+<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a2a710af-06ff-41c3-b346-0f38cea1a068">
 
+Now that our subquery logic is complete, we can use a CASE statement to create categories for our warehouses based on how many orders they fulfill. We'll represent these as percentages. You should notice COUNT in the statement a few times. We'll start by saying when the number of orders from our Orders table is less than or equal to 0.2, then the table will say "Fulfilled 0 to 20% of orders." 
+
+<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5672ca6-d2a8-46ed-a40f-15d92bcf310f">
+And then, we'll use WHEN again to indicate that when the number of orders is greater than 0.2 and less than or equal to 0.6, it'll say "Fulfilled 21% to 60% of orders." After that, we can use ELSE to have everything that doesn't meet the criteria of our CASE statement say "Fulfilled more than 60% of orders." 
+<img width="596" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1a81027-7935-4ef0-ab0a-190d551c72ab">
+<img width="592" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc38978d-198e-48dc-afb3-6a04306740cb">
+
+Then we'll use END AS to name this column "Fulfillment Summary."
+
+<br>
+
+That brings us back to the portion of the query we've already written, but we're going to add a HAVING statement at the very end of this query. 
+<img width="595" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56629591-aa43-4f04-ab22-a3cb9cc14516"> 
+Our Warehouse table has warehouses that are currently being built, and we want to filter those out since they aren't fulfilling orders yet. We can use HAVING to only include warehouses that have at least one order.
+
+Now, before we execute this query, let's take a moment to look at the whole thing.
+
+<img width="583" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/00aa81a4-e6c4-47e7-a7f7-13ccc475e378">
+<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdd44541-7a1b-43a5-aa1f-4c731c4f0063">
+<img width="589" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/84ed0c14-c58e-4870-8c35-f5ed5cfc634b">
+ We have an outer SELECT, a COUNT subquery, a CASE statement, a JOIN, and HAVING all wrapped into one query. We've built a really complex query, so let's run it to see the new table.
+
+<img width="560" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/884da36e-f89e-415e-b239-55762ac3bd53">
+And there! Now we can easily identify what percentage of our company's total orders are being fulfilled by each Warehouse. 
+
+<img width="491" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f843527-08c5-4ea2-b3b9-17e53552ffe1">
+This Warehouse has met our criteria, and we can see here in the Fulfillment Summary column the percentage categories we outlined in our CASE statement. Obviously, since we included a HAVING statement to specify only warehouses with at least one order, there aren't any warehouses currently under construction in this table.
+
+That really complicated query we wrote created the specific table of data we can use to easily compare how these warehouses are performing. There you go! That's a quick taste of what it's like to work with subqueries and data aggregation. 
+
+<img width="442" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e4194e4d-a958-4e9f-aabc-e1c7c93cdc3a">
+Clauses like HAVING and CASE, paired with subqueries, will help you build more and more complex queries, which lets you do more and more complex things in SQL.
 
 
 
@@ -839,16 +889,14 @@ That really complicated query we wrote created the specific table of data we can
 
 
 ### Justin: Where data analysis takes you
+Hi, I'm Justin. I work here at Google in the Google Cloud space. I lead a small team of data analysts who answer business problems for our executive team. The first thing I would tell you about my journey to analytics was, it was not direct. I came to Google three years ago and I have been doing data analytics and I've really been enjoying that role. It's tied together this through line of excitement about data and answering questions that have an impact. 
 
+<img width="494" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/186dfd89-db64-4399-9ffd-ec7092a493b4">
+Your career path is not always straightforward. Maybe data analytics won't be my final destination. But what I would say is just keep changing little by little, figure out what's exciting about your role right now, in my case, it was, I loved avoiding politics and coalition-building and really just bringing better facts and better insights to really motivate decisions. 
 
+So figure out what you like about your current role, your current job, and then, figure out what different role could you take that would build on that, but maybe get you more of what you like. Be curious. The number one skill is really just asking why and then going and trying to answer that question. It will lead you down along whether it's Wikipedia to understand this model there is someone usually saying, "Why did they use that model?" You go and look up that model and sort of follow that thread. Or there's so many great resources for different languages, if you want to understand SQL. There's so many great tools, but I guess the number one thing is just sort of follow your curiosity. 
 
-
-
-
-
-
-
-
+When I'm reviewing resumes, the first thing obviously I'm looking for is those core skills, the ability to analyze data, demonstrate it, experience with some of the tooling we use. But I'm also looking for real passion in answering questions. Example is where someone's really dug in and tried to understand the why and they just kept asking, "Why is this happening, why is this happening?" and really dig in.
 
 
 
