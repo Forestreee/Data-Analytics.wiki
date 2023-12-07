@@ -363,29 +363,174 @@ The SUMPRODUCT function saved us from having to multiply each individual revenue
 
 ## Pivot...pivot...pivot...
 ### Start working with pivot tables
+Hey, there. By now, we've learned a lot about functions and formulas. They are very helpful tools for your toolbox and great for finding shortcuts to complete calculations. But there's another tool out there that does some of the same things in a spreadsheet: the pivot table. 
+
+<img width="401" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d6d37a8-9372-42f5-b79b-83089af19647">
+As a quick reminder, pivot tables let you view data in multiple ways to find insights and trends. We've talked before about how pivot tables help with cleaning and organizing your data including sorting and grouping data. But pivot tables can also help with calculations. For example, they're great for quickly calculating sums and averages. 
+
+Let's revisit our movie data set to show you how pivot tables and calculations worked hand in hand. Earlier, we summarized and organized this data in pivot tables. We'll do that here too. But in this case, the organization is a bonus to using pivot tables for calculations. You can do these steps in Excel as well, though some of the steps might look different. If you're using Excel, you can check out the reading after this video for more details about pivot tables and Excel spreadsheets. 
+
+>> Would you like to follow along with the instructor using the same spreadsheet? To use the template for the spreadsheet, click the link below <br> 
+[Movie Data Starter Project](https://docs.google.com/spreadsheets/d/1FLaUmMn62YlHYihV6pK1DJqWcFYCnuoqoxFWmm_o5b0/template/preview)
+
+<img width="534" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6b1efca5-5fec-4241-9f9e-2bb9d18e104e">
+In this example, your manager ask you to find some trends to help them think through new movie ideas using revenue calculations. This spreadsheet has data about movies from several years ago. So it probably wouldn't be as useful right now. Still, the steps we take to analyze the data absolutely apply then and now. So let's get into it. 
 
 
+> First, we need to find out how much revenue was generated each year.
+
+> A pivot table is a good way to organize this. So we'll build a pivot table to show this. 
+
+> In our pivot table, we can also find the average revenue per movie.  
+
+> We can then check our findings for some possible trends. 
+
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/64a5e386-33af-4af1-995b-6e32798b7be0">
+<img width="451" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba38fc31-0249-4227-aa57-a785a06378ce">
+We'll start by finding the revenue generated each year. This gives us the release date for each movie in column B and the box office revenue in column N. 
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5d32e7da-bdd2-4526-abb9-344f39a06ba0">
+Instead of reorganizing the table by year and building a formula to calculate the revenue per year, we'll create a pivot table. 
+
+>> The menu option has slightly changed. To insert a pivot table select Insert and Pivot Table.
+
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/51b3c315-6350-450a-8f9e-8b9ac6424a4f">
+<img width="374" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8ca5ed24-ff00-4227-9800-cf9ab3aeeab5">
+
+Well, at the pivot table in a new sheet keeping the data range of cell A1 to cell N509.
 
 
+Adding a new sheet is especially helpful when working in a large dataset like this. It helps keep our calculations together in one place and separate from the rest of the data. 
+<img width="578" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/32d02db7-1224-403e-8e00-adb104f18c97">
+We'll rename this sheet **revenue** to call out where our calculations are, both for ourselves and for anyone else on our team who might need our analysis. 
+
+<img width="268" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1282a571-6486-4746-a348-f0343b676d1f">
+<img width="206" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/193ac06e-8ee6-4791-a02a-b7f9af1b377e">
+Now we can build our pivot table, starting with the rows. We'll sort the rows by release date to find out the revenue for each year. You might notice this creates a row for every date on which one or more movies in this dataset was released. 
+
+<img width="316" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ae7d9e4c-f58d-44fb-a9b3-d1275b6f5c4c">
+<img width="387" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c0c3d52-9b6b-47c5-b094-6182ff5e7785">
+<img width="279" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ea99d92e-fc63-441e-a1af-07b2beee4d89">
+Since we only need the years, we'll right-click in one of the cells in the release date column to create a pivot date group and group by year. Now we have rows, one for each year in which these movies were released. 
+
+>> <img width="675" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2c5345de-1a03-4b98-ac1a-b905b30a5746">
+
+<br> 
+
+<img width="213" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9b7b63b2-7a50-4436-8f7f-c15c20f862e3">
+Next, we want to work with the values. Well, at the box office revenue data here. 
+<img width="353" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1bcbcb12-2016-4410-90b9-42fa7eb3ee59">
+This populates the columns next to the release dates with the total box office revenue and each year. 
+<img width="230" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/34f4c375-3d74-4bc8-910f-9ca6d63d63b9">
+These calculations are automatic because the pivot table is already set to summarize the data using the sum function. So no need to change this setting.
+
+<img width="226" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4fde3ca2-c4b2-46a3-a9fc-a6e79d583307">
+<img width="231" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bcdfdad1-36a9-4727-bcef-44f4a3ee7121">
+ There are other functions and the summarized by menu though, such as min for the minimum amount of revenue each year and count for the number of movies that generated revenue in each year. 
+
+>> <img width="911" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1416dafd-95e5-44cb-9ff1-2ec78b1b00ab">
 
 
+Okay, let's check out what we've got here. 
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7e819c72-223a-4f67-875b-0ea902b5f12a">
+<img width="394" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3410c1c4-1174-40a2-adfe-f5d320f50a6e">
+This data shows that 2014 have the highest revenue, while 2016 have the lowest. 
+
+This might be useful information, but finding the average revenue per movie would most likely be more useful since there was a different number of movies released each year. So we'll add another column for the average revenue earned by each year's movie. 
+<img width="562" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2cce7c32-49d3-4b58-b032-ad684668e831">
+We can do this in the same pivot table. We'll add another value and change the function that we use to summarize from sum to average.
+
+<img width="517" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8825a40f-4281-4402-a863-f1e4e637e3d9">
+The average function gives us the average revenue per year for the movies in the dataset.
+<img width="523" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/76852ad1-f768-4960-b90f-2eafd248c1e0">
+We can see that the average revenue in 2015 was much lower than the other years. <br>
+<br>
+Since this data stands out so much, let's keep exploring to find out why. Taking your analysis to another level like this is a sign of a great analyst. When you're in your job, you want to answer the questions that your manager and stakeholders ask. But you also want to answer the ones that come up while you're doing your analysis. So let's try to figure this out. 
 
 
+<img width="236" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/db232a8c-8832-4654-87d8-3efddb3cf67a">
+First, we'll know how many movies from each year were included in the dataset, we'll add a new value and use the count function this time.
+<img width="536" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19d28fe3-c0d8-449f-83c7-56dfaea9cea1">
+This shows us that there are more movies in the data set from 2015 than from any other year. But 2015 still has the second lowest total box office revenue. 
+This could mean a few things. It's likely that a lot of the movies from 2015 just didn't earn much revenue compared to the other years, which would bring down the overall average revenue. Even if the total revenue remained on par with the other years. 
 
+We'll explore just this one possibility here. But you can always go further when you analyze data in your own job. It will depend on your objectives and the questions you need to answer. 
 
+<img width="535" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/22537ef8-d2bb-4961-a1e6-073f30a784aa">
+<img width="537" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/be6a2693-9204-44e9-885c-2f72e23f3155">
+<img width="560" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ad3994f3-ea00-49af-aa2c-5a784c47de13">
+For now let's copy and paste our pivot table so we can test our hypothesis.
 
+<img width="587" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d6a5380c-47ba-41c0-9ec7-57b13ee5e75f">
+<img width="458" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a2001be9-8944-44ca-8efb-52265f83acc1">
+We'll rename the columns and our copy table to differentiate them from our original table. We'll name them based on the data we'll be looking at, which I'll explain in the next video.
+
+Now our copied pivot table is ready for us to test our hypothesis. Next, we're going to use filters to find out how many movies earned less than $10 million revenue in 2015. Then we'll also create a calculated field to determine what percentage of the total movies from that year they represent. I'll be here when you're ready to learn more about pivot tables.
 
 
 
 ### Pivot tables continued
+Welcome back. In the last video, we created a pivot table of movie data and revenue calculations to help our manager think through new movie ideas. We used our pivot table to make some initial observations about annual revenue. We also discovered that the average revenue for 2015 was lower than other years even though more movies were released that year. We hypothesized that this was because more movies that earn less than $10 million in revenue were released in 2015. To test this theory, we created a copy of our original pivot table. Now we are going to apply filters in calculated fields to explore the data more. Let's get started. 
+
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9d837bd4-07ab-43fc-b9a6-d93a96839d70">
+<img width="564" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5cab4bd9-2f01-45ca-abec-bc9c8eb80b7d">
+<img width="563" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/65c74b39-77f8-41d7-94e2-435c7c849412">
+You all remember that the filter option lets us view only the values we need. We'll select a cell in our copied pivot table and add a filter to the box office revenue column. The filter will then be applied to the entire table. When we open the status menu, we can choose to filter the data to show specific values.
+
+<img width="564" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/399d18c5-aa82-43ca-80ae-4cb23a08a4dd">
+<img width="561" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f235d1ac-7825-41d4-9ee3-b436f9805ea1">
+<img width="557" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3ce045fd-0e48-4038-aa8e-1c1cd14d973b">
+But in our case, we want to filter by condition so we can figure out how many movies in each year earn less than $10 million. The condition we'll use in our filter is less than and our value will be $10 million which is why we renamed these columns earlier. We'll type our number in a dollar and cents format so the condition matches the data in our pivot table. This might not be necessary, but it prevents potential errors from happening. 4
+
+<img width="562" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f9415b7f-675b-4fcb-bd03-6296233b6486">
+Now we know that 20 movies released in 2015 made less than $10 million. This seems like a high number compared to the other years. But keep in mind, there were more movies from our data set released in 2015. 
+
+<br>
+
+Before we move on, let's use a calculated field to verify our average because it was copied from another pivot table before we filtered it. That way we can check that it's correct. 
+
+<img width="563" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0d5edb04-c1e4-4e71-8841-69ecf2c44dd0">
+<img width="560" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/31fc628a-3a47-449d-8adb-831d31edbd1d">
+<img width="559" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d84417c7-5dfd-4a4c-bde8-e729f0d94b91">
+We'll create a customized column called a calculated field using our values menu.
+
+<img width="498" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6edb12ee-8b8c-42de-829c-770eba8640ec">
+ A calculated field is a new field within a pivot table that carries out certain calculations based on the values of other fields. You can do this in Excel too using field settings and the create formula menu. 
+
+<img width="202" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d08c602c-5bae-4750-9f22-b4c06350b227">
+<img width="196" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/39f7353b-32e2-4f1f-9f45-1ec764fe41fa">
+For the formula in our calculated field, we'll use the sum function and divide the sum of the box office revenue data from our original table by the count of the same data. 
+
+<img width="491" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/72b14ed4-d364-4926-a372-4363450eb710">
+<img width="500" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0fb343d3-0d79-4dc2-9f7f-c5f526fb48ff">
+Because we applied our filter to this pivot table earlier, this formula will only return the average revenue of movies under $10 million. That worked.
+
+ We were able to check the accuracy of some of our data before analyzing it. Always a good thing. But it's still difficult to tell how much of an impact these lower earning movies had on the average revenue. 
+
+<br>
+
+Let's run a quick formula to find the percentage of movies for each year that earned less than $10 million. This will make it easier to compare from year to year. Instead of a calculated field, we'll add this as a formula in a new column, that way we can pull data from both of our pivot tables. 
+
+<img width="373" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a264b83-1550-4e36-9579-1e78df8aabbc">
+We'll put a header for our table in cell G10 and name it percent of total movies.
+<img width="348" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/57183bff-8b4b-4f7d-b265-864a07f9eb97">
+ Then we'll add our formula to the next cell in the column. Divide the number of movies in the copy table by the number of movies in the original table. 
+<img width="368" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0cbf1570-26bb-439f-850b-272b66fbfdcb">
+Then we'll use the fill handle in the cell with a formula and drag it to apply the formula to the rest of the years. 
+<img width="384" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bf1e78f7-a8bc-4e42-b332-a0a4cab42b56">
+Finally, we'll format these numbers as percentages. 
+
+<img width="363" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c718d72b-54dc-4eff-8795-2304266e5fda">
+Now our analysis shows that 16 percent of the movies released in 2015 earned less than $10 million of revenue. The other years are all close to 10 percent. This is one possible explanation for why the average revenue is comparatively low in 2015. 
+
+<br>
+
+In real life, we'd most likely need to take our analysis even further depending on our goals. But for now, we're all set. You've learned how you can use pivot tables to perform data calculations. It will take practice, but pivot tables are worth it because they do more than calculate. They organize and filter data too. 
+
+<img width="149" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d86d2d07-2908-4f28-bb14-ea8fc9bdf1b1">
+Together we've covered functions, formulas, and pivot tables. All great tools to use in analysis. With practice and experience, it will feel like you've used them forever. Just take your time getting to know how they work. Keep exploring these videos and the readings. Great work.
 
 
-
-
-
-
-
-
+> <img width="897" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0282f928-a2fb-41a5-b2e6-f7afbad5c8cf">
 
 
 
