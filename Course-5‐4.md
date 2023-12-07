@@ -589,13 +589,51 @@ Together we've covered functions, formulas, and pivot tables. All great tools to
 
 ## Learn more SQL calculations
 ### Queries and calculations
+By now, you probably know that there's more than one way to do the daily task of a data analyst. Calculations are no exception. As we've shown in earlier videos, you can complete the same calculations in lots of different ways in spreadsheets. You can also complete them using SQL. 
+
+In this video, we'll give you an overview of how SQL calculations compare to spreadsheet calculations. Let's look at the arithmetic operators that are used in both spreadsheets and SQL. 
+
+<img width="515" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/844ba031-464a-46b8-a764-a80eaca7a34a">
+An operator is a symbol that names the type of operation or calculation to be performed in a formula. 
+
+<img width="186" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/86c813eb-6073-43bb-ad46-d669956e8587">
+As you learned earlier, the four basic arithmetic operators in spreadsheet formulas are the plus sign for addition, the minus or hyphen for subtraction, the asterisk for multiplication, and the forward slash for division. These same operators calculate data in the same way when writing queries in SQL. The operators are embedded in the queries when pulling data from a database. Just like spreadsheet formulas, there's a few different ways to perform calculations using queries. 
+
+Let's look at the syntax for one possible query.
+
+<img width="419" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/33dc85b8-d9d4-4a4e-b0e0-4ec7665527ce">
+ The syntax of a query is its structure. It should include all the specific details of the data you want to pull into a new table where those details should be placed. 
+
+<img width="347" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/50367ced-ed9a-45ef-b4bd-b73363ff320e">
+If you want to add values from two columns of a table, you start with the SELECT command, followed by the name of your first column, then the name of your second column. Then you'd add the names of both columns with a plus sign between them. After that, you'd type AS followed by the name you'd like to give the column with the added totals. Finally, you then complete your query by typing FROM and then the name of the table that you're pulling the data from. 
+
+<img width="408" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdb35273-f858-4fb9-8284-a971f6c2bb0f">
+Running this query would get you a table showing the two columns whose values are being added together plus a new column showing the sums of those values. The operator in this query is a plus sign since values are being added. 
+
+If you needed to subtract, multiply, or divide, you'd follow the same steps using the appropriate operators. If you need to use more than one arithmetic operator in a calculation, you'd use parentheses to control the order of the calculations. 
+
+<img width="507" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95b4210f-81ff-43fa-b706-386d423e011c">
+If we included column C in our query, we could place parentheses around column A plus column B. We then add an asterisk if we're multiplying followed by column C. 
+
+<img width="518" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/34e20368-a621-40e2-b8e0-a781e2af023e">
+This query would return in a new column, the sum of the values in column A and B multiplied by the values in column C.
+
+ Now, let's say you **only wanted the remainder from a division calculation**. Well, you need a different operator for this, the modulo operator. 
+
+<img width="546" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4cf21fdc-b1da-4af5-93af-6fecdd9b76b3">
+The modulo operator is represented by the percent symbol. This is an operator that returns the remainder when one number is divided by another. 
 
 
+In a spreadsheet, you could complete the same calculation using the MOD function. This brings us to another similarity between calculations in spreadsheets and SQL. A lot of times, you can use functions instead of operators to complete calculations. 
+<img width="377" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6bf70019-8c9c-4e8a-8bd5-797821064097">
+For example, the SUM function can complete addition problems in spreadsheets and SQL. The AVERAGE function in a spreadsheet is the same as the AVG function in SQL. They both return the average value of a set of numbers. In SQL, these functions are considered aggregate functions because they perform a calculation on one or more values and return a single value. 
+
+You'll learn more about how they're used with the GROUP BY command in a query soon. Those are the basics of SQL calculations. Knowing how to write a query for a calculation is a good first step. Stay with us, and you'll learn more about calculations in SQL. Bye for now.
 
 
+> <img width="913" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a80c3ae0-aa2f-43da-9f9a-43115ee7340f">
 
-
-
+> <img width="741" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/76050679-5e7b-41f5-a66d-fd6ed48ed75d">
 
 
 
@@ -611,18 +649,93 @@ Together we've covered functions, formulas, and pivot tables. All great tools to
 
 
 ### Embedding simple calculations in SQL
+Hi again! Earlier, we showed you how to perform calculations in SQL. There are a few different ways, and embedding them in queries is a very useful one. When you include a calculation in a query with other commands, you can do more work faster. Here's a basic query syntax that we talked about:
+
+<img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/db43884b-a382-4657-b968-076fddbb61de">
+```
+SELECT column1, column2, (column1 / column2) AS new_column
+FROM table_name;
+```
+we start with SELECT, and then the names of the columns we want to use in our calculations. Then we add in calculation details, including an operator like a forward slash for division. Next, we type AS, followed by the new column's name to label the column with the calculated values. Finally, we end our query with the FROM command and the name of the table that we're pulling data from.
 
 
 
+Now, let's take it to the next level with some embedded calculations that uses syntax like this one. Even better, we'll do this with some data about avocados. Sorry, those of you aren't avocado lovers like me. Okay, Let's started. Feel free to continue watching to show you the steps using bigquery. If you're joining us, open up your tool of choice for using SQL. Be sure to look through the instructions and the reading right before this video to help you get started. Okay, data is already loaded so we can jump right in.
 
 
+<img width="609" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b38481b-29cf-4d7d-bbe5-58a2a0797268">
+Our goal is to find out the total number of bags of avocados on each date at each location using this data. There's already a column that shows us the total, but we want to make sure we understand how that total is calculated. 
+
+We want to make sure that the total column is just small, large, and extra-large bags added together. So, we'll add the values in those three columns together in our query and then compare them to the total bags column in the dataset.
+
+<img width="123" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/63e3fd47-bc1f-4fd6-b59d-a1bf99c82a3d">
+Let's start with the SELECT command, where we pull certain columns from the table. After SELECT, we'll list the column names: Date, Region, Small_Bags, Large_Bags, XLarge_Bags, Total_Bags. We'll use underscores in column names to avoid potential issues with spaces.
 
 
+<img width="483" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6a6a02eb-7659-429e-878b-f0b7e58c223c">
+Underscores are the lines used to underline words and connect text characters. Using spaces can confuse certain servers and applications, so using underscores instead helps avoid potential issues while keeping the names readable.
+
+<img width="372" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8e1ff07d-a61c-49bb-b3c7-a494b701d5ae">
+Now, we'll add the calculation to the query using the names of the three columns with plus signs between them: Small_Bags + Large_Bags + XLarge_Bags. Since we want this calculation in a new column, we'll use the AS command to name the column Total_Bags_Calc. We've added the word "calc" so we can compare the columns.
+<img width="366" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/313582cb-461c-428d-a8ba-f8c5dad7da96">
+
+Now, we'll finish our query with **FROM** and the name of the dataset and subset we're pulling from: avocado_data.avocado_prices.
+
+
+>> <img width="926" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/133e4b29-4e24-410b-b94d-bccba3ff0a54"> <br>
+**personal project name**.avocado_data.avocado_prices <br>
+ref: ["Optional: uploading the avocado dataset to BigQuery."](https://www.coursera.org/teach/analyze-data/gawUVgp9EeuyHQ758rw-Yw/content/item/supplement/7Khvl)
+
+
+<img width="600" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba3d5390-b4dc-4250-bb98-a57c07ae0ab3">
+<img width="592" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/43c7c6ce-1f6e-401c-b70e-334dbca72e61">
+
+Let's run the query. In the "total_bags_calc" column, the data shows the sum of each date for the number of small, large, and extra-large bags of avocados sold at each location. If we compare this to the "total_bags" column, we learn that the values are the same. This lets us know that the data we want to use is the right data. 
+
+<br>
+
+Now that we have verified the total number of bags, we can use those values in another query. We need to find what percent of the total number of bags were small bags. This information might help stakeholders make decisions on how to package avocados or which size bag to run a sale on. Our job is to get that information to the stakeholders, so we'll set up a new query.
+
+<img width="311" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3936a582-b29b-4731-a66f-71b8aa7bb573">
+For this new query, we'll select the date, region, total_bags, and small_bags columns. Next we'll set up a new column starting with our calculation. To find the percentage of small bags, we need to first divide the number of small bags by the number of total bags using a slash as the operator. We'll put this part of the calculation in parentheses, and then multiply the result by 100. We'll use the AS command to name this new column "small_bags_percent."
+We'll put this part of the calculation and parentheses to let the server know that this calculation should be performed first. Then we'll multiply this total by a 100 using an asterisk as our operator. Multiplying by 100 gives us a value that's a percentage instead of a decimal. Percentages usually make it easier for people to understand quickly when you share results with them. We'll use the AS command to name this new column Small_Bags_Percent. Then we'll add from and the name of the set we're pulling from(avocado_data.avocado_prices), and we'll run our query. 
+
+<img width="514" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3c8703ed-379e-402f-87a9-5e933830ccd4">
+Oops, we got an error in our results, it says that we can't divide by zero. Since we're finding percentages dividing by 0 won't work, this means that somewhere in the data set there's a total bags equal to zero. We'll have to fix this in our query. 
+
+<img width="322" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/35d6028f-7f4d-4288-805b-3810f7859eac">
+We can fix this using the WHERE command. WHERE lets us add a condition to our calculation. So after we type where, we'll type Total_Bags followed by a less than sign and then a greater than sign(<>). These symbols tell the server that the values were calculating should not be equal to the value we specify. In this case, that value is zero, so we'll add a zero to our query. 
+
+<img width="472" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/07e3639f-e0e3-4368-8888-0c34adca1f1c">
+Now, when we run the query you'll notice our new column shows the percent of small bags in the total bags count. 
+
+<img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/714d5efb-6723-4a03-82fd-c811a1c0cecc">
+We get the same results if we use an exclamation mark followed by an equal sign in place of the less than and greater than signs. 
+<img width="505" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0db2b5c1-6a7e-43d5-9874-ed489b4c8908">
+Know that this is one way for doing it. But there are functions such as safe DIVIDE that also allow you to avoid this error.
+
+ Those are just a couple of examples to get you started, but with SQL, you can complete just about any calculation you want during your analysis. Embedding the calculations in your queries will help you keep your analysis organized while getting your results. The calculation methods we showed you here are just the beginning so look for more coming up. See you soon!
+
+> <img width="892" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/38ee9f85-37c3-4df5-a8c7-3aa88f84bee6">
+
+> <img width="904" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdd71f1b-785f-4321-b6c1-d178cdf588b5">
 
 
 
 ### Calculations with other statements
+Hey, good to see you! As a data analyst, you'll find that your calculations come in all shapes and sizes. Earlier, we showed you how to do some of the more basic calculations in SQL. While basic calculations are great, sometimes you'll need to group data before completing calculations. The GROUP BY and ORDER BY commands help you do this. These commands are usually paired with aggregate functions like SUM or COUNT. We'll show you how you can use these commands and functions to calculate and summarize data from groups of rows in a table.
 
+Let's explore the GROUP BY command first. GROUP BY is a command that groups rows that have the same values from a table into summary rows. The GROUP BY command is used with SELECT statements, and a basic SELECT FROM or SELECT FROM WHERE query group comes at the end of the query.
+
+Alright, let's try using GROUP BY. We'll work with a database with data from a bike-sharing system. We want to find out how many rides people took on these bikes per year. This data has several columns, but for this task, we only need the start time column. Since this dataset is not organized by date and the start time column isn't organized by year, we'll need to include steps in our code to organize it. We also want the total number of rides each year, so we'll need to include a calculation in our query for this. Depending on the questions we've been tasked with answering, this might be the first step of many in our analysis.
+
+We'll start our query with the SELECT command. We'll then add EXTRACT to our query. The EXTRACT command lets us pull one part of a given date to use. We'll extract the year from the start time column. To do this, we'll add an open parenthesis followed by YEAR, which lets the server know the part of the date we need. Then, we'll add the FROM command and start time so we can get the year from all of the start times in that column. We'll close the parentheses and then use AS and the word "year" to name the column we're creating.
+
+On the next line of our query, we'll use the aggregate function COUNT, followed by an asterisk in parentheses. This will count the bike rides in the start time column, using the asterisk to make sure that all the start times are counted in the data. Then, we'll name our column "number_of_rides" with underscores between each word. Instead of spaces, we'll add FROM and the database we're pulling from. In this case, that's **bigquery-public-data.new_york_city.citibike_trips**.
+
+And here's our GROUP BY command. We'll use this to group the data by year. So, type GROUP BY followed by year. We can further organize our results by using the ORDER BY command. Adding this after GROUP BY orders the results. We'll add year to order the data by year. It's good to know that by default, ORDER BY sorts data in ascending order. Now we can run our query to get the results. The years are ordered starting with 2013 and ending with 2016. If we want to change this to descending order, we can add the keyword DESC to the end of the query and run it again.
+
+But whichever order you use, the GROUP BY and ORDER BY commands are great for helping us complete and organize a calculation for our analysis. This is one way to include calculations when aggregating data, and it's just one of many ways that SQL helps keep your analysis running smoothly and moving forward. There's still more to come on calculations and SQL. Coming up, we'll learn more about data validation. See you soon!
 
 
 
