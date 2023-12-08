@@ -723,26 +723,58 @@ Know that this is one way for doing it. But there are functions such as safe DIV
 
 
 ### Calculations with other statements
-Hey, good to see you! As a data analyst, you'll find that your calculations come in all shapes and sizes. Earlier, we showed you how to do some of the more basic calculations in SQL. While basic calculations are great, sometimes you'll need to group data before completing calculations. The GROUP BY and ORDER BY commands help you do this. These commands are usually paired with aggregate functions like SUM or COUNT. We'll show you how you can use these commands and functions to calculate and summarize data from groups of rows in a table.
+Hey, good to see you! As a data analyst, you'll find that your calculations come in all shapes and sizes. Earlier, we showed you how to do some of the more basic calculations in SQL. While basic calculations are great, sometimes you'll need to group data before completing calculations. 
 
-Let's explore the GROUP BY command first. GROUP BY is a command that groups rows that have the same values from a table into summary rows. The GROUP BY command is used with SELECT statements, and a basic SELECT FROM or SELECT FROM WHERE query group comes at the end of the query.
+<img width="133" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1bb5063d-b0cc-4a48-9421-764ba896e3d9">
+The GROUP BY and ORDER BY commands help you do this.
 
-Alright, let's try using GROUP BY. We'll work with a database with data from a bike-sharing system. We want to find out how many rides people took on these bikes per year. This data has several columns, but for this task, we only need the start time column. Since this dataset is not organized by date and the start time column isn't organized by year, we'll need to include steps in our code to organize it. We also want the total number of rides each year, so we'll need to include a calculation in our query for this. Depending on the questions we've been tasked with answering, this might be the first step of many in our analysis.
+<img width="113" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ad7470b3-d1bc-4de7-b08c-5d5ae14d87ab">
+ These commands are usually paired with aggregate functions like SUM or COUNT. We'll show you how you can use these commands and functions to calculate and summarize data from groups of rows in a table.
 
-We'll start our query with the SELECT command. We'll then add EXTRACT to our query. The EXTRACT command lets us pull one part of a given date to use. We'll extract the year from the start time column. To do this, we'll add an open parenthesis followed by YEAR, which lets the server know the part of the date we need. Then, we'll add the FROM command and start time so we can get the year from all of the start times in that column. We'll close the parentheses and then use AS and the word "year" to name the column we're creating.
+Let's explore the GROUP BY command first. 
+
+<img width="583" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a3e0af9d-05c2-4633-9b28-4ddc37f7806d">
+GROUP BY is a command that groups rows that have the same values from a table into summary rows. 
+<img width="144" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8dc77abe-6004-45ef-b29e-8c18e78a7a7e">
+The GROUP BY command is used with SELECT statements, and a basic SELECT FROM or SELECT FROM WHERE query group comes at the end of the query.
+
+Alright, let's try using GROUP BY. We'll work with a database with data from a bike-sharing system. We want to find out how many rides people took on these bikes per year. 
+
+>> <img width="932" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/32402fee-a255-4612-82b6-9065f3884cea">
+
+<img width="635" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/151f1cf6-0292-43d3-b206-33254b283178">
+This data has several columns, but for this task, we only need the start time column. Since this dataset is not organized by date and the start time column isn't organized by year, we'll need to include steps in our code to organize it. We also want the total number of rides each year, so we'll need to include a calculation in our query for this. Depending on the questions we've been tasked with answering, this might be the first step of many in our analysis.
+
+<img width="203" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b8f96956-3558-44f8-aae9-c6e223fa9b04">
+We'll start our query with the SELECT command. We'll then add EXTRACT to our query. 
+
+<img width="505" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a7635cce-3df6-444b-b0e7-3b2ad184df5d">
+The EXTRACT command lets us pull one part of a given date to use. We'll extract the year from the start time column. 
+
+
+<img width="368" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/79731fdc-d0ac-4ddb-ac90-b53ab435cece">
+
+To do this, we'll add an open parenthesis followed by YEAR, which lets the server know the part of the date we need. Then, we'll add the FROM command and start time so we can get the year from all of the start times in that column. We'll close the parentheses and then use AS and the word "year" to name the column we're creating.
 
 On the next line of our query, we'll use the aggregate function COUNT, followed by an asterisk in parentheses. This will count the bike rides in the start time column, using the asterisk to make sure that all the start times are counted in the data. Then, we'll name our column "number_of_rides" with underscores between each word. Instead of spaces, we'll add FROM and the database we're pulling from. In this case, that's **bigquery-public-data.new_york_city.citibike_trips**.
 
-And here's our GROUP BY command. We'll use this to group the data by year. So, type GROUP BY followed by year. We can further organize our results by using the ORDER BY command. Adding this after GROUP BY orders the results. We'll add year to order the data by year. It's good to know that by default, ORDER BY sorts data in ascending order. Now we can run our query to get the results. The years are ordered starting with 2013 and ending with 2016. If we want to change this to descending order, we can add the keyword DESC to the end of the query and run it again.
+And here's our GROUP BY command. We'll use this to group the data by year. So, type GROUP BY followed by year. We can further organize our results by using the ORDER BY command. Adding this after GROUP BY orders the results. We'll add year to order the data by year. It's good to know that by default, ORDER BY sorts data in ascending order. 
 
-But whichever order you use, the GROUP BY and ORDER BY commands are great for helping us complete and organize a calculation for our analysis. This is one way to include calculations when aggregating data, and it's just one of many ways that SQL helps keep your analysis running smoothly and moving forward. There's still more to come on calculations and SQL. Coming up, we'll learn more about data validation. See you soon!
+<img width="325" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/88086c2f-548a-4345-8752-add274c434dc">
+Now we can run our query to get the results. The years are ordered starting with 2013 and ending with 2016. 
 
+<img width="352" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b0c3f5dd-ae47-4c96-ac00-53947f9fa797"> 
+<img width="330" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f013f603-fb86-40f2-a031-a90784ecba6d">
 
+If we want to change this to descending order, we can add the keyword DESC to the end of the query and run it again.
 
+But whichever order you use, the GROUP BY and ORDER BY commands are great for helping us complete and organize a calculation for our analysis. This is one way to include calculations when aggregating data, and it's just one of many ways that SQL helps keep your analysis running smoothly and moving forward. There's still more to come on calculations and SQL.
 
+ Coming up, we'll learn more about data validation. See you soon!
 
+> <img width="925" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7ec38ee5-51f7-499f-ad1d-fd5bebb3b816">
 
-
+> <img width="903" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b06cb08d-fbf3-4067-bf43-150a5d51cd3e">
 
 
 
@@ -791,12 +823,72 @@ But whichever order you use, the GROUP BY and ORDER BY commands are great for he
 
 ## The data-validation process
 ### Check and recheck
+Hi, again. Earlier, we covered data validation, a spreadsheet function that adds drop-down lists to cells. Using data validation lets you control what can and can't be entered into your worksheet. One of its uses is protecting structured data and formulas in your spreadsheets.  
+
+<img width="580" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f0f56691-22f7-4dc4-b770-357899e6ef5d">
+But as useful as it is, the data validation function is just one part of a larger data validation process. This process involves checking and rechecking the quality of your data so that it is complete, accurate, secure, and consistent. 
+
+While the data validation process is a form of data cleaning, you should use it throughout your analysis. If this all sounds familiar to you, that's good. Ensuring you have good data is super important. And in my opinion, it's kind of fun because you can pair your knowledge of the business with your technical skills. This will help you understand your data, check that it's clean, and make sure you're aligning with your business objectives. In other words, it's what you do to make sure your data makes sense.
+
+Keep in mind, you'll build your business knowledge with time and experience. And here's a pro tip. Asking as many questions as possible whenever you need to will make this much easier. 
+
+<img width="644" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1081a3f0-47ad-46c4-bc69-372b9e8386fb">
+Okay, let's say we're analyzing some data for a furniture retailer. We want to check that the values in the purchase price column are always equal to the number of items sold times the product price.
+
+<img width="499" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3c1c620e-39d0-4a6a-81cc-eb33f65ff8c1">
+<img width="508" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b15909d4-f7b7-4e6d-b5d1-f2034a73b7c3">
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cf081d19-3a36-46b9-bb45-ba4afed3dcb1">
+ So we'll add a formula in a new column to recalculate the purchase prices using a multiplication formula.
+
+<img width="532" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d3a86f3b-6696-4963-8014-a86028fe71a5">
+
+Now, comparing the totals, there's at least one value that doesn't match the value in the purchase price column. We need to find an answer to help us move forward with our analysis.
+
+By doing some research and asking questions, we find that there's a discount of 30% when customers buy five or more of certain items. If we hadn't run this check, we could have missed this completely.
+
+You've learned that as an analyst, calculations are a big part of your job. So it's important that whenever you do calculations, you always check to make sure you've done them in the right way. Sometimes you'll run data validation checks that are common-sense checks. 
+
+<img width="631" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b9d883f3-e46c-4ee7-baf1-cf89f36d6946">
+For example, let's say you're working on an analysis to figure out the effectiveness of in-store promotions for a business that's only open on weekdays.
+
+You check to make sure that there's no sales data for Saturday and Sundays. If your data does show sales on weekends, it might not be a problem with the data itself. It might not even be a problem at all. There might be a good reason. Maybe your business hosts special events on Saturdays and Sundays. Then you would have sales for those weekends. You still might want to leave out the weekend sales in your analysis if your objective is only to look at the weekdays. 
+
+ But doing this data validation might save you from miscalculations and other errors in your analysis. You should always do data validation no matter what analysis tool you're using.
 
 
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/27e8db29-9f65-4faa-991f-9f323840c079">
+ In an earlier video, we used SQL to analyze some data about avocados. One of the queries was a check to make sure the data showing the total number of bags was the sum of small, large, and extra-large bags.
+
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/263c027c-a6ec-4e04-a7cb-4c8bc8b2c445">
+ By running this query, we were able to determine that the total number column was accurate. We compared our two columns briefly in that video. 
+
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/26c2eeea-746d-4402-90f0-79c242f2afe6">
+But to be absolutely sure that there's no issues with the data values in those columns, we could have also run another query. 
+
+<br>
+
+<img width="241" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c7bdd485-8337-4591-bceb-9a2466fed8fa">
+In this query, we would select all using the asterisk, and FROM the avocado prices data set.
+In our WHERE clause, we'd also type out where our calculated total does not equal the total bags column. If no values are returned, we can be sure that the values in the Total Bags column are accurate. 
+
+>> <img width="444" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e8e50bf9-325e-4e80-8268-214c41157753"> <br>
+Total_Bags != Total_Bags_Calc
+
+And that led us to continue our analysis.
+
+<br>
+
+<img width="384" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5924e004-93d5-4612-8bec-731d0e262fae">
+<img width="520" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7e48c956-2559-40e7-96df-4805474fe4f3">
+But when we tried to find what percent of the total number of bags was small, we ran into a small problem. We received an error message about dividing by zero. We fixed that error by adjusting our query. If we had linked that query to a presentation that went to our stakeholders, they'd show us the divide by zero error instead of the figures we wanted. 
+
+By building in these types of checks as part of your data validation process, you can avoid errors in your analysis and complete your business objectives to make everyone happy. And trust me. It's a great feeling when you do. And another great feeling is knowing that you've made it through another video and learned something new. And we have more where that came from coming soon. See you.
+
+> <img width="890" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4de31c32-8a95-427b-93a3-9e415a059390">
 
 
-
-
+SELECT Date, Region, Total_Bags, Small_Bags, (Small_Bags / Total_Bags) * 100 AS Small_Bags_Percent
+FROM avocado_data.avocado_prices
 
 
 ### Types of data validation
@@ -863,19 +955,69 @@ But whichever order you use, the GROUP BY and ORDER BY commands are great for he
 
 ## Using SQL with temporary tables
 ### Temporary tables
+Hello again! Know if you're like me, you always have sticky notes available nearby to write a reminder or figure out a quick math problem. Sticky notes are useful and important, but they're also disposable since you usually only need them for a short time before you recycle them. Data analysts have their own version of sticky notes when they're working in SQL; they're called temporary tables, and we're here to find out what they're all about.
+
+<img width="507" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba9a9e94-6409-4fdb-b8d1-e0fe9a590a51">
+A temporary table is a database table that is created and exists temporarily on a database server. <br>
+Temp tables, as we call them, store subsets of data from standard data tables for a certain period, and then they're automatically deleted when you end your SQL database session. Since temp tables aren't stored permanently, they're useful when you only need a table for a short time to complete analysis tasks like calculations.
+
+<img width="634" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9d3a172b-f233-40c8-a75b-eb7115878f59">
+For example, you might have a lot of tables you're performing calculations on at the same time. 
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1eb750f6-4e0d-49af-9420-3bd21c274a9f">
+<img width="281" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b4edaa7b-b7cc-4d5e-a976-d0ee9b9c1372">
+<img width="269" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9db722f7-2fde-4d07-8e7c-633b3dab49b7">
+If you have a query that needs to join, seven or eight of them, you could join the two or three tables having the fewest number of rows and store their output in a temp table. 
+<img width="609" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/47a71f9e-4af9-47a1-b84f-2a90714f390b">
+You could then join this temp table to one of the other bigger tables.
+
+<br>
+
+ Another example is when you have lots of different databases you're running queries on; you can run these initial queries in each separate database and then use a temp table to collect the results of all these queries. The final report query would then run on the temporary table. You might not be able to make use of this reporting structure without temporary tables.
+
+They're also useful if you've got a large number of records in a table, and you need to work with a small subset of those records repeatedly to complete some calculations or other analysis. So, instead of filtering the data over and over to return the subset, you can filter the data once and store it in a temporary table. Then you can run your queries using the temporary table you've created.
 
 
+<img width="646" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4d79fe6e-f7af-4f36-b003-f218f6aa59f1">
+<img width="643" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/af25347f-8230-47d2-9787-4eee320bec7d">
+Imagine that you've been asked to analyze data about the bike-sharing system we looked at earlier. You only need to analyze the data for bike trips that were over 60 minutes or longer, but you have several questions to answer about the specific data. Using a temporary table will let you run several queries about this data without having to keep filtering it.
 
 
+> <img width="868" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c1296b0-f6a6-407c-93a6-441d64c0795e">
 
 
+There are different ways to create temporary tables in SQL depending on the relational database management system you're using. We'll explore some of these options soon. For this scenario, we'll use BigQuery. We'll apply a WITH clause to our query. 
+
+<img width="577" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a2a0073-a0e6-49fe-b9d3-d8941157ce53">
+The WITH clause is a type of temporary table that you can query from multiple times. The WITH clause approximates a temporary table. Basically, this means, it creates something that does the same thing as a temporary table, even if it doesn't add a table to the database you're working in for others to see, you can still see your results, and anyone who needs to review your work can see the code that led to your results.
 
 
+Let's get this query started. 
+
+<img width="326" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eb3d2fc0-fd6c-4144-bfbc-05759e63c7fa">
+> We'll start this query with the WITH command. We'll then name our temp table "trips_over_one_hour." 
+
+> Then we'll use the SELECT FROM WHERE structure for a subquery. We'll type SELECT followed by an asterisk. The asterisk means you're selecting all the columns in the table. 
+
+> Now we'll type the FROM command and name the database that we're pulling from: `bigquery-public-data.new_york_citibike_trips`. 
+
+> Next, we'll add a WHERE clause with the condition that the length of the bike trips we need in our temp table are greater than or equal to 60 minutes. In the query, it goes like this: `trip_duration >= 60`. Finally, we'll add a close parentheses on a new line to end our subquery, and that sets up our temporary table.
 
 
+Now we can run queries that will only return results for trips that lasted 60 minutes or longer. Let's try one. Since we're working in our version of a temp table, we don't need to open a new query. Instead, we'll label our queries before we add our code to describe what we're doing. 
 
 
+<img width="331" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5a95a762-af7a-4986-8909-d8672dee6362">
+For this query, we'll type two hashtags. This tells the server that this is a description and not part of the code. Next, we'll add the query description: "How many trips are 60 plus minutes long?". Then we'll add our query: SELECT, then on a new line, COUNT with an asterisk in parentheses and AS followed by CNT to name the column with our count. Next, we'll add FROM and the name we're using for our version of a temporary table: "trips_over_one_hour."
 
+<img width="427" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fc043e66-0bbf-46d0-8392-7008da467a3d">
+When we run our query, the results show the total number of bike trips from the dataset that lasted 60 minutes or longer. We can keep running queries on this temp table over and over as long as we're looking to analyze bike trips that were 60 minutes and over. 
+
+<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c8b4aec-9522-4f43-9957-0094a231e07a">
+If you need to end your session and start a new runtime later, most servers store the code used in temp tables; you'll just need to recreate the table by running the code.
+
+When you use temporary tables, you make your own work more efficient. Naming and using temp tables can help you deal with a lot of data in a more streamlined way. So you don't get lost repeating query after query with the same code that you could just include in a temp table. And here's another bonus to using temp tables: they can help your fellow team members too. With temp tables, your code is usually less complicated and easier to read and understand, which your team will appreciate. Once you start to explore temporary tables on your own, you might not be able to stop. Don't say I didn't warn you. 
+
+Coming up, we'll explore even more things you can do with temp tables. See you soon!
 
 
 
@@ -896,16 +1038,39 @@ But whichever order you use, the GROUP BY and ORDER BY commands are great for he
 
 
 ### Multiple tables variations
+Hello there. Earlier we introduced you to temporary tables. They're a great resource to use during your analysis because they help you keep your SQL code organized and efficient. You learned how to use a WITH clause to create a type of temporary table. 
 
+Now, we'll get into some other ways you can create temp tables along with the pros and cons they present. That's one of the great things about data analytics. There's almost always more than one way to get your analysis done. 
 
+The SELECT INTO statement is a good example of how to get a temp table done. This statement copies data from one table into a new table but it doesn't add the new table to the database. It's useful if you want to make a copy of a table with a specific condition, like a query with a WHERE clause. 
 
+<img width="486" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dd4bd778-cf07-4b3a-ac1b-e294977051f3">
+So far, we've been using BigQuery to show you how SQL works. But BigQuery doesn't currently recognize the SELECT INTO command. 
+<img width="308" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/21eeeee9-f25c-40b0-84c7-cd09ae8b38aa">
+Instead, here's an example of how a SELECT INTO statement might look in another RDBMS. In the statement, a new table named Africa Sales is created using the data from the global sales database about the African region. 
 
+Using SELECT INTO is a good practice when you want to keep the database uncluttered and you don't need other people using the table. Now, if lots of people will be using the same table, then the CREATE TABLE statement might be the better option. This statement does add the table into the database.
 
+<img width="360" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/50dc405c-1194-48ad-915f-5b1ae18069e0">
+ If everyone needs access to the Africa Sales table, your query would start with CREATE TABLE, followed by the same SELECT-FROM-WHERE query as in the SELECT INTO statement. 
 
+In most relational database management systems or RDBMSs, you can add metadata to describe the data that's contained in the table you've created. This can help make the table easier to understand for anyone using it. 
 
+<img width="167" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cef0c9eb-337f-41d4-958c-844a125a542e">
+The CREATE TABLE statement is also useful for tables that are more complex. 
+For example, if the code's difficult to replicate, then making a temp table in this way means it'll be safe for you to access later. 
 
+<img width="540" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a902415d-e730-4329-ae1f-b52550e65e8c">
+The way you create a temporary table using the WITH clause or a SELECT INTO or CREATE TABLE statement is usually up to you and your needs. The more you work in SQL, the more you might have preferences as well, especially since there's more than one way to create temporary tables. 
 
+<img width="538" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/37e83d6d-13b5-42d4-9d74-32be3bdf8aeb">
+You may also find that you're working in an RDBMS that uses a different syntax. For example, you might need to use a CREATE TEMP TABLE statement instead of CREATE TABLE. Here's some good news. The syntax that you need for each unique RDBMS is usually pretty easy to find with a quick online search. 
 
+But no matter how or where you create temporary tables, there isn't much downside to them. It's good to note though that sometimes building a temp table can interrupt your workflow. Again, that will depend on your objectives and your preferences. You can repeat your code over and over instead of making a temp table but that usually leaves your queries less readable and more vulnerable to typos.
+
+ As you continue exploring the world of data analytics, you'll find that temporary tables are just one of the many resources you'll be able to use. The more you use them, the easier it'll be to navigate that world.
+
+> <img width="788" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/91f8ba13-28b4-4937-998a-185350dc4f7e">
 
 
 
