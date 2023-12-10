@@ -1251,16 +1251,69 @@ This in-depth guide will give you a more detailed introduction to some of the SQ
 
 
 
-### Using Connected with BigQuery
+### Using Connected Sheets with BigQuery
+In this reading, you will learn about Connected Sheets, a tool that allows data professionals to use basic spreadsheet functions to analyze large datasets housed in BigQuery. With Connected Sheets users don’t need to know SQL. Instead, anyone, not just data professionals,  can generate insights with basic spreadsheet operations such as formulas, charts, and pivot tables.
 
+<img width="621" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0217ea5f-68f3-434a-b8d4-e93e54f18972">
 
+<br>
 
+**Why would a data analytics professional use Connected Sheets?** <br>
+As a data analytics professional, Connected Sheets can help with several tasks, such as: <br>
+- Collaborating with partners, analysts, or other stakeholders in a familiar spreadsheet interface;
+- Ensuring a single source of truth for data analysis without additional .csv exports; 
+- Defining variables so that all users are working with the same data; 
+- Sharing insights with your team in a secure environment; and
+- Streamlining your reporting and dashboard workflows. <br>
+Many teams and industries benefit from Connected Sheets such as finance, marketing, and operations teams. 
 
+A few example use cases of Connected Sheets include: <br>
+- **Business planning**: A user can build and prepare datasets, and then find insights from the data. For example, a data analyst can analyze sales data to determine which products sell better in different locations.
+- **Customer service**: A user can find out which stores have the most complaints per 10,000 customers.
+- **Sales**: A user can create internal finance and sales reports. After completing, they can share revenue reports with sales reps.
+- **Logistics, fulfillment, and delivery**: A user can run real-time inventory management and intelligent analytics tools.
 
+<br>
 
+**Connected Sheets benefits**
 
+**Collaborate with teammates and stakeholders** <br>
+Since Connects Sheets lives in Google Workspace, you can easily collaborate with other teammates and stakeholders in your company. If you’d like to limit access, you also control permissions for who can view, edit, or share the data. 
 
+**Do more with familiar tools** <br>
+With Connected Sheets, you can access billions of rows of BigQuery data directly in Sheets. This direct access makes it easier for all employees to track, forecast, and analyze their data to get to better decisions faster. 
 
+**Easily visualize data** <br>
+You can unlock insights from your BigQuery datasets using features you’re already familiar with in Sheets, such as pivot tables, charts, and formulas. These features help visualize large datasets more easily than using a more advanced language such as SQL. However, if you know SQL, you may prefer to use it in certain situations.
+
+**Up to date data** <br>
+With Connected Sheets, data professionals can ensure they are making decisions based on a single source of truth by setting up automatic refreshes of BigQuery data in Sheets. 
+
+**Less data integrity and security risk** <br>
+While users can access big data with Connected Sheets, they won’t be able to accidentally manipulate or jeopardize the integrity of the data. There’s less security risk because data isn’t stored on individual workstations, it’s stored in the cloud. 
+
+<br> 
+
+**Connected Sheets shortcomings**
+
+**Limited free pricing tier** <br>
+A shortcoming of Connected Sheets is that for the free pricing tier, users only receive 1 terabyte (TB) of processed query data each month. To process more data, you will need to move to a paid tier.
+
+**Data must be housed in BigQuery** <br>
+Another shortcoming is that you will need access to your data set in BigQuery. Without access to BigQuery, you won’t be able to analyze data in Connected Sheets.
+
+**Query will fail with large results** <br>
+A third shortcoming is that the Connected Sheets query will fail if the results are too large. Your query will fail if your pivot table has a significant amount of results, which could be anywhere from 30,000 to 50,000. To reduce your results, you can use filters or limit the number of rows per breakout.
+
+<br>
+
+**Key takeaways** <br>
+Connected Sheets provides a tremendous opportunity to analyze large data sets without specialized skills like SQL. Use familiar spreadsheet skills such as pivot tables, charts, and formulas to analyze the data. For junior data analysts in particular, Connected Sheets can help them perform key tasks within BigQuery and increase their marketable skills. 
+
+**Resources for more information** <br>
+- [Get started with BigQuery data in Google Sheets](https://support.google.com/docs/answer/9702507)
+- [Insights at scale with Google Sheets](https://www.youtube.com/watch?v=jMKxhOJogEE)
+- [Connected Sheets product announcement](https://workspace.google.com/blog/product-announcements/connected-sheets-is-generally-available)
 
 
 
