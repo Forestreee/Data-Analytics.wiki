@@ -264,6 +264,45 @@ And coming up, we'll explore more functions to make your calculations run smooth
 
 
 ### Functions with multiple conditions
+
+<img width="599" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/237f3f8d-60a5-4645-8e7d-3a31c44d3ae6">
+
+**SUMIF to SUMIFS** <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/216fddcb-780b-4185-b455-dfe5fd43780d"> <br> 
+- The basic syntax of a SUMIF function is: =SUMIF(range, criterion, sum_range)
+- The basic syntax is: =SUMIFS(sum_range, criteria_range1, criterion1, [criteria_range2, criterion2, ...])
+
+COUNTIF to COUNTIFS
+<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/569652e4-7bc0-4c4d-a2c1-10e959058b0a"> <br> 
+- The basic syntax for COUNTIF is: =COUNTIF(range, criterion)
+- COUNTIFS has the same basic syntax as SUMIFS: =COUNTIFS(criteria_range1, criterion1, [criteria_range2, criterion2, ...])
+
+
+**For more information** <br> 
+SUMIFS and COUNTIFS are just two examples of functions with multiple conditions. They help demonstrate how multiple conditions can be built into the basic syntax of a function. But, there are other functions with multiple conditions that you can use in your data analysis. There are a lot of resources available online to help you get started with these other functions:
+
+- [How to use the Excel IFS function](https://exceljet.net/excel-functions/excel-ifs-function): This resource includes an explanation and example of the IFS function in Excel. This is a great reference if you are interested in learning more about IFS. The example is a useful way to understand this function and how it can be used. 
+
+- [VLOOKUP in Excel with multiple criteria](https://exceljet.net/formula/vlookup-with-multiple-criteria): Similar to the previous resource, this resource goes into more detail about how to use VLOOKUP with multiple criteria. Being able to apply VLOOKUP with multiple criteria will be a useful skill, so check out this resource for more guidance on how you can start using it on your own spreadsheet data.  
+
+- [INDEX and MATCH in Excel with multiple criteria](https://exceljet.net/formula/index-and-match-with-multiple-criteria): This resource explains how to use the INDEX and MATCH functions with multiple criteria. It also includes an example which helps demonstrate how these functions work with multiple criteria and actual data. 
+
+- [Using IF with AND, OR, and NOT functions in Excel](https://support.microsoft.com/en-us/office/using-if-with-and-or-and-not-functions-d895f58c-b36c-419e-b1f2-5c193a236d97): This resource combines IF with AND, OR, and NOT functions to create more complex functions. By combining these functions, you can perform your tasks more efficiently and cover more criteria at once.
+
+
+
+### Hands-On Activity: Working with conditions
+
+
+
+
+
+
+
+
+
+
+### Composite functions
 Hi, again. Data analysts love discovering new ways to work on their analysis, especially when those new ways simplify their work. I know I'm a big fan of learning new tricks to complete tricky tasks. Instead of trying to find a new way to do something every time I do an analysis, I try to learn from other people by asking questions and getting help when I need it. The people I work with like to use the phrase, stealing with pride. All this means is that you should feel no shame for using a process in your analysis that you learned from someone or somewhere else. Fellow team members, message board posts, online searches, I've used all of these resources for ideas. With pride! Of course, I always cite my sources when I do. That's a super important step to remember. 
 
 The SUMPRODUCT function is also one of those tricks that analysts come across either on their own or from another source. You can also think of it as a shortcut for doing more complex calculations. We'll show you how SUMPRODUCT works and when you might use it to make your work life simpler. 
@@ -328,18 +367,7 @@ The SUMPRODUCT function saved us from having to multiply each individual revenue
 
 
 
-### Hands-On Activity: Working with conditions
 
-
-
-
-
-
-
-
-
-
-### Composite functions
 
 
 
@@ -534,24 +562,83 @@ Together we've covered functions, formulas, and pivot tables. All great tools to
 
 
 ### Elements of a pivot table
+<img width="600" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/86b9917f-3d89-4e4a-81a9-6fe4dd311f88">
+
+<img width="597" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f305b17d-5d3d-4bf7-957b-ae1df52e5f40"> <br> 
+> [Working with pivot tables](https://www.coursera.org/learn/analyze-data/lecture/Jl8cZ/working-with-pivot-tables)
+
+<img width="601" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a7b19993-5437-46d4-829a-8a33b4747e2f">
 
 
+**Using pivot tables for analysis** <br>
+<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a836f24-d969-404f-8778-213c247c1a73">
 
-
-
-
-
-
+<img width="603" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1de2b571-20f7-489a-946a-3c43a709ebd3">
 
 
 
 ### Using pivot tables in analysis
+<img width="602" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ffef5941-b089-4dcb-b13e-47bf6f5b62fa">
+
+**Create your pivot table** <br>
+<img width="601" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1bb92d1a-5640-4ce0-8a10-5f6bedb3e9e7">
+
+<img width="595" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a5bb9727-111a-4804-9c67-75ec0dbd0fcf">
+
+<img width="590" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b0fb4420-00d8-47d0-9485-dac7d3f0a637">
+
+
+**Using your pivot table for analysis** <br> 
+
+You can perform a wide range of analysis tasks with your pivot tables to quickly draw meaningful insights from your data, including performing calculations, sorting, and filtering your data. Below is a list of online resources that will help you learn about performing basic calculations in pivot tables as well as resources for learning about sorting and filtering data in your pivot tables
+
+<br> 
+
+**Perform calculations**
+| Resource                                          | Description                                                                                                                                                   |
+|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Calculate values in a pivot table (Microsoft Excel)](link) | Microsoft Support’s introduction to calculations in Excel pivot tables. This is a useful starting point if you are learning how to perform calculations with pivot tables specifically in Excel. |
+| [Create and use pivot tables (Google Sheets)](link) | This guide is focused on using pivot tables in Google Sheets and it provides instructions for creating calculated fields. This is a quick how-to guide you can save and reference as a quick reminder on how to add calculated fields. |
+| [Pivot table calculated field example](link) | This resource includes a detailed example of a pivot table being used for calculations. This step-by-step process demonstrates how calculated fields work and provides you with some idea of how they can be used for analysis. |
+| [All about calculated field in pivot tables (Google Sheets)](link) | This is a comprehensive guide to calculated fields for Google Sheets. If you are working with Sheets and are interested in learning more about pivot tables, this is a great resource. |
+| [Pivot table calculated fields: step-by-step tutorial](link) | This tutorial for creating your own calculated fields in pivot tables is a really useful resource to save and bookmark for when you start to apply calculated fields to your own spreadsheets. |
+| [Pivot tables in Google Sheets](link) | This beginner’s guide covers the basics of pivot tables and calculated fields in Google Sheets and uses examples and how-to videos to help demonstrate these concepts. |
+
+
+
+**Sort your date**
+| Resource                                            | Description                                                                                                                                                                      |
+|-----------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Sort data in a pivot table or PivotChart (Microsoft Excel)](link) | Microsoft Support's how-to guide to sorting data in pivot tables. This is a useful reference if you are working with Excel and are interested in checking out how filtering will appear in Excel specifically. |
+| [Customize a pivot table (Google Sheets)](link)     | This guide from Google Support focuses on sorting pivot tables in Google Sheets. This is a useful, quick reference if you are working on sorting data in Sheets and need a step-by-step guide. |
+| [Pivot tables - Sorting data](link)                 | This tutorial for sorting data in pivot tables includes an example with real data that demonstrates how sorting in Excel pivot tables works. This example is a great way to experience the entire process from start to finish. |
+| [How to sort pivot table columns](link)             | This detailed guide uses real data to demonstrate how the sorting process for Google Sheet pivot tables will work. This is a great resource if you need a slightly more detailed guide with screenshots of the actual Sheets environment. |
+| [How to sort a pivot table by value](link)          | This source uses an example to explain sorting by value in pivot tables. It includes a video, which is a useful guide if you need a demonstration of the process. |
+| [Pivot table ascending and descending order](link)  | This 1-minute beginner’s guide is a great way to brush up on sorting in pivot tables if you are interested in a quick refresher. |
 
 
 
 
+**Filter your data**
+| Resource                                            | Description                                                                                                                                                                                      |
+|-----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Filter data in a pivot table (Microsoft Excel)](link) | This resource from the Microsoft Support page provides an explanation of filtering data in pivot tables in Excel. If you are working in Excel spreadsheets, this is a great resource to have bookmarked for quick reference. |
+| [Customize a pivot table (Google Sheets)](link)     | This is the Google Support page on filtering pivot table data. This is a useful resource if you are working with pivot tables in Google Sheets and need a quick resource to review the process. |
+| [How to filter Excel pivot table data](link)        | This how-to guide for filtering data in pivot tables demonstrates the filtering process in an Excel spreadsheet with data and includes tips and reminders for when you start using these tools on your own. |
+| [Filter multiple values in pivot table](link)       | This guide includes details about how to filter for multiple values in Google Sheet pivot tables. This resource expands some of the functionality that you have already learned and sets you up to create more complex filters in Google Sheets. |
 
 
+
+**Format your data**
+| Resource                                                | Description                                                                                                                                                                                                                         |
+|---------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [Design the layout and format of a PivotTable (Microsoft Excel)](link) | This Microsoft Support article describes how to change the format of the PivotTable by applying a predefined style, banded rows, and conditional formatting.                                                                      |
+| [Create and edit pivot tables (Google Sheets)](link)    | This Help Center article provides information about how to edit a pivot table to change its style, and group data.                                                                                                                 |
+
+
+Pivot tables are a powerful tool that you can use to quickly perform calculations and gain meaningful insights into your data directly from the spreadsheet file you are working in! By using pivot table tools to calculate, sort, and filter your data, you can immediately make high-level observations about your data that you can share with stakeholders in reports. 
+
+But, like most tools we have covered in this course, the best way to learn is to practice. This was just a small taste of what you can do with pivot tables, but the more you work with pivot tables, the more you will discover.  
 
 
 
@@ -891,13 +978,13 @@ FROM avocado_data.avocado_prices
 
 
 ### Types of data validation
+<img width="607" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7972f5b4-cda1-4697-b47b-ae188cf22e9e">
 
+<img width="619" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d86fd60b-19ff-4615-a12b-17bbf29c3204">
 
+<img width="606" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/07136365-a1c6-45af-91b7-649c36be1e1c">
 
-
-
-
-
+=> Data type / Data range / Data contraints / Data consistencty / Data structure / Code validation
 
 
 
@@ -914,27 +1001,66 @@ FROM avocado_data.avocado_prices
 
 
 ### Data Validation
+<img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0cb0540a-3dcd-4de3-8cff-56d432fe73a7">
+
+<img width="571" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5c3183f5-5c69-4635-a53c-8ad967af7399"> <br>
+- Validating a data type means checking that the data matches the data type defined for the field.
+- In this example, Ivan needs to validate that the type of data is correctly defined for the field.
+
+<img width="570" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5f7f32fc-b2d4-40f1-b0dd-42902dc32642"> <br>
+- Validating a data range means checking that the data falls within an acceptable range of values defined for the field.
+- In this example, Ivan needs to validate that data falls within an acceptable range of values defined for the field
+
+<img width="570" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6dd1d74f-d01c-4ef3-81de-e507de80bef0"> <br>
+- Validating data constraints means checking that data meets certain conditions or criteria, such as type of characters.
+- In this example, Ivan needs to validate that data meets certain conditions or criteria, such as type of characters.
+
+<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8da618cc-2904-4afb-8908-761f00f228ca"> <br>
+- Validating data consistency means checking that the data makes sense in the context of other related data.
+- In this example, Ivan needs to validate the consistency of data relative to other similar data.
 
 
+<img width="573" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/818803c0-348b-4683-ad33-563e095837b3"> <br>
+- Validating data structure means checking that the data follows or conforms to a set structure, such as MP3 files or HTML code.
+- In this example, Ivan needs to validate data is properly structured to ensure files show up correctly when queried.
 
+<img width="571" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d68393f5-497a-49c8-9193-5321d0c17d06"> <br>
+- Code validation means checking that the application code systematically performs any of the previously mentioned validations during user data input.
+- Ivan needs to validate that code within the system performs previously mentioned validations during user data input.
 
-
-
-
-
-
+<img width="410" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3664480a-df82-4760-83a6-69f92b2a89dd">
 
 
 
 ### Learning Log: Finish your data analysis checklist
+<img width="614" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/276ad977-d48b-4213-b07b-621693fdeb25">
+
+**Complete your checklist** <br>
+<img width="606" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c1650ab1-e0cd-418d-8cc9-17496f2ed6c2">
 
 
+Process Phase <br> 
+Step X: Cleaning data <br> 
+- Is each variable one column?
+- Is each observation one row?
+
+**Break down every phase of the data analysis process** <br> 
+- What are the high-level steps you need to take? How can the phases of analysis help you organize the whole process?
+- What specific details are necessary to complete these high-level steps?
+- How can you simplify each step as you go? Are there any shortcuts that can help you?
+- Are there any steps you might be most at risk of forgetting? If so, how can your checklist remind you to complete these steps?
 
 
+**Access your learning log** <br> 
+[Finish your data analysis checklist](https://docs.google.com/document/d/1Z_LnzbETTc3UtpR1V2qDp7IX8Se1cY4w3gAinH_x9mU/template/preview)
 
 
-
-
+**Reflection** <br>
+<img width="599" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5c5a1b59-0299-4556-ac56-dd5c626ca8a2">
+- Review your checklist and compare it to the tasks and activities related to this course. How is your checklist similar to or different from the organization of the course? 
+- How does creating a checklist help you develop your data analysis skills? 
+- How will your checklist help you analyze your own data? 
+- What else could you use your checklist for?
 
 
 
@@ -1074,29 +1200,54 @@ But no matter how or where you create temporary tables, there isn't much downsid
 
 
 ### Working with temporary tables
+**Temporary tables** are exactly what they sound like—temporary tables in a SQL database that aren’t stored permanently. In this reading, you will learn the methods to create temporary tables using SQL commands. You will also learn a few best practices to follow when working with temporary tables. 
+
+**A quick refresher on what you have already learned about temporary tables** <br>
+- They are automatically deleted from the database when you end your SQL session.
+- They can be used as a holding area for storing values if you are making a series of calculations. This is sometimes referred to as **pre-processing** of the data.
+- They can collect the results of multiple, separate queries. This is sometimes referred to as data **staging**. Staging is useful if you need to perform a query on the collected data or merge the collected data.
+- They can store a filtered subset of the database. You don’t need to select and filter the data each time you work with it. In addition, using fewer SQL commands helps to keep your data clean.
+
+It is important to point out that each database has its own unique set of commands to create and manage temporary tables. We have been working with BigQuery, so we will focus on the commands that work well in that environment. The rest of this reading will go over the ways to create temporary tables, primarily in BigQuery.
+
+<img width="391" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/73c04f1d-ac7a-4989-8418-1b6dc2c5df09">
+
+**Temporary table creation in BigQuery** <br>
+<img width="591" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/db4bf4cc-f0d4-46cd-825d-54d2404a6b01">
 
 
+**Temporary table creation in other databases (not supported in BigQuery)** <br>
+<img width="581" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2e0483f8-40f7-485f-957d-11b439a510b9">
 
 
+**User-managed temporary table creation** <br>
+<img width="591" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c7a1badd-dc02-47c5-800d-ff4b364948b1">
 
 
+**Best practices when working with temporary tables** <br>
+- **Global vs. local temporary tables**: Global temporary tables are made available to all database users and are deleted when all connections that use them have closed. Local temporary tables are made available only to the user whose query or connection established the temporary table. You will most likely be working with local temporary tables. If you have created a local temporary table and are the only person using it, you can drop the temporary table after you are done using it.
 
+- **Dropping temporary tables after use**: Dropping a temporary table is a little different from deleting a temporary table. Dropping a temporary table not only removes the information contained in the rows of the table, but removes the table variable definitions (columns) themselves. Deleting a temporary table removes the rows of the table but leaves the table definition and columns ready to be used again. Although local temporary tables are dropped after you end your SQL session, it may not happen immediately. If a lot of processing is happening in the database, dropping your temporary tables after using them is a good practice to keep the database running smoothly. 
 
+**For more information** <br>
+- [BigQuery Documentation for Temporary Tables](https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language#temporary_tables): Documentation has the syntax to create temporary tables in BigQuery
 
+- [How to use temporary tables via WITH in Google BigQuery](https://www.pascallandau.com/bigquery-snippets/use-temporary-tables-with-named-subquery/?utm_source=blog&utm_medium=rss&utm_campaign=development-feed): Article describes how to use WITH 
+
+- [Introduction to Temporary Tables in SQL Server](https://codingsight.com/introduction-to-temporary-tables-in-sql-server/): Article describes how to use SELECT INTO and CREATE TABLE 
+
+- [SQL Server Temporary Tables](https://www.sqlservertutorial.net/sql-server-basics/sql-server-temporary-tables/): Article describes temporary table creation and removal
+
+- [Choosing Between Table Variables and Temporary Tables](https://www.red-gate.com/hub/product-learning/sql-prompt/choosing-table-variables-temporary-tables): Article describes the differences between passing variables in SQL statements vs. using temporary tables
 
 
 
 ### Your intermediate guide to SQL
+As you get more comfortable with SQL, you'll be able to take on even more advanced queries. 
 
+This in-depth guide will give you a more detailed introduction to some of the SQL functions you have already learned, and give you some new tools to work with. Be sure to keep it handy as you progress in your SQL learning journey:
 
-
-
-
-
-
-
-
-
+[Your-Intermediate-Guide-to-SQL.pdf](https://d3c33hcgiwev3.cloudfront.net/BsaAoIwwQLKGgKCMMOCyFw_d522c0a682164c5dbaa4e2b507f01df1_Your-Intermediate-Guide-to-SQL.pdf?Expires=1702339200&Signature=JIrbanma6UIs4HbhmFsEKDcFgVDcCANHbFfYDzBPhzVpjhOAYZRMuCabPj1CFr~ScS-VTS32IyTevX2bc4XuQ9wqhjZ~SoVQNIUPMNGM--ifMxayRuG8AnK8v1fcvR9AWT~XZLppZlM~iI6Hi6iYUVW~dGLLFB8PPQEpPyf9J9o_&Key-Pair-Id=APKAJLTNE6QMUY6HBC5A)
 
 
 
@@ -1136,3 +1287,10 @@ But no matter how or where you create temporary tables, there isn't much downsid
 
 
 [ Course 5 Module 4 Glossary ]()
+
+
+
+
+
+
+
