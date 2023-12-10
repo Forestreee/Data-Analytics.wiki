@@ -673,18 +673,7 @@ You'll find yourself using COUNT and COUNT DISTINCT during every stage of the da
 
 
 ### Test your knowledge on using JOINS to aggregate data
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="555" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f8decddb-8044-4deb-afca-80c9cf4eb74a">
 
 
 
