@@ -22,7 +22,7 @@ You also explored the best ways to collect and store your data. From there, you 
 
 Now we'll take your skills to the next level. Next up, you'll learn how to come up with clear and objective answers to any data question you encounter. Earlier, we learned about the data analysis process. As a quick reminder, the phases of that process are Ask, Prepare, Process, Analyze, Share, and Act. 
 
-<img width="105" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/529902e6-d76e-438b-9701-eb1c326718dc">
+<img width="105" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/529902e6-d76e-438b-9701-eb1c326718dc"> <br>
 We'll explore the Analyze phase more here, focusing on how to organize and format the data you have so that you can do all sorts of calculations. Knowing how to analyze the data you've collected and cleaned is essential to your work as an analyst. 
 
 Before we get started, I'd like to introduce myself. My name is Ayanna, and I'm excited to be your instructor for this course. I'm a global insights manager at Google, and I've also taught at the Google Analytics Academy, which is a training resource for Google analysts. In my job, I help advertisers determine the value of investing in Google products. When you search for something online, you'll often see an ad on the page. That's an investment an advertiser has made. 
