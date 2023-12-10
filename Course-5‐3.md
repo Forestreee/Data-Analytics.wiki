@@ -620,7 +620,7 @@ You can see the columns here: warehouse ID, warehouse alias, the maximum capacit
 We'll pull up the top 100 rows of the Orders table next. We can use LIMIT here to limit the number of rows returned. This is useful if you're working with large datasets, especially if you just want to explore a small sample of that dataset.
 
 
- From this query, we're actually going to start with a FROM statement so that we can alias our tables. 
+ From this query, we're actually going to start with a FROM statement so that we can alias our tables. <br>
 <img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d4434db-9629-474a-b3ba-dc6657f034e9"> <br>
 Aliasing is when you temporarily name a table or column in your query to make it easier to read and write. Because these names are temporary, they only last for the given query.  <br>
 We can use our FROM statement to write in what our tables' aliases are going to be to save us some time in other parts of the query. 
