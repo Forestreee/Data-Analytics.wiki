@@ -902,17 +902,48 @@ Clauses like HAVING and CASE, paired with subqueries, will help you build more a
 
 
 ### Subqueries
+<img width="377" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba2b40d4-e378-420d-b24e-9edd3943d178"> 
 
 
+<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4cda5d05-ce12-4e75-a6e6-1f6e57670966"> <br>
+- Subqueries are usually nested in the SELECT, FROM, and/or WHERE clauses. Subqueries can’t be nested in SET queries.
+- You can nest subqueries within SELECT, FROM, and/or WHERE clauses.
+
+<img width="566" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f515f30e-f770-4533-8484-9cbd5703d5c2"> <br> 
+- Comparison operators such as >, <, or = help you compare data in subqueries. You can also use multiple row operators including IN, ANY, or ALL.
+- You can use comparison operators such as greater than, less than, or equal to within subqueries.
+
+<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c11e1922-cdfc-48c6-88ba-2a0217522c4e"> <br>
+- A subquery is called an inner query or inner select because it’s nested in a statement called an outer query or outer select.
+- The statement containing a subquery is an outer query or outer select. Subqueries are nested within these statements, called inner queries or inner select.
 
 
+<img width="565" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c803122-4c84-46c9-ab01-90d13e547061"> <br>
+- The innermost query executes first. Its parent query executes last so it can use the results returned by inner queries. 
+- The innermost query executes first and the parent query executes last.
 
 
+<img width="564" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/17a8e32b-9195-4094-b755-2eedb9a52e38"> <br>
+- Parentheses are used to mark the beginning and end of a subquery.
+- Parentheses are used to mark both the beginning and end of a subquery to make sure it returns the requested information.
 
 
+<img width="564" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/150121d3-54e1-4fe2-9582-dbec46affe51"> <br> 
+- For a subquery to compare multiple columns, those columns must be selected in the main query.
+- Only one column in the SELECT clause of a subquery may be selected. To compare multiple columns, select them in the main query.
 
 
+<img width="566" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/854fbfed-418c-4a69-9336-58fa4cc6a9e5"> <br>
+- A SET command can’t have a nested subquery because it is used with UPDATE to adjust specific columns and values in a table.
+- A subquery can’t be nested in a SET command because it is used with UPDATE to adjust specific columns and values in a table. 
 
+
+<img width="566" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e07629d2-18a1-4379-931f-2d75e2780236"> <br> 
+- Subqueries that return more than one row rely on multiple value operators such as the IN command.
+- To return more than one row, subqueries must contain multiple value operators such as the IN command.
+
+
+<img width="436" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d09cae95-8a88-4b0e-801d-7d4c66274aa9">
 
 
 
