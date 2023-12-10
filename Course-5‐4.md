@@ -871,7 +871,7 @@ But whichever order you use, the GROUP BY and ORDER BY commands are great for he
 
 
 
-### Calculations and queries
+### Calculations and queries (Discussion Prompt)
 
 
 
@@ -886,16 +886,9 @@ But whichever order you use, the GROUP BY and ORDER BY commands are great for he
 
 
 ### Practice Quiz: SQL calculations
+<img width="644" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06662e9a-a497-4c3f-8982-aeea32d0cb04"> 
 
-
-
-
-
-
-
-
-
-
+<img width="643" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bf4b2a35-58ae-471e-bda5-b5cc7892869c">
 
 
 
@@ -1057,16 +1050,9 @@ Step X: Cleaning data <br>
 
 
 ### Practice Quiz: data validation
+<img width="639" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/81fac2c9-c536-4da5-afaa-c91c5821530d">
 
-
-
-
-
-
-
-
-
-
+<img width="641" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e45bbfb-1628-44ac-bbae-3a9c762f7f96">
 
 
 
@@ -1309,16 +1295,10 @@ Connected Sheets provides a tremendous opportunity to analyze large data sets wi
 
 
 
-### Test your knowledge on using SQL with temporary tables
+### Practice Quiz: using SQL with temporary tables
+<img width="648" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1c9c20a0-8b9d-4e40-a588-dd2d89a55d41">
 
-
-
-
-
-
-
-
-
+<img width="643" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6356940d-40e9-464c-9e5b-0de65772aaef">
 
 
 
