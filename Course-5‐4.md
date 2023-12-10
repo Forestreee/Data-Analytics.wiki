@@ -367,25 +367,14 @@ The SUMPRODUCT function saved us from having to multiply each individual revenue
 
 
 
-
-
-
-
-
-
-
-
-
-
 ### Practice Quiz: data calculations
+<img width="488" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9e09c992-c767-4c51-bd5a-a1505e974e06">
 
+<img width="518" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a86b972-a820-4c7f-95bf-c4d1ae90bf4f">
 
+<img width="495" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/601c8fb9-f4dc-47b8-b393-78f7c4792aa8">
 
-
-
-
-
-
+[Costmetics Inc](https://docs.google.com/spreadsheets/d/1-b93qBD7zoJHX6y3xC1MHbSO7LzreiKkV039BzxlZGk/edit?resourcekey=0-jRB0tRBWm7e6r_sZ--Zdzg#gid=0)
 
 
 
@@ -654,9 +643,12 @@ But, like most tools we have covered in this course, the best way to learn is to
 
 
 
-### Practice Quiz: pivot tables
+### Practice Quiz: using pivot tables
+<img width="515" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/925a22ab-e6b8-444e-a65d-015650b90987">
 
+<img width="518" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dcbf638a-1d4a-4f44-a39f-1a0e49fd44d5">
 
+<img width="513" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2653d2e8-3bc7-4375-b8da-189a36b34015">
 
 
 
