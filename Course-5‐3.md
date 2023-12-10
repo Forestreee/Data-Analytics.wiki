@@ -494,31 +494,70 @@ And there, now you know how JOINs work. JOINs are super useful when you need to 
 
 
 ### Secret identities: The importance of aliases
+In this reading, you will learn about using aliasing to simplify your SQL queries. Aliases are used in SQL queries to create temporary names for a column or table. Aliases make referencing tables and columns in your SQL queries much simpler when you have table or column names that are too long or complex to make use of in queries. Imagine a table name like special_projects_customer_negotiation_mileages. That would be difficult to retype every time you use that table. With an alias, you can create a meaningful nickname that you can use for your analysis. In this case “special_projects_customer_negotiation_mileages” can be aliased to simply “mileage.” Instead of having to write out the long table name, you can use a meaningful nickname that you decide. 
+
+**Basic syntax for aliasing** <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/296fbc64-1ed0-4ba0-9575-ece333ce3184">
+
+**Alternate syntax for aliases** <br>
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/66cb83be-32ec-4a03-bc1d-420d7d187019">
 
 
+**Aliasing in action** <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fa19fa69-0809-45cf-aef6-3c890e4b2ba2">
 
 
+**For more information** <br>
+If you are interested in learning more about aliasing, here are some resources to help you get started: 
+- [SQL Aliases](https://www.w3schools.com/sql/sql_alias.asp)
+: This tutorial on aliasing is a really useful resource to have when you start practicing writing queries and aliasing tables on your own. It also demonstrates how aliasing works with real tables. 
 
+- [SQL Alias](https://www.sqltutorial.org/sql-alias/)
+: This detailed introduction to aliasing includes multiple examples. This is another great resource to reference if you need more examples. 
 
-
-
-
-
-
-
-
+- [Using Column Aliasing](https://documentation.sas.com/?cdcId=pgmsascdc&cdcVersion=9.4_3.5&docsetId=sqlproc&docsetTarget=p0aymxwsvbt5wcn1lncugwjtf758.htm&locale=en): This is a guide that focuses on column aliasing specifically. Generally, you will be aliasing entire tables, but if you find yourself needing to alias just a column, this is a great resource to have
 
 
 
 ### Using JOINS effectively
+In this reading, you will review how JOINs are used and will be introduced to some resources that you can use to learn more about them. A JOIN combines tables by using a primary or foreign key to align the information coming from both tables in the combination process. JOINs use these keys to identify relationships and corresponding values across tables. 
+
+If you need a refresher on primary and foreign keys, refer to the [glossary](https://www.coursera.org/learn/analyze-data/supplement/0p8b6/glossary-terms-and-definitions)
+ for this course, or go back to [Databases in data analytics](https://www.coursera.org/learn/data-preparation/supplement/uXqEX/databases-in-data-analytics).
+
+<img width="638" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/03e8d4a2-755e-4c47-a82e-70cffb4af3c5">
+
+**Type of JOINs** <br>
+<img width="631" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1c317b29-0f34-42bd-936e-2b426988b421">
+
+**INNER JOIN** <br>
+<img width="640" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a6259313-9892-47ce-b537-02c3f4542318">
 
 
+**LEFT JOIN** <br>
+<img width="644" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1d51e00-30ef-4aa3-8f62-dab23851564c">
 
 
+**RIGHT JOIN** <br>
+<img width="644" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6a4c6486-c62a-4d1a-967d-c2742d6570d9">
 
 
+**FULL OUTER JOIN** <br>
+<img width="637" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8580f1a9-90f0-4837-a2e5-5aab546a65de">
 
 
+**For more information** <br>
+JOINs are going to be useful for working with relational databases and SQL—and you will have plenty of opportunities to practice them on your own. Here are a few other resources that can give you more information about JOINs and how to use them: 
+
+- [SQL JOINs](https://www.w3schools.com/sql/sql_join.asp): This is a good basic explanation of JOINs with examples. If you need a quick reminder of what the different JOINs do, this is a great resource to bookmark and come back to later.  
+
+- [Database JOINs - Introduction to JOIN Types and Concepts](https://www.essentialsql.com/introduction-database-joins/): This is a really thorough introduction to JOINs. Not only does this article explain what JOINs are and how to use them, but it also explains the various scenarios in more detail of when and why you would use the different JOINs. This is a great resource if you are interested in learning more about the logic behind JOINing.
+
+- [SQL JOIN Types Explained in Visuals](https://dataschool.com/how-to-teach-people-sql/sql-join-types-explained-visually/): This resource has a visual representation of the different JOINs. This is a really useful way to think about JOINs if you are a visual learner, and it can be a really useful way to remember the different JOINs. 
+
+- [SQL JOINs: Bringing Data Together One Join at a Time](https://towardsdatascience.com/sql-join-8212e3eb9fde): Not only does this resource have a detailed explanation of JOINs with examples, but it also provides example data that you can use to follow along with their step-by-step guide. This is a useful way to practice JOINs with some real data. 
+
+- [SQL JOIN:](https://www.dofactory.com/sql/join) This is another resource that provides a clear explanation of JOINs and uses examples to demonstrate how they work. The examples also combine JOINs with aliasing. This is a great opportunity to see how JOINs can be combined with other SQL concepts that you have been learning about in this course.
 
 
 
