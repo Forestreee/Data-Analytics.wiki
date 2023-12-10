@@ -339,16 +339,16 @@ VLOOKUP may slightly differ in Microsoft Excel, but the overall concepts can sti
 <img width="606" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/94e49381-8602-4484-a588-61899c496424">
 
 <img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b237209a-275a-4221-8f43-901d7caab3e4"> <br> 
-<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1d9cece-8a35-4986-822b-2aeb270190b4">
-<img width="613" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eaeda891-32a4-4a32-a515-0757b9bc1655">
-<img width="612" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7919726d-76d1-4763-bfb8-77f1ab669b00">
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1d9cece-8a35-4986-822b-2aeb270190b4"> <br>
+<img width="613" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eaeda891-32a4-4a32-a515-0757b9bc1655"> <br>
+<img width="612" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7919726d-76d1-4763-bfb8-77f1ab669b00"> <br>
 <img width="614" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ad9880ff-5847-4265-8414-ac8f44e0c603">
 
 <img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/570342b3-f666-48e8-9f78-ad0e874f41e2"> <br>
 > [documentation for how to manually create a Pivot Table in Excel](https://support.microsoft.com/en-us/office/create-a-pivottable-to-analyze-worksheet-data-a9a84538-bfe9-40a9-a8e9-f99134456576).
-<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/09affef0-187f-4926-86d6-7b4f7de2653d">
-<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4fe8db0f-d58d-41b3-93d9-fa823d772d48">
-<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8f9b270c-9570-4842-9e25-96230c10198a">
+<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/09affef0-187f-4926-86d6-7b4f7de2653d"> <br>
+<img width="617" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4fe8db0f-d58d-41b3-93d9-fa823d772d48"> <br>
+<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8f9b270c-9570-4842-9e25-96230c10198a">  <br>
 <img width="615" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/346700d4-7ef7-4497-b045-8c261eb036f0">
 
 <img width="569" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c384b85b-d098-48a1-9640-2f4d9bf2a70a"> <br>
@@ -381,59 +381,59 @@ VLOOKUP may slightly differ in Microsoft Excel, but the overall concepts can sti
 ### Understanding JOINS
 Hey, welcome back. So far we've checked out a few different pools you can use to aggregate data within spreadsheets. 
 
-<img width="439" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/17296c54-5522-4bc5-988b-c5e0776cdd0e">
+<img width="439" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/17296c54-5522-4bc5-988b-c5e0776cdd0e"> <br>
 In this video, we'll cover how to use JOIN in SQL to aggregate data and databases. First, I'll tell you a little bit about what a JOIN actually is, and then we'll explore some of the most common JOINs in action. Let's get started. 
 
 <img width="508" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/313836ac-e9f7-4b62-8352-025bb54edd7e"> <br> 
 JOIN is a SQL clause that's used to combine rows from two or more tables based on a related column. Basically, you can think of a JOIN as a SQL version of vlookup, which we just covered. 
 
 
-<img width="233" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/023685ac-6a9c-419a-b8cd-c12046ac8a22">
+<img width="233" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/023685ac-6a9c-419a-b8cd-c12046ac8a22"> <br>
 There are four common JOINs data analysts use, inner, left, right and outer. 
 
-<img width="413" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/97948848-d58c-4db5-930b-ad9283cea118">
+<img width="413" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/97948848-d58c-4db5-930b-ad9283cea118"> <br>
 Here's a handy visualization of what each JOIN actually does. We'll use these to help us understand these functions. JOINs help you combine matching or related columns from different tables. 
 
 When we learned about relational databases we refer to these values as primary and foreign keys. 
-<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/629900de-44fa-452d-a371-9703485f546a">
-<img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/201ded75-0562-4b77-bbbb-f2a964c1a23b">
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/629900de-44fa-452d-a371-9703485f546a"> <br>
+<img width="502" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/201ded75-0562-4b77-bbbb-f2a964c1a23b"> <br>
 Primary keys reference columns in which each value is unique to that table, but that table can have multiple foreign keys, which are primary keys in other tables. For example, in a table about employees, the employee ID is the primary key and the office ID is a foreign key. JOINs use these keys to identify relationships and corresponding values. 
 
-<img width="599" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3c413b8b-1636-449f-a851-a5f42227fe0a">
+<img width="599" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3c413b8b-1636-449f-a851-a5f42227fe0a"> <br>
 An INNER JOIN is a function that returns records with matching values in both tables. 
 
-<img width="404" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f3ceb6d0-dc09-46ed-b900-27733b922496">
-<img width="409" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d1fdd50-5ebf-4b6b-971c-73f5146e15a0">
+<img width="404" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f3ceb6d0-dc09-46ed-b900-27733b922496"> <br>
+<img width="409" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d1fdd50-5ebf-4b6b-971c-73f5146e15a0"> <br>
 If we think about our tables as a Circles of the Venn diagram, then an inner join would return the records that exist for the tables are overlapping. For the records to appear and the results table, they'll have to be key values in both tables. The records were only merged if there are matches in both tables. When we input JOIN into SQL, it usually defaults to INNER JOIN, so a lot of analysts will use JOIN as shorthand, instead of typing the whole query. 
 
 
-<img width="569" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e562a063-527e-4ac0-bbda-4751b4db4217">
-A LEFT JOIN is a function that will return all the records from the left table and only the matching records from the right table. 
+<img width="569" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e562a063-527e-4ac0-bbda-4751b4db4217"> <br>
+A LEFT JOIN is a function that will return all the records from the left table and only the matching records from the right table.  <br>
 Here's how you can figure out which table is left or right. In English and SQL, we read from left to right. 
 
-<img width="507" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b03ab98f-81d7-4278-a158-ddf8835129d3">
+<img width="507" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b03ab98f-81d7-4278-a158-ddf8835129d3"> <br>
 The table mentioned first is left, and the table mentioned second is right. You can also think of left as a table name to the left of the JOIN statement, and right as a table name to the right of the JOIN statement. 
 
-<img width="406" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e9b8447f-d206-4a43-9bac-bbbacc87d16a">
+<img width="406" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e9b8447f-d206-4a43-9bac-bbbacc87d16a"> <br>
 In this diagram, you'll notice that the entire left tables are colored in, and that's the overlap with the right table which shows us that the left table and the records it shares with the right table are being selected. Each row in the left table appears in the results, even if there are no matches in the right table. 
 
-<img width="583" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5db2c4b9-2201-41a0-bb11-b3256e88edab">
+<img width="583" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5db2c4b9-2201-41a0-bb11-b3256e88edab"> <br>
 RIGHT JOIN does the opposite it'll return all records from the right table and only the matching records from the left. 
 
-<img width="382" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/544e0e67-3e90-4001-9708-029b49eb747b">
+<img width="382" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/544e0e67-3e90-4001-9708-029b49eb747b"> <br>
 You can get the same results if you flip the order of the tables and use a LEFT JOIN. 
 
-<img width="405" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d18281c0-5785-4e95-b9d6-64ca2db9d486">
+<img width="405" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d18281c0-5785-4e95-b9d6-64ca2db9d486"> <br>
 For example, SELECT * FROM tableA LEFT JOIN tableB is the same as SELECT * FROM tableB RIGHT JOIN table A. 
 
 
-<img width="549" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2cce7fcd-15f2-4a69-8dd8-2849389cd185">
+<img width="549" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2cce7fcd-15f2-4a69-8dd8-2849389cd185"> <br>
 Finally, there's outer joints outer join combines RIGHT and LEFT JOIN to return all matching records in both table. 
 
-<img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9abcc3ac-30d6-4b94-8957-918f8f1770c5">
+<img width="381" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9abcc3ac-30d6-4b94-8957-918f8f1770c5"> <br>
 This means it will return all records in both tables. If there are records in one table without a match, it'll create a record with no values for the other table.
 
-<img width="386" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/026a17e6-2bb6-4164-8d0b-5bb7009734c3">
+<img width="386" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/026a17e6-2bb6-4164-8d0b-5bb7009734c3"> <br>
 Using JOINs can make working with multiple data sources a lot easier and it can make relationships between tables more clear.
 
 
@@ -454,42 +454,42 @@ In this case, the employees table. And then, we'll input INNER JOIN and the othe
 
 >> ![image](https://github.com/Forestreee/Data-Analytics/assets/127470270/145aa1ac-2100-43db-a338-f775e9e622b4)
 
-<img width="388" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9c2b917b-3dc7-4649-846f-a5ab279abdf1">
+<img width="388" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9c2b917b-3dc7-4649-846f-a5ab279abdf1"> <br>
 Now, let's run it. And there. Now we've got a list of employee names and department IDs for the employees that have those IDs. But we could use LEFT or RIGHT JOIN to return a list of all employee names and their departments when available. 
 
 Let's try both really quickly. This will start similar to the last word. 
 
-<img width="276" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e54004f2-f400-4e37-a28f-c7ab4090d584">
-<img width="290" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/285cb0ee-704c-4bb3-b56f-84fc9d40ff48">
+<img width="276" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e54004f2-f400-4e37-a28f-c7ab4090d584"> <br>
+<img width="290" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/285cb0ee-704c-4bb3-b56f-84fc9d40ff48"> <br>
 We'll put in SELECT * AS and FROM again, but this time we'll say LEFT JOIN and use on like we did with the last query. 
 
-<img width="291" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b3639af-7df7-47a4-89fa-06f7de29a9be">
+<img width="291" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b3639af-7df7-47a4-89fa-06f7de29a9be"> <br>
 When we execute the query, we get back this new list with the employee names and departments. 
-<img width="453" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/80e73133-5739-4473-bc9c-7a9fca6cd7ed">
+<img width="453" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/80e73133-5739-4473-bc9c-7a9fca6cd7ed"> <br>
 But you'll notice there's no values. These are places for the right table which is departments in this case didn't have corresponding values. 
 
 
-<img width="352" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ca95d957-0e97-4933-8541-52e873c8aadf">
-Let's try right join just to test it out. This query will be almost the same, only difference is that we'll use the RIGHT JOIN clause to return all the rows from the right table whether they have matching values in the table to the left of the JOIN statement or not. 
-<img width="419" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2db974fa-e9e0-4bc9-9f1f-60504ed29913"> 
+<img width="352" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ca95d957-0e97-4933-8541-52e873c8aadf"> <br>
+Let's try right join just to test it out. This query will be almost the same, only difference is that we'll use the RIGHT JOIN clause to return all the rows from the right table whether they have matching values in the table to the left of the JOIN statement or not.  <br>
+<img width="419" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2db974fa-e9e0-4bc9-9f1f-60504ed29913">  <br>
 In this case, the right table is departments. 
 
 
 
 Now, let's try out one last JOIN, OUTER. OUTER JOIN will fetch all of the employee names and departments. 
-<img width="349" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/944db212-c82e-43b4-b122-2aa4e13e9655">
-Again, this query will start a lot like the other ones we've done. We'll use SELECT * AS and FROM to choose what data we want and how. We'll grab this from the employees table. 
-<img width="325" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e8a783fb-9c54-40f1-84d9-760174c4874e">
+<img width="349" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/944db212-c82e-43b4-b122-2aa4e13e9655"> <br>
+Again, this query will start a lot like the other ones we've done. We'll use SELECT * AS and FROM to choose what data we want and how. We'll grab this from the employees table.  <br>
+<img width="325" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e8a783fb-9c54-40f1-84d9-760174c4874e"> <br>
 And put full OUTER JOIN with the departments table to get all of the records from both. We'll also use on again here. 
 
-<img width="496" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/76251814-2065-45bf-b285-0fde6526653e">
+<img width="496" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/76251814-2065-45bf-b285-0fde6526653e"> <br>
 Now we can run this. And we'll get all the employee names and departments from these tables. There will be nulls in the department_name column and the employee_name column and role columns because we've joined columns that don't have matching values. 
 
-<img width="365" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7eb68dbe-092c-42c6-aabb-c6577e833b69">
+<img width="365" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7eb68dbe-092c-42c6-aabb-c6577e833b69"> <br>
 And there, now you know how JOINs work. JOINs are super useful when you need to work with data from multiple related tables. They give you a lot of flexibility with how you combine and view that data, and if you ever have trouble remembering what inner, right, left or, outer join do, just think back to our Venn diagram. We'll keep learning about aggregating data and SQL next time. See you soon!
 
 
-<img width="917" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fc3b0dbd-0708-425a-9fc7-769f820fcf23">
+<img width="917" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fc3b0dbd-0708-425a-9fc7-769f820fcf23"> 
 
 
 
@@ -588,82 +588,83 @@ JOINs are going to be useful for working with relational databases and SQL—and
 ### COUNT and COUNT DISTINCT
 Hi, it's great to have you back. By now we've discovered that spreadsheets and SQL have a lot of tools in common. Earlier in this program, we learned about COUNT in spreadsheets. Now it's time to look at similar tools in SQL: COUNT and COUNT DISTINCT. In this video, we'll talk about when you'd use these queries and check out an example. Let's get started. 
 
-<img width="503" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2327ca9b-714f-4caa-a956-0e2dd24367e4">
+<img width="503" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2327ca9b-714f-4caa-a956-0e2dd24367e4"> <br>
 COUNT can be used to count the total number of numerical values within a specific range in spreadsheets. 
 
-<img width="438" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/09727e40-76ee-488f-8ed7-47f7a81585fb">
+<img width="438" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/09727e40-76ee-488f-8ed7-47f7a81585fb"> <br>
 COUNT in SQL does the same thing. COUNT is a query that returns the number of rows in a specified range, 
 
 
-<img width="462" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19a5d8c5-2c37-4e3d-931f-73b3e95b9b60">
+<img width="462" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19a5d8c5-2c37-4e3d-931f-73b3e95b9b60"> <br>
 but COUNT DISTINCT is a little different. COUNT DISTINCT is a query that only returns the distinct values in that range. Basically, this means COUNT DISTINCT doesn't count repeating values. 
 
-<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2cf29b1f-6a8d-4abb-bdce-8586ca61e68b">
-As a data analyst, you'll use COUNT and COUNT DISTINCT anytime you want to answer questions about how many. 
-> Like how many customers did this? Or how many transactions were there this month? Or how many dates are in this dataset? 
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2cf29b1f-6a8d-4abb-bdce-8586ca61e68b"> <br>
+As a data analyst, you'll use COUNT and COUNT DISTINCT anytime you want to answer questions about how many. <br>
+> Like how many customers did this? Or how many transactions were there this month? Or how many dates are in this dataset? <br>
 And you'll use them throughout the data analysis process at different stages. 
 
-For example, you might need them while you're cleaning data to check how many rows are left in your dataset. 
+For example, you might need them while you're cleaning data to check how many rows are left in your dataset. <br>
 Or you might use COUNT and COUNT DISTINCT during the actual analysis to answer a "how many" question. 
 
-You'll run into these kinds of questions a lot. So COUNT and COUNT DISTINCT are really useful to know. But let's check out an example to see COUNT and COUNT DISTINCT in action. 
-For this example, we're working with a company that manufactures socks. 
+You'll run into these kinds of questions a lot. So COUNT and COUNT DISTINCT are really useful to know. <br>
+But let's check out an example to see COUNT and COUNT DISTINCT in action. <br>
+For this example, we're working with a company that manufactures socks.  <br>
 We have two tables: Warehouse and Orders. Let's take a quick look at these tables before we start querying. First, we'll check out the Warehouse table.
 
-<img width="544" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f7cbbd5a-759f-49a2-9065-32ff7e27b2f7">
-<img width="174" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7ed48a45-8f5f-42b2-91cf-998e3326a90d">
+<img width="544" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f7cbbd5a-759f-49a2-9065-32ff7e27b2f7"> <br>
+<img width="174" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7ed48a45-8f5f-42b2-91cf-998e3326a90d"> <br>
 You can see the columns here: warehouse ID, warehouse alias, the maximum capacity, the total number of employees, and the state the warehouse is located in. 
 
-<img width="156" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2ea461d7-e5de-4029-97de-7b54245f06a5">
-<img width="372" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a129da15-e197-4b76-b8ef-235625fa4ee6">
+<img width="156" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2ea461d7-e5de-4029-97de-7b54245f06a5"> <br>
+<img width="372" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a129da15-e197-4b76-b8ef-235625fa4ee6"> <br>
 We'll pull up the top 100 rows of the Orders table next. We can use LIMIT here to limit the number of rows returned. This is useful if you're working with large datasets, especially if you just want to explore a small sample of that dataset.
 
 
  From this query, we're actually going to start with a FROM statement so that we can alias our tables. 
-<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d4434db-9629-474a-b3ba-dc6657f034e9">
-Aliasing is when you temporarily name a table or column in your query to make it easier to read and write. Because these names are temporary, they only last for the given query. 
+<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d4434db-9629-474a-b3ba-dc6657f034e9"> <br>
+Aliasing is when you temporarily name a table or column in your query to make it easier to read and write. Because these names are temporary, they only last for the given query.  <br>
 We can use our FROM statement to write in what our tables' aliases are going to be to save us some time in other parts of the query. 
 
-<img width="229" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/300bf7d4-ab30-4a7c-aa34-f631913d5914">
+<img width="229" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/300bf7d4-ab30-4a7c-aa34-f631913d5914"> <br>
 So we'll start with FROM and use aliasing to name the Warehouse Orders table, just "orders."
 
 >> <img width="570" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75107032-8d92-4039-9015-73416b730288"> <br>
 FROM  warehouse_orders.Orders AS orders 
 
-<img width="315" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/08f653ac-62db-4c57-84b9-810d975c377f">
- Let's say we need both the warehouse details and the order details because we want to report on the distribution of orders by state. We're going to JOIN these two tables together since we want data from both of them and alias our warehouse table in the process. 
-<img width="547" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1fd869eb-a6cf-4231-8a5e-ae7812e6daa2">
+<img width="315" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/08f653ac-62db-4c57-84b9-810d975c377f"> <br>
+ Let's say we need both the warehouse details and the order details because we want to report on the distribution of orders by state. We're going to JOIN these two tables together since we want data from both of them and alias our warehouse table in the process. <br>
+<img width="547" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1fd869eb-a6cf-4231-8a5e-ae7812e6daa2"> <br>
 In this case, we're using JOIN as shorthand for INNER JOIN because we want corresponding data from both tables.
 
-<img width="220" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/faa1ce8d-00da-46cb-8117-da9bfa1884db">
-<img width="547" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1fd869eb-a6cf-4231-8a5e-ae7812e6daa2">
+<img width="220" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/faa1ce8d-00da-46cb-8117-da9bfa1884db">  <br>
+<img width="547" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1fd869eb-a6cf-4231-8a5e-ae7812e6daa2">  <br>
 And now that we have the aliases in place, let's build out the SELECT statement that comes before FROM.
 
-<img width="570" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/683c4b0b-2d63-4921-9873-4304dfc18adc">
+<img width="570" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/683c4b0b-2d63-4921-9873-4304dfc18adc">  <br>
 Let's run that. And there. Now we have data from both tables joined together, and we know how to create these handy aliases. 
 
 <br>
 
-Now, we want to count how many states are in our ordered data. To do that, we'll use COUNT and COUNT DISTINCT now. 
-We can try a simple COUNT query first. We'll JOIN the Orders and Warehouse tables in our FROM statement. 
-<img width="607" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e3de9fc4-f657-439c-aa00-f5b737b75964">
-And in this case we'll start with SELECT and COUNT the number of states. Let's run this query and see what we get. 
-<img width="278" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc1f7801-0d51-4c08-b6b4-e9ce5d20bd40">
+Now, we want to count how many states are in our ordered data. To do that, we'll use COUNT and COUNT DISTINCT now.  <br>
+We can try a simple COUNT query first. We'll JOIN the Orders and Warehouse tables in our FROM statement. <br> 
+<img width="607" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e3de9fc4-f657-439c-aa00-f5b737b75964"> <br>
+And in this case we'll start with SELECT and COUNT the number of states. Let's run this query and see what we get. <br>
+<img width="278" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc1f7801-0d51-4c08-b6b4-e9ce5d20bd40"> <br>
 Wait, that's not quite right. This query returned over 9,000 states because we counted every single row that included a state. 
 
-But we actually want to count the distinct states. Let's try this again with COUNT DISTINCT. This query is going to look similar to the last one, but we'll use DISTINCT to cut out the repeated instances we got the last time. 
-<img width="508" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ed7f5937-802a-4770-a649-8d29389764a1">
-We'll use the query we just built, but replace COUNT with COUNT DISTINCT in our SELECT statement. 
-<img width="259" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6fe6fdb2-f795-4710-abba-48ab80acc1f5">
+But we actually want to count the distinct states. Let's try this again with COUNT DISTINCT. This query is going to look similar to the last one, but we'll use DISTINCT to cut out the repeated instances we got the last time.  <br>
+<img width="508" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ed7f5937-802a-4770-a649-8d29389764a1"> <br>
+We'll use the query we just built, but replace COUNT with COUNT DISTINCT in our SELECT statement.  <br>
+<img width="259" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6fe6fdb2-f795-4710-abba-48ab80acc1f5"> <br>
 Let's try this query. That's more like it. According to these results, we have three distinct states in our Orders data. 
 
 
 
-Let's check out what happens when we group by the state column in the warehouse table, which we'll call warehouse dot state. We'll use JOIN and GROUP BY in our FROM statement. Let's start there again. Then GROUP BY warehouse state.
-<img width="517" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/83b61195-b1e5-42b1-9fb0-872cc873bb5e">
-<img width="495" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75bb82c5-cd60-434f-8871-a635bc3e3b95">
+Let's check out what happens when we group by the state column in the warehouse table, which we'll call warehouse dot state. We'll use JOIN and GROUP BY in our FROM statement. Let's start there again. Then GROUP BY warehouse state. <br>
+<img width="517" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/83b61195-b1e5-42b1-9fb0-872cc873bb5e">  <br>
+<img width="495" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75bb82c5-cd60-434f-8871-a635bc3e3b95">  <br>
 Now let's build out our SELECT statement on top of that. We're still going to use COUNT DISTINCT. 
-<img width="266" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d0fff9c-ce26-4364-9856-88b9b923508e">
+<img width="266" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7d0fff9c-ce26-4364-9856-88b9b923508e">  <br>
 Let's run it. Now we have three rows, one of each state represented in the Orders data. And our COUNT DISTINCT on the number of orders sums up the count we ran earlier: 9,999. 
 
 You'll find yourself using COUNT and COUNT DISTINCT during every stage of the data analysis process. Understanding what these queries are and how they are different is key. Great job, and I'll see you again soon!
@@ -681,25 +682,25 @@ You'll find yourself using COUNT and COUNT DISTINCT during every stage of the da
 ### Queries within queries
 Hey, it's great to have you back. In this video I'll introduce you to another SQL query: subqueries. 
 
-<img width="464" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c84ab86c-9836-4bd3-b54e-d2ad0bac1b65">
-A subquery is a SQL query that is nested inside of a larger query. Have you ever seen one of those nesting doll toys? 
-<img width="510" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/300ac32a-148f-4557-9bae-97453273ade4">
-They're also known as matryoshka Russian nesting dolls. Subqueries are a lot like nesting dolls. 
-<img width="369" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/77534f1a-98df-43fb-b500-48df9b0b331d">
-<img width="510" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/300ac32a-148f-4557-9bae-97453273ade4">
-No, really. Your larger query can have a subquery in it and then that subquery could have a subquery, and then that subquery can have another subquery. 
+<img width="464" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c84ab86c-9836-4bd3-b54e-d2ad0bac1b65"> <br>
+A subquery is a SQL query that is nested inside of a larger query. Have you ever seen one of those nesting doll toys?  <br> 
+<img width="510" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/300ac32a-148f-4557-9bae-97453273ade4"> <br>
+They're also known as matryoshka Russian nesting dolls. Subqueries are a lot like nesting dolls.  <br>
+<img width="369" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/77534f1a-98df-43fb-b500-48df9b0b331d">  <br>
+<img width="510" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/300ac32a-148f-4557-9bae-97453273ade4">  <br>
+No, really. Your larger query can have a subquery in it and then that subquery could have a subquery, and then that subquery can have another subquery.  <br>
 
 But when you stack them all together, they make one query. With subqueries you can combine different pieces of logic together. Because the logic of your outer query relies on the inner query, you can get more done with a single query. This means all of the logic is in one place, which makes it more efficient and easier to read. 
 
-<img width="131" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1b70b1e2-bb5d-413b-8f81-fac9ee545054">
-<img width="131" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d9eb528c-d753-4e95-90e8-274c35a43310">
+<img width="131" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1b70b1e2-bb5d-413b-8f81-fac9ee545054">  <br>
+<img width="131" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d9eb528c-d753-4e95-90e8-274c35a43310">  <br>
 The statement containing the subquery can also be called the outer query or the outer select. 
 
-<img width="124" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b94732f7-95e6-484a-8651-c11a451fb02d">
-<img width="123" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e6233e88-9631-4733-bc2f-3a3ad2c35303">
+<img width="124" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b94732f7-95e6-484a-8651-c11a451fb02d">  <br>
+<img width="123" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e6233e88-9631-4733-bc2f-3a3ad2c35303">  <br>
 This makes the subquery the inner query or inner select. 
 
-The inner query executes first so that the results can be passed on to the outer query to use. Subqueries can get a little confusing because there's so many layers. But if you keep in mind that the innermost query executes first, it'll be easier to order your subqueries when you want them to execute. 
+The inner query executes first so that the results can be passed on to the outer query to use. Subqueries can get a little confusing because there's so many layers. But if you keep in mind that the innermost query executes first, it'll be easier to order your subqueries when you want them to execute. <br>
 Subqueries can also be nested inside all sorts of other queries. Usually you'll find subqueries nested in FROM or WHERE clauses. Let's try out some common subqueries. 
 
 <br>
@@ -710,40 +711,40 @@ We'll start with a subquery in a SELECT statement using the bike-sharing data fr
 <br>
 Note: Instead of citibike_trips, which you focused on in the above reading, this video uses citibike_stations. When you write your queries, make sure to write them with citibike_stations instead of citibike_trips.
 
-<img width="395" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f37e0db2-ed2d-4329-bbcb-3e83613d3a2d">
+<img width="395" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f37e0db2-ed2d-4329-bbcb-3e83613d3a2d"> <br>
 For the first statement, let's say we want to compare the number of bikes available at a station to the average number of bikes available. We're going to use this query to pull the average number of bikes available. Then we're going to incorporate it as a subquery.
 
-<img width="404" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/71d4035d-7642-402b-b075-cda8dc77b111">
+<img width="404" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/71d4035d-7642-402b-b075-cda8dc77b111"> <br>
 Now let's build our outer SELECT query. We want to select the station ID and the number of bikes available. 
 
-<img width="392" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d97399a-9a68-4b70-8664-138f656d8917">
-<img width="415" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cd165b90-aa2d-45fd-a42c-67724ad8743d">
-<img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9e9abe46-c6dc-4c65-bd8f-b91191672445">
-Then we'll put the SELECT query that's pulling the average number of bikes inside that outer query by using parentheses. We'll also build FROM into the subquery before closing it with another parenthesis and completing the outer query.
-<img width="598" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2b0d2c23-2848-4055-865a-cacbb4d4290e">
+<img width="392" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d97399a-9a68-4b70-8664-138f656d8917"> <br>
+<img width="415" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cd165b90-aa2d-45fd-a42c-67724ad8743d"> <br>
+<img width="416" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9e9abe46-c6dc-4c65-bd8f-b91191672445"> <br>
+Then we'll put the SELECT query that's pulling the average number of bikes inside that outer query by using parentheses. We'll also build FROM into the subquery before closing it with another parenthesis and completing the outer query. <br>
+<img width="598" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2b0d2c23-2848-4055-865a-cacbb4d4290e"> <br>
 The end of the outer join query has AS to show what we want to call this column and a final FROM statement to indicate which table we're referring to.
 
-<img width="456" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4ec880e9-7c8c-4e4c-a280-3c8eaab52ee3">
+<img width="456" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4ec880e9-7c8c-4e4c-a280-3c8eaab52ee3"> <br>
 Now let's run it. And there! We've got a table with both the number of bikes available and the average number of bikes available at different stations. 
 
 <br>
 
 It's really common to see subqueries nested in FROM and WHERE statements. So let's try those next. We could use a FROM statement to calculate the number of rides that have started at each station over time.
 
-<img width="514" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4ec29cf8-91d6-455a-b906-b4ade1cb6a3f">
+<img width="514" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4ec29cf8-91d6-455a-b906-b4ade1cb6a3f"> <br>
  We'll start with our outer query and input SELECT station_id, name, and number_ of_ rides. We'll use AS to tell it how we want the table labeled, and FROM to tell it where we're pulling data from. 
 
-<img width="521" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/30d2b52d-a408-49cd-9c64-f7701a993508">
+<img width="521" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/30d2b52d-a408-49cd-9c64-f7701a993508"> <br>
 But before we finish that query, we'll add a subquery. We'll put our parenthesis here and then SELECT the start_station_id. Then we can tell it to COUNT the number_of _rides FROM the trip data and group it by the start_station_id.
 
-<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54598d30-b439-4b79-9f5f-f57447eed2a0">
-After that, we'll close the subquery with a parenthesis so that we can continue building the outer query. We'll use AS again and then use INNER JOIN and ON to join it with the station ID data.
+<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54598d30-b439-4b79-9f5f-f57447eed2a0"> <br>
+After that, we'll close the subquery with a parenthesis so that we can continue building the outer query.  We'll use AS again and then use INNER JOIN and ON to join it with the station ID data. <br>
 Finally we'll tell it to put it in descending order. 
 
-<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7b27052d-c19a-430e-951d-c3dc601792cc">
+<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7b27052d-c19a-430e-951d-c3dc601792cc"> <br>
 Let's see what happens when we run that. We now have the number of rides started at each station.
 
->> <img width="932" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/783e62ad-f561-4c9c-a73c-03ba9ec3a15a">
+>> <img width="932" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/783e62ad-f561-4c9c-a73c-03ba9ec3a15a"> <br>
 ```
 SELECT
   id,
@@ -768,45 +769,45 @@ FROM
 
 <br>
 
-One last example. Let's use a WHERE statement. The bike-sharing company has two kinds of users: subscribers and one-time customers. Let's say we wanted a list of stations subscribers used.
+One last example. Let's use a WHERE statement. The bike-sharing company has two kinds of users: <br>
+subscribers and one-time customers. Let's say we wanted a list of stations subscribers used.
 
-<img width="366" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dcb0aa4b-3d06-4d26-8bc0-d944e9d98ab1">
-<img width="368" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54e02045-2b64-4a79-8d3b-78ee8269b034">
- As always, we start with the outer query. SELECT the station_ id and name FROM the public dataset we're using. This time we'll use a WHERE statement. We'll also use IN so that we can specify multiple values and this WHERE statement. Then we'll put our subquery in the parenthesis. We'll add SELECT, FROM, and WHERE again. But this time we'll tell it that we only want data on specific customers.
-<img width="375" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/20479fef-4fe2-41cd-8392-355b18899118">
+<img width="366" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dcb0aa4b-3d06-4d26-8bc0-d944e9d98ab1"> <br>
+<img width="368" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54e02045-2b64-4a79-8d3b-78ee8269b034"> <br>
+ As always, we start with the outer query. SELECT the station_ id and name FROM the public dataset we're using. This time we'll use a WHERE statement. We'll also use IN so that we can specify multiple values and this WHERE statement. Then we'll put our subquery in the parenthesis. We'll add SELECT, FROM, and WHERE again. But this time we'll tell it that we only want data on specific customers. <br>
+<img width="375" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/20479fef-4fe2-41cd-8392-355b18899118"> <br>
 It's good to note that you can use comparison operators in subqueries, even multiple row operators like IN, ANY, or ALL. In this case we'll use equals to indicate that we only want the subscriber user data. 
 
-<img width="470" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f379214a-e007-4b77-a069-87cb447abc29">
+<img width="470" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f379214a-e007-4b77-a069-87cb447abc29"> <br>
 Now let's run the query and we've got the station id and names for stations that fit our criteria. 
 
 That's subqueries in action. Subqueries can be challenging. There's a lot of layers to think through and you might find yourself running into errors when you practice. That's totally okay. Having to go through that challenge means you're growing. 
 
 If everything was easy, we wouldn't find new ways to grow. For me it's all about how much work and how much time I need to put in to do it. Give yourself time to practice this new concept. Coming up you'll get a chance to use subqueries to aggregate data or you can move on to the weekly challenge. 
 
-You'll take everything you've learned, using VLOOKUP, different JOINS, and subqueries and apply it to this upcoming assessment.
-<img width="309" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3e124dd5-0388-47b8-803c-a13de519f81f">
-<img width="292" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6b12529e-337a-4256-bae4-3a0ca73b9693">
-<img width="236" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ef7690ab-7490-4170-b934-a1061780911e">
+You'll take everything you've learned, using VLOOKUP, different JOINS, and subqueries and apply it to this upcoming assessment. <br>
+<img width="309" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3e124dd5-0388-47b8-803c-a13de519f81f"> <br>
+<img width="292" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6b12529e-337a-4256-bae4-3a0ca73b9693"> <br>
+<img width="236" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ef7690ab-7490-4170-b934-a1061780911e"> <br>
  We've been doing a lot of complex work. If you want to take a moment to review these videos before moving on, feel free. Once you've finished a challenge, I'll see you again for our next big learning adventure. See you soon.
 
 <img width="332" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/24aec6b3-b9d4-48c0-9b7b-eaff9c0b97c6">
 
 
 
-
 ### Using subqueries to aggregate data
 Hey there! So, we've got some experience nesting subqueries into our SQL statements to perform more complicated queries. 
 
-<img width="170" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6d1f16a5-0760-4b7c-b6fe-e313d18d754a">
+<img width="170" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6d1f16a5-0760-4b7c-b6fe-e313d18d754a"> <br>
 Now, it's time to talk about how to aggregate data with subqueries. Coming up, we'll learn about some new subcore statements and use them to aggregate data. The query we're going to build in this video is pretty advanced; it's going to be a little complicated, but I know you've got what it takes. Let's get started!
 
-<img width="88" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ebb2f0ad-c901-4126-8317-88a31cb6eb81">
+<img width="88" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ebb2f0ad-c901-4126-8317-88a31cb6eb81"> <br>
 We've used functions like WHERE to filter our data before, but the WHERE function can't be used with aggregate functions. For example, you can use WHERE on a statement and follow it with GROUP BY. However, when you want to use GROUP BY first and then use WHERE on that output, you'll need a different function.
 
-<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0442c1d8-5f3d-47f0-81d1-933685d01b83">
+<img width="482" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0442c1d8-5f3d-47f0-81d1-933685d01b83"> <br>
  This is where HAVING comes in. HAVING basically allows you to add a filter to your query instead of the underlying table when you're working with aggregate functions. That way, it only returns records that meet your specific conditions.
 
-<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2ba37a8f-3a8c-4fd3-81cb-3330be1ac8aa">
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2ba37a8f-3a8c-4fd3-81cb-3330be1ac8aa"> <br>
 Similarly, CASE returns records with your conditions by allowing you to include If/Then statements in your query. So, let's try to aggregate our data with subqueries and test out these new functions.
 
 Let's say we're working with the company that makes socks that we talked about earlier. 
@@ -815,40 +816,40 @@ Let's say we're working with the company that makes socks that we talked about e
 
 We've been asked to calculate what percentage of the orders are fulfilled by each warehouse. Basically, we're interested in knowing which warehouses are delivering the most orders.
 
-<img width="383" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b4a2eee2-f6f6-4b1f-9b6e-ccb18defe3df">
+<img width="383" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b4a2eee2-f6f6-4b1f-9b6e-ccb18defe3df"> <br>
 <img width="474" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/92e1a975-013f-480b-8ec8-663c31a6a446">
 
-We've seen these tables before, but as a quick refresher, here's the Orders table, you can see the columns here, Order ID(order_id), Customer ID(customer_id), Warehouse ID(warehouse_id), Order Date(order_date), and Ship Date(ship_date). 
-<img width="276" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc403c0d-3022-4e6f-9491-7f16d4353933">
-If we pull up the Warehouse table, we can check out its columns: 
-<img width="441" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9227e910-4760-49c5-8ef9-97238db704d4">
+We've seen these tables before, but as a quick refresher, here's the Orders table, you can see the columns here, Order ID(order_id), Customer ID(customer_id), Warehouse ID(warehouse_id), Order Date(order_date), and Ship Date(ship_date).  <br>
+<img width="276" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dc403c0d-3022-4e6f-9491-7f16d4353933"> <br>
+If we pull up the Warehouse table, we can check out its columns:  <br>
+<img width="441" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9227e910-4760-49c5-8ef9-97238db704d4"> <br>
 we have the Warehouse ID(warehouse_id), Warehouse Alias(warehouse_alias), Maximum Capacity(maximum capacity), Total Number of Employees(employee_total), and the State(state) where the warehouse is located.
 
-Before we start building the rest of our query, we'll want to alias our table names. 
-<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6115e3bb-4c1e-4c1b-bb6c-c6cbbc7e4451">
-As a reminder, aliasing is when you temporarily name a table or column in your query to make it easier to read and write. This example query is a little bit more complicated than the ones we've seen before, so aliasing will help save us some time.
+Before we start building the rest of our query, we'll want to alias our table names.  <br>
+<img width="478" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6115e3bb-4c1e-4c1b-bb6c-c6cbbc7e4451"> <br>
+As a reminder, aliasing is when you temporarily name a table or column in your query to make it easier to read and write. This example query is a little bit more complicated than the ones we've seen before, so aliasing will help save us some time. <br>
 
-We'll start by aliasing the Warehouse table in our FROM statement. The FROM statement in this query is near the end, but we'll build this first so that we can use the alias everywhere else. 
-<img width="299" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d22e22fe-3ed0-4c20-9b9b-7033d8adce18">
+We'll start by aliasing the Warehouse table in our FROM statement. The FROM statement in this query is near the end, but we'll build this first so that we can use the alias everywhere else.  <br>
+<img width="299" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d22e22fe-3ed0-4c20-9b9b-7033d8adce18"> <br>
 We'll simplify it to just "Warehouse" for the rest of this query.
 
-<img width="236" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b471592b-fde7-4b6a-9ff5-ac8c72525935">
-We know that we're going to join these tables together, so let's add that while we're working on this part of the query anyway. We're using a LEFT JOIN here because we want all the information from our Warehouse data, even if it doesn't show up in the Orders table. Then, we'll alias the Orders table as part of the statement.
+<img width="236" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b471592b-fde7-4b6a-9ff5-ac8c72525935">  <br>
+We know that we're going to join these tables together, so let's add that while we're working on this part of the query anyway. We're using a LEFT JOIN here because we want all the information from our Warehouse data, even if it doesn't show up in the Orders table. Then, we'll alias the Orders table as part of the statement. 
 
-<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3fb219c0-b7b0-44be-8ff6-085fa115fc3d">
-Now both of our tables have temporary names we can use, and we've already finished a JOIN statement. 
-<img width="522" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4abc2266-415c-4a57-9950-4a063d60cf43">
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3fb219c0-b7b0-44be-8ff6-085fa115fc3d">  <br>
+Now both of our tables have temporary names we can use, and we've already finished a JOIN statement.  <br> 
+<img width="522" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4abc2266-415c-4a57-9950-4a063d60cf43">  <br>
 But before we can build the beginning of this query, let's go ahead and add our GROUP BY statement. After this JOIN, we'll GROUP these by the Warehouse ID and Name.
 
-<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f3d762b-4d54-4298-889e-6774d463538e">
-<img width="565" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a9ca27f5-9eae-428b-a3e6-c6297c2f12da"> 
+<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f3d762b-4d54-4298-889e-6774d463538e">  <br>
+<img width="565" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a9ca27f5-9eae-428b-a3e6-c6297c2f12da">  <br>
 Now we'll go back to the beginning of the query. We'll SELECT the Warehouse ID. Then we'll use CONCAT to combine the strings with the Warehouse's State and alias as the Warehouse Name. Then we'll use COUNT to get the number of orders per Warehouse.
 
 <img width="575" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/efba1fcc-8226-423a-93d1-723141ddac7a">
 
 Next, we'll build in a subquery to pull the total number of orders placed across all warehouses. We'll input SELECT again and then write the subquery in parentheses. We'll put an asterisk after COUNT to indicate that we want to include everything from the Orders table. 
 
-<img width="572" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1ab4ad5-c5af-46ab-ad4a-6af487a2bc03">
+<img width="572" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1ab4ad5-c5af-46ab-ad4a-6af487a2bc03"> <br>
 Finally, we'll close out the subquery and use AS to name this column "Total Orders."
 
 
@@ -856,35 +857,35 @@ Finally, we'll close out the subquery and use AS to name this column "Total Orde
 
 Now that our subquery logic is complete, we can use a CASE statement to create categories for our warehouses based on how many orders they fulfill. We'll represent these as percentages. You should notice COUNT in the statement a few times. We'll start by saying when the number of orders from our Orders table is less than or equal to 0.2, then the table will say "Fulfilled 0 to 20% of orders." 
 
-<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5672ca6-d2a8-46ed-a40f-15d92bcf310f">
+<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5672ca6-d2a8-46ed-a40f-15d92bcf310f"> <br>
 And then, we'll use WHEN again to indicate that when the number of orders is greater than 0.2 and less than or equal to 0.6, it'll say "Fulfilled 21% to 60% of orders." After that, we can use ELSE to have everything that doesn't meet the criteria of our CASE statement say "Fulfilled more than 60% of orders." 
-<img width="596" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1a81027-7935-4ef0-ab0a-190d551c72ab">
-<img width="592" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc38978d-198e-48dc-afb3-6a04306740cb">
+<img width="596" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1a81027-7935-4ef0-ab0a-190d551c72ab"> <br>
+<img width="592" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc38978d-198e-48dc-afb3-6a04306740cb"> <br>
 
 Then we'll use END AS to name this column "Fulfillment Summary."
 
 <br>
 
-That brings us back to the portion of the query we've already written, but we're going to add a HAVING statement at the very end of this query. 
-<img width="595" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56629591-aa43-4f04-ab22-a3cb9cc14516"> 
-Our Warehouse table has warehouses that are currently being built, and we want to filter those out since they aren't fulfilling orders yet. We can use HAVING to only include warehouses that have at least one order.
+That brings us back to the portion of the query we've already written, but we're going to add a HAVING statement at the very end of this query. <br>
+<img width="595" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56629591-aa43-4f04-ab22-a3cb9cc14516">  <br>
+Our Warehouse table has warehouses that are currently being built, and we want to filter those out since they aren't fulfilling orders yet. We can use HAVING to only include warehouses that have at least one order. 
 
 Now, before we execute this query, let's take a moment to look at the whole thing.
 
-<img width="583" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/00aa81a4-e6c4-47e7-a7f7-13ccc475e378">
-<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdd44541-7a1b-43a5-aa1f-4c731c4f0063">
-<img width="589" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/84ed0c14-c58e-4870-8c35-f5ed5cfc634b">
+<img width="583" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/00aa81a4-e6c4-47e7-a7f7-13ccc475e378"> <br>
+<img width="594" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdd44541-7a1b-43a5-aa1f-4c731c4f0063"> <br>
+<img width="589" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/84ed0c14-c58e-4870-8c35-f5ed5cfc634b"> <br>
  We have an outer SELECT, a COUNT subquery, a CASE statement, a JOIN, and HAVING all wrapped into one query. We've built a really complex query, so let's run it to see the new table.
 
-<img width="560" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/884da36e-f89e-415e-b239-55762ac3bd53">
+<img width="560" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/884da36e-f89e-415e-b239-55762ac3bd53"> <br>
 And there! Now we can easily identify what percentage of our company's total orders are being fulfilled by each Warehouse. 
 
-<img width="491" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f843527-08c5-4ea2-b3b9-17e53552ffe1">
+<img width="491" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f843527-08c5-4ea2-b3b9-17e53552ffe1"> <br>
 This Warehouse has met our criteria, and we can see here in the Fulfillment Summary column the percentage categories we outlined in our CASE statement. Obviously, since we included a HAVING statement to specify only warehouses with at least one order, there aren't any warehouses currently under construction in this table.
 
 That really complicated query we wrote created the specific table of data we can use to easily compare how these warehouses are performing. There you go! That's a quick taste of what it's like to work with subqueries and data aggregation. 
 
-<img width="442" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e4194e4d-a958-4e9f-aabc-e1c7c93cdc3a">
+<img width="442" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e4194e4d-a958-4e9f-aabc-e1c7c93cdc3a"> <br>
 Clauses like HAVING and CASE, paired with subqueries, will help you build more and more complex queries, which lets you do more and more complex things in SQL.
 
 
@@ -906,11 +907,11 @@ Clauses like HAVING and CASE, paired with subqueries, will help you build more a
 
 
 <img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4cda5d05-ce12-4e75-a6e6-1f6e57670966"> <br>
-- Subqueries are usually nested in the SELECT, FROM, and/or WHERE clauses. Subqueries can’t be nested in SET queries.
+- Subqueries are usually nested in the SELECT, FROM, and/or WHERE clauses. Subqueries can’t be nested in SET queries. <br>
 - You can nest subqueries within SELECT, FROM, and/or WHERE clauses.
 
 <img width="566" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f515f30e-f770-4533-8484-9cbd5703d5c2"> <br> 
-- Comparison operators such as >, <, or = help you compare data in subqueries. You can also use multiple row operators including IN, ANY, or ALL.
+- Comparison operators such as >, <, or = help you compare data in subqueries. You can also use multiple row operators including IN, ANY, or ALL. 
 - You can use comparison operators such as greater than, less than, or equal to within subqueries.
 
 <img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c11e1922-cdfc-48c6-88ba-2a0217522c4e"> <br>
@@ -950,7 +951,7 @@ Clauses like HAVING and CASE, paired with subqueries, will help you build more a
 ### Justin: Where data analysis takes you
 Hi, I'm Justin. I work here at Google in the Google Cloud space. I lead a small team of data analysts who answer business problems for our executive team. The first thing I would tell you about my journey to analytics was, it was not direct. I came to Google three years ago and I have been doing data analytics and I've really been enjoying that role. It's tied together this through line of excitement about data and answering questions that have an impact. 
 
-<img width="494" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/186dfd89-db64-4399-9ffd-ec7092a493b4">
+<img width="494" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/186dfd89-db64-4399-9ffd-ec7092a493b4"> <br>
 Your career path is not always straightforward. Maybe data analytics won't be my final destination. But what I would say is just keep changing little by little, figure out what's exciting about your role right now, in my case, it was, I loved avoiding politics and coalition-building and really just bringing better facts and better insights to really motivate decisions. 
 
 So figure out what you like about your current role, your current job, and then, figure out what different role could you take that would build on that, but maybe get you more of what you like. Be curious. The number one skill is really just asking why and then going and trying to answer that question. It will lead you down along whether it's Wikipedia to understand this model there is someone usually saying, "Why did they use that model?" You go and look up that model and sort of follow that thread. Or there's so many great resources for different languages, if you want to understand SQL. There's so many great tools, but I guess the number one thing is just sort of follow your curiosity. 
