@@ -17,6 +17,7 @@ Hey there, future data analysts! You've made a lot of progress so far. It's not 
 Early on, we jumped right into the world of data analytics and saw how data played a part in your everyday life. <br>
 <img width="402" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54767092-61b3-4ee8-bc98-62ee3d509986"> <br>
 You learned how to navigate spreadsheets and why structured thinking was key to solving problems. <br>
+
 <img width="399" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e0cffff3-93ab-486c-84bb-56825f42eca4"> <br>
 You also explored the best ways to collect and store your data. From there, you gained an understanding of clean data and data integrity. You've identified how to ask the right questions and learned to clean data. 
 
