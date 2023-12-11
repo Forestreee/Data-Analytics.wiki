@@ -552,7 +552,6 @@ For example, the space between the bars of a bar graph like this one should be s
 Finally, there's movement. Movement is used to create a sense of flow or action in a visualization. One of my favorite examples is the data viz, the Wealth and Health of Nations. <br>
 >> <img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1137ae3c-3594-498d-bc92-b23d09880b37"> <br> 
  This viz showcases a correlation between the financial health and physical health of nations. It traces these elements over time so you can see how the two correlated effects play out.  <br>
-
 >> <img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fa0634f4-f035-47c9-afe4-4ee13f8a789b"> <br>
 The movement pulls in data from the 1800s all the way up until recently. <br>
 <img width="565" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/167a80d8-8717-4bcb-a786-65efe63e652a"> <br>
