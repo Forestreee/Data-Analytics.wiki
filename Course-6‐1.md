@@ -528,7 +528,7 @@ Next, we have colors, and colors are, well, colors. Of course, in the eyes of ar
 Colors can be described by their hue, intensity, and value. <br>
 >>> <img width="651" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eaa7247c-d6f2-4d6e-90fb-4976a37bf27b"> <br>
  The hue of a color is basically its name, red, green, blue and so on. <br> 
->>> <img width="663" alt="image" src="https://github.com/Forestreee/Data->> Analytics/assets/127470270/4aff5cd7-d0c1-4302-b96f-e5c09fdedbd0"> <br>
+>>> <img width="662" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b7faa13c-3dd1-481e-9dd7-dd58f242cb44"><br>
 Intensity is how bright or dull a color is, <br>
 >>> and finally, there's value. The value is how light or dark the colors are in a visualization. In more scientific terms value indicates how much light is being reflected.  <br>
  <img width="388" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56f189e2-6481-47d6-9c51-0c2323ed18f8"> <br>
