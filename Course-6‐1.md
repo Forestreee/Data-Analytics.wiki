@@ -611,25 +611,69 @@ It proves that there's a place for creative expression in data analytics. Coming
 
 
 ## Data visualization impact
+Welcome back, let's jump in. Hopefully by now we've developed a clear picture of data viz. We've explored everything from design principles to the types of charts you can use in your visualizations. Choosing the right visualization for your data findings can often come down to one question. 
+
+<img width="546" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2b88d99a-935a-4027-913c-4adcce377807"> <br>
+Which one will make it easiest for the user to understand the point you're trying to make? 
+
+No matter how complex your analysis is, your audience will only care about what's in front of them and how easy they can understand it. As you complete your analysis, you'll have to decide which visualization serve your needs and your audiences needs for each task. <br>
+<img width="657" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c60b994c-ee8e-46c6-a20e-b0f56a1fd267"> <br>
+For example, if you want to show a comparison of the different age groups of visitors to a website, a line graph with a line for each age group, plus one for total users would work well.  <br>
+<img width="643" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/088a943c-73d2-418f-af8f-2b33c5b7d7c6"> <br>
+Let's say you want to highlight the differences among the age groups to compare them or directly, for that you might use a positive negative bar chart like this.
+
+We've touched on this before, but let's make some more connections between the data you'll have after analysis and the visualizations you'll want to use for different cases. We'll start with some charts. You've worked with some of these before and will cover more about charts with more examples later. You'll also discover that the best charts to suit your purposes might depend on the needs of your industry, and company, and the stakeholders who will be in your audience. 
 
 
+<img width="650" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cc1fce86-e292-4799-9cef-2f5fb6f7e496"> <br>
+For comparing data over time we showed you how line graphs could be effective. 
 
 
+<img width="630" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fa6e4a72-2290-475e-96e0-ea1cc997f6c6"> <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d8d010be-999a-43b7-91e7-6181425226d9"> <br>
+Like in this one bar graphs and stacked bar graphs, along with area charts, can also be good ways to visualize how data changes over time. By the way, there's a lot of charts out there, we'll give you as much information as possible about as many as we can. But doing your own research or practicing using them in visualizations will also be helpful. 
 
 
+<img width="655" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6868c12b-0943-4056-ae54-bfb5dc019f96"> <br>
+<img width="653" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c45a8f15-e7c0-49ae-a49b-f3a93c858d66"> <br>
+Okay, when you're comparing distinct objects like in our example about mobile versus computer usage, ordered bar, and group bar graphs, and ordered column charts are useful.
 
 
+<img width="569" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/89e561db-8bd6-4840-82e8-000e4f146db5"> <br>
+Then there's charts that show parts of a whole. This is known as data composition, and it's achieved by combining the individual parts of a visualization and displaying them together as a whole.
+
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b6ef7a30-3859-4dc0-832d-9ec7a12688e5"> <br>
+<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/36b0144b-4d04-4385-8d2b-4ea9d5f3c791"> <br>
+ Stack bars, donuts, stacked areas, pie charts and tree maps can do all this. 
 
 
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f9784100-fcb4-40a0-a504-0e89f9a2ada2"> <br>
+<img width="620" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/512f6485-3ef1-4da4-9592-8983b9df02ef"> <br>
+Now to show relationships in your data, you might want to use scatterplot and bubble charts, column/line charts and heatmaps. Let's revisit the happiness data vis to show you an example of this. <br> 
+> <img width="299" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/afa352c7-537e-4ea3-8785-a21d7aadb214"> <br>
+Each of these scatterplots show the relationship between a country's happiness score and one of the factors that contributes to that score. <br>
+<img width="539" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/75b42080-34e9-4fab-81b7-eb66f41162fd"> <br>
+So the health versus happiness scatterplot shows a strong relationship between the life expectancy of people living in a country and how happy those people are. Basically, as life expectancy increases, so does their happiness score. 
 
+<img width="641" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7a7403a1-25f2-4ca7-b249-18fbfe8370e8"> <br>
+Speaking of happiness, a successful data visualization results in a happy audience. So it's important to understand how your audience is viewing your data visualizations, since they should always be top of mind. And it all starts in the brain, when processing information our brains try to find patterns and rely on visual context. 
 
+As data analysts, we can use our understanding of the human visual system to produce better visuals. When we create visualizations, we can do so in a way that helps the audience process the information and helps them remember what they're seeing. 
 
+Visual journalists Dona Wong proposes that effective visuals, like the database we've been discussing here have three essential elements. <br>
+<img width="499" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/33db3010-182b-4173-bb05-d90198225620"> <br>
+> The first is clear meaning, good visualizations clearly communicate their intended insight. 
 
+> The second is a sophisticated use of contrast, which helps separate the most important data from the rest using visual context that our brains naturally look for. 
 
+> The third essential element for effective visuals is refined execution. Visuals with refined execution include deep attention to detail, using visual elements like lines, shapes, colors, value, space and movement. In other words, the elements of art that we talked about earlier. 
 
+The first rule in most businesses is to satisfy the customer, it's no different with data analytics. While your customers will probably be managers and other stakeholders, you should always think of them first when creating data visualizations. Think about the five-second rule we called out earlier. If you make your data viz easy to look at and understand quickly, then you have done your job and then you'll be satisfied just like your customers. 
 
+Coming up we'll talk about design, thinking and data visualizations. See you soon.
 
-
+> Question: <br>
+<img width="905" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3d07a2be-d4b6-4860-9d1c-dc0287385cfa">
 
 
 
