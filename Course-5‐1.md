@@ -1,7 +1,7 @@
 # Google Data Analytics Professional
-# [Analyze Data to Answer Questions](https://www.coursera.org/learn/analyze-data/home/module/1)
+# [Analyze Data to Answer Questions]
 
-# WEEK1 - Organizing data to begin analysis
+# WEEK1 - [Organizing data to begin analysis](https://www.coursera.org/learn/analyze-data/home/module/1)
 Organizing data makes the data easier to use in your analysis. In this part of the course, you’ll learn the importance of organizing your data through sorting and filtering. You’ll explore these processes in both spreadsheets and SQL as you continue to prepare your data for analysis.
 ## Learning Objectives
 * Describe what is involved in the data analysis process with reference to goals and key tasks
