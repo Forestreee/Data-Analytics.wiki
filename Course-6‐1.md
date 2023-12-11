@@ -526,30 +526,34 @@ But the asymmetrical shapes in this map are still instantly recognizable as coun
 Next, we have colors, and colors are, well, colors. Of course, in the eyes of artists and analysts, colors can be much more complex. <br>
 >> <img width="122" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7f2db263-eea2-4152-8a74-6afd4db4fe61"> <br>
 Colors can be described by their hue, intensity, and value. <br>
+
 >>> <img width="651" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/eaa7247c-d6f2-4d6e-90fb-4976a37bf27b"> <br>
  The hue of a color is basically its name, red, green, blue and so on. <br> 
+
 >>> <img width="662" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b7faa13c-3dd1-481e-9dd7-dd58f242cb44"><br>
 Intensity is how bright or dull a color is, <br>
+
 >>> and finally, there's value. The value is how light or dark the colors are in a visualization. In more scientific terms value indicates how much light is being reflected.  <br>
  <img width="388" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56f189e2-6481-47d6-9c51-0c2323ed18f8"> <br>
 Dark values with some black added are called shades of color, like these shades of green.  <br>
 <img width="661" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ded30f90-1e49-4e2f-b91f-b5c1335bcc38"> <br>
 Light values with white added are called tints, like these tints of blue.  <br>
-<img width="660" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7924e5ff-d02f-4e78-8f44-8597e971e7c3"> <br>
+>>>> <img width="660" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7924e5ff-d02f-4e78-8f44-8597e971e7c3"> <br>
 <img width="659" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19c6d890-eddf-4593-9c52-a72d99285f03"> <br>
 In this map, there are shades and tints of gray. The value of these colors help us understand the population data in the map and varying the color's value can be a very effective way to draw our audience's attention to specific areas. 
 
->>> <img width="101" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/98ea9fdd-3ab4-4296-a529-332b840bb6ae"> <br>
- Space is the area between, around and in the objects. There should always be space in data visualizations, just not too much or too little.  <br>
-<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6cb5bfbb-762e-4921-b322-54584c535059"> <br>
+> <img width="101" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/98ea9fdd-3ab4-4296-a529-332b840bb6ae"> <br>
+Space is the area between, around and in the objects. There should always be space in data visualizations, just not too much or too little.  <br>
+>> <img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6cb5bfbb-762e-4921-b322-54584c535059"> <br>
 <img width="655" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/467ef313-5a0c-42c5-86da-91592d770ff5"> <br>
 For example, the space between the bars of a bar graph like this one should be smaller than the width of the bars themselves. This will draw the viewer's attention to the bar and the data it represents instead of the empty space. 
 
->>> <img width="148" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/175f1d37-865a-4bdf-9f2f-183f9b26a073"> <br>
+> <img width="148" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/175f1d37-865a-4bdf-9f2f-183f9b26a073"> <br>
 Finally, there's movement. Movement is used to create a sense of flow or action in a visualization. One of my favorite examples is the data viz, the Wealth and Health of Nations. <br>
-<img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1137ae3c-3594-498d-bc92-b23d09880b37"> <br> 
+>> <img width="443" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1137ae3c-3594-498d-bc92-b23d09880b37"> <br> 
  This viz showcases a correlation between the financial health and physical health of nations. It traces these elements over time so you can see how the two correlated effects play out.  <br>
-<img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fa0634f4-f035-47c9-afe4-4ee13f8a789b"> <br>
+
+>> <img width="567" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fa0634f4-f035-47c9-afe4-4ee13f8a789b"> <br>
 The movement pulls in data from the 1800s all the way up until recently. <br>
 <img width="565" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/167a80d8-8717-4bcb-a786-65efe63e652a"> <br>
 <img width="574" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8146edf3-6250-4da1-a351-a69559ef0119"> <br>
