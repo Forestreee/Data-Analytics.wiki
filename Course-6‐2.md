@@ -1,7 +1,7 @@
 # Google Data Analytics Professional
-# [Share Data Through the Art of Visualization](https://www.coursera.org/learn/visualize-data/home/module/2)
+# [Share Data Through the Art of Visualization]
 
-# WEEK2 - Creating data visualizations with Tableau
+# WEEK2 - [Creating data visualizations with Tableau](https://www.coursera.org/learn/visualize-data/home/module/2)
 Tableau is a tool that helps data analysts create effective data visualizations. In this part of the course, you’ll learn all about Tableau and explore the importance of creativity and clarity while visualizing your data analysis findings.
 ## Learning Objectives
 * Identify Tableau as a data visualization tool and understand its uses
