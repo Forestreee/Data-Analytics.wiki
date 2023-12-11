@@ -810,25 +810,32 @@ Submit 3-5 sentences (150-200 words) answering this question, explaining how dat
 
 # Explore visualization considerations
 ## Headlines, subtitles, and labels
+Hello again. We've learned data visualizations are designed to help an audience process information quickly and memorably. You might remember the 5-second rule we covered earlier. Within the first five seconds of seeing a data visualization, your audience should understand exactly what you're trying to convey. Five seconds might seem like a flash, but adding in descriptive wording can really help your audience interpret and understand the data in the right way.  <br>
+<img width="139" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/06370393-705e-4771-99e0-f5a8db73de82"> <br>
+Your audience will be less likely to have questions about what you're sharing if you add headlines, subtitles, and labels. 
 
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3b6699dc-aec9-47bf-adb6-de4435f5feb8"> <br>
+One of the easiest ways to highlight key data in your data viz, is through headlines. A headline is a line of words printed in large letters at the top of the visualization to communicate what data is being presented. It's the attention-grabber that makes your audience want to read more. Take charts, for example. 
 
+<img width="529" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1f550153-b6e9-40fb-b522-4f24a81ddfdb"> <br>
+A chart without a headline is like a report without a title. You want to make it easy to understand what your chart's about. Be sure to use clear, concise language, explaining all information as plainly as possible. Try to avoid using abbreviations or acronyms, even if you think they're common knowledge. 
 
+The typography and placement of the headline is important too. It's best to keep it simple. Make it bold or a few sizes larger than the rest of the text and place it directly above the chart, aligned to the left. Then, explain your data viz even further with a subtitle. 
 
+<img width="561" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4094b87c-8681-44f4-a786-1afc4ea7dbc4"> <br>
+A subtitle supports the headline by adding more context and description. Use a font style that matches the rest of the charts elements and place the subtitle directly underneath the headline. 
 
+Now, let's talk about labels. Earlier, we mentioned Dona Wong, a visual journalist who's well known for sharing guidelines on making data viz more effective. She makes a very strong case for using labels directly on the data instead of relying on legends. This is because lots of charts use different visual properties like colors or shapes to represent different values of data. 
 
+<img width="558" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2c5e9968-11af-43be-b3bb-24d4819c3eb0"> <br>
+<img width="533" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/25a30851-3960-4ea4-adf1-aee95a5dc09f"> <br>
+A legend or key identifies the meaning of various elements in a data visualization and can be used as an alternative to labeling data directly. Direct labeling like this keeps your audience's attention fixed on your graphic and helps them identify data quickly. <br>
+<img width="385" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4ccc1542-38e2-42b3-ac1d-269d2a3bcb0a"> <br>
+While legends force the audience to do more work, because a legend is positioned away from the chart's data. The truth is, the more support we provide our audience, the less work they have to do trying to understand what the data is trying to say, and the faster our story will make an impact. Now that we've covered how to make a data viz as effective as possible. 
 
+Next up, we'll figure out how to make it accessible to all. See you in a bit.
 
-
-
-
-
-
-
-
-
-
-
-
+> <img width="886" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/453fde2a-7cc8-4f37-9bda-fc7ba28b5c4c">
 
 
 
@@ -859,57 +866,79 @@ Submit 3-5 sentences (150-200 words) answering this question, explaining how dat
 
 
 ## Accessible visualizations
+Hey, great to have you back, let's dive back in. Over 1 billion people in the world have a disability. That's more than the populations of the United States, Canada, France, Italy, Japan, Mexico, and Brazil combined. Before you design a data viz, it's important to keep that fact in mind. Not everyone has the same abilities, and people take in information in lots of different ways. You might have a viewer who's deaf or hard of hearing and relies on captions, or someone who's color blind might look to specific labeling for more description. We've covered a lot of ways to make a data visualization beautiful and informative. And now it's time to take that knowledge and make it accessible to everyone, including those with disabilities. 
 
+Accessibility can be defined a number of different ways. Right from the start, there's a few ways you can incorporate accessibility in your data visualization. 
 
+<img width="629" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8791625d-9f05-4c19-bb3d-2af0ba603d2f"> <br>
+You'll just have to think a little differently, it helps to label data directly instead of relying exclusively on legends, which require color interpretation and more effort by the viewer to understand. This can also just make it a faster read for those with or without disabilities. <br>
+<img width="545" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5385f825-c87d-4cc2-90d3-3c5ef681a692"> <br>
+Check out this data viz, the colors make it challenging to read and the legend is confusing. <br>
+<img width="589" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0810e08e-eab6-469a-8977-e68d3372fc21"> <br>
+Now, if we just remove the legend and add in data labels, bam, you've got a clearer presentation. 
 
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b0ddd95-c1dd-4b45-98a1-da02490a5395"> <br>
+Another way to make your visualizations more accessible is to provide text alternatives, so that it can be changed into other forms people need, such as large print, braille, or speech. 
 
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5209b73-62b4-4d57-ade1-7f86bdf3b6ae"> <br>
+Alternative text provides a textual alternative to non-text content. 
 
+<img width="308" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/50edf456-ee2d-43f4-b0df-686de121dfa9"> <br>
+It allows the content and function of the image to be accessible to those with visual or certain cognitive disabilities. 
 
+<img width="633" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/82997b7e-f8b7-4707-b81d-04466fe36a05"> <br>
+Here's an example that shows additional text describing the chart. 
 
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f060916-9044-4785-9676-55ee22ece3e4"> <br>
+And speaking of text, you can make data from charts and diagrams available in a text-based format through an export to Sheets or Excel. 
 
+<img width="624" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3807055e-c8cc-414c-ac8b-a355864d6dbc"> <br>
+You can also make it easier for people to see and hear content by separating foreground from background. 
 
+<img width="421" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c287b021-3b7c-487a-bf39-8a3887fd912f"> <br>
+Using bright colors, that contrast against the background can help those with poor visibility, whether permanently or temporarily clearly see the information conveyed. 
 
+> Question: <br>
+<img width="920" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/60ffad38-2c64-4a12-b2c8-94a72973bf04"> <br>
+>> Red-green color blindness is the most common and occurs when red and green look like the same color. You can avoid placing green on red or red on green in your visualizations. 
 
+>> Blue-yellow color blindness is less common and occurs when it is difficult to tell the difference between blue and green, or yellow and red. You can also avoid using these colors on top of or next to each other.
 
+>> For more information, refer to these resources: <br>
+[Types of Color Blindness](https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/color-blindness) <br>
+[Web Accessibility Guidelines, Contrast & Color](http://web-accessibility.carnegiemuseums.org/design/color/)
 
+<img width="614" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ecf00742-ad8f-426b-a997-ffac69bc28cc"> <br>
+<img width="392" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/669ffed3-1940-49cc-aa27-1cc02882cd4a"> <br>
+Another option is to avoid relying solely on color to convey information, and instead distinguished with different textures and shapes. 
 
+<img width="628" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/720e40a3-2766-4f79-ad41-e0477a501616"> <br>
+Another general rule is to avoid overcomplicating data visualizations. Overly complicated data visualizations turn off most audiences because they can't figure out where and what to focus on. That's why breaking down data into simple visualizations is key. 
 
+<img width="530" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/30e1b93f-5fcc-443a-b670-6a3890ce52db"> <br>
+A common mistake is including too much information in a single piece, or including long chunks, of text or too much information and graphs and charts. This can defeat the whole purpose of your visualization, making it impossible to understand at first glance. <br>
+Ultimately, designing with an accessibility mindset means thinking about your audience ahead of time. Focusing on simple, easy to understand visuals, and most importantly, creating alternative ways for your audience to access and interact with your data. 
 
+And when you pay attention to these details, we can find solutions that make data visualizations more effective for everyone. So now you completed your first course of exploration of data visualization. You've discovered the importance of creating data viz that cater to your audience while keeping focus on the objective. <br>
+You learned different ways to brainstorm and plan your visualizations, and how to choose the best charts to meet that objective. And you also learned how to incorporate elements of science, art and even philosophy into your visualizations. 
 
+Coming up we'll check out how to take all of these learnings and apply them in Tableau. You'll get to see how this data visualization tool makes your data viz work more efficient and effective. See you soon.
 
-
-
-
-
-
-
-
-
+> Question: <br>
+<img width="892" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/59206d89-5645-44d1-b3a0-f147b75d9c1d">
 
 
 
 ## Andrew: Making data accessible
+ I'm Andrew and I'm a data and Insights Manager on the ads research Insights Team. What does that actually mean? I help my company Google, make better decisions through data and I also work with our data to tell stories for marketers. Basically data storytelling at scale. Accessibility should be built into everything we do. 
 
+<img width="593" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c4ba78cf-74d4-4707-b179-915961dfa670"> <br>
+Accessibility is really about making sure that you are creating data visualization, graphs, charts, tables, that anyone can interact with whether they have a long term or even as a temporary form of impairment. It could be auditory, it could be visual, could be sensory in some way. Typically the ones we talked about in data visualization have to deal with color and contrast. Or maybe they can't see. So there's a number of things you can do any visualizations as you're getting, ready to show people and bring it out into the world. 
 
+To make it easier for them to understand your graph, and understand the points you're trying to make, and just to make yourself more inclusive, you're going to create this stuff and you're not going to be the one presenting it anymore. It's going to show up in a place where you won't be the one being able to navigate the data for people and frame it for people. And that's a good thing. <br>
+But as it moves further away from you, you also won't be there standing by it being able to explain it to people and be like, hey, here's the point, or, hey, maybe you can't read or see this or maybe these colors are confusing, let me make sure that you got the point clearly. It's just a way of making sure that everyone in the room is able to experience the thing you've worked so hard on and able to take away the point in a clear way that they too, can basically take action on the data that you spent all this time working with and making you know presentable for folks. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+So all these things, they're great for accessibility and they're more inclusive but they're also this making you a better data analyst and a better storyteller, because they force you to become more empathetic of your audience and who's receiving your data. You're making this to move the hearts and minds of other people to convince someone else that this data is meaningful to them and they should take an action on it. Or they should know this and they should use this for the organization or for their lives or for whatever the thing may be. And so, by focusing on accessibility, by focusing on the audience, by making it more inclusive, you're making your data clear and more impactful for everyone.
 
 
 
