@@ -369,17 +369,85 @@ Just understand the risks that come with sharing your dashboards. After all, sha
 
 
 ## From filters to charts 
+So far, we've focused a lot on understanding our audience. Whether you're trying to engage people with data storytelling or creating dashboards designed for a certain person or group, understanding your audience is key. As you've learned, you can make dashboards that are tailored to meet different stakeholder requirements. To do this, it's important to think about who will be looking at the data and what they need from it. 
 
+<img width="429" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a0d8f8e2-3057-4784-bcde-4cc45b2365fe"> <br>
+In this video, we'll continue exploring how to create compelling visuals to tell an interesting and persuasive data story. One great tool for doing this is a filter. You've learned about filters and spreadsheets and queries, 
 
+<img width="501" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4cae277a-1632-4166-89d2-37381fd1dc7b"> <br>
+but as a refresher, filtering means showing only the data that meets a specific criteria while hiding the rest.
 
+Filtering works the same way with dashboards—you can apply different filters for different users based on their needs.
 
+Tableau lets you limit the data you see based on the criteria you specify. Maybe you want to filter data and the data set to show only the last six months, or maybe you want to see information from one particular customer. You can even limit the number of rows or columns in a view. To explore these options, let's return to our world happiness example. 
 
+<img width="592" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b268fd3a-99e0-4eb5-baf3-797dcc51e7e9"> <br>
+Say your stakeholders were interested in only a few of the topics that affect overall happiness. Filtering for just gross domestic product, family, generosity, freedom, trust, and health, and then creating individual scatterplots for each would make this possible.
 
+You can also use filters to highlight or hide individual data points. For instance, if you have a scatterplot with outliers, you may want to explore what your plot would look like without them. However, note that this is just an example to show you how filters work; it's not okay to drop a data point just because it's an outlier. Outliers could be important observations, sometimes even the most interesting ones, so be sure to put on your data detective hat and investigate that outlier before deciding to remove it from your dashboard. 
 
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1282333-ac25-4dcf-be7a-730dc14897f7"> <br>
+Here's how to do it. To filter data points from the view, we can choose a single data point or click and drag in the view to select several points.
 
+<img width="512" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e16d909b-8027-49c9-854d-0a5584bb3725"> <br>
+<img width="495" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e1750142-114c-46e7-aaf3-f1949d3090ad"> <br>
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/332b5bd9-b317-4477-890c-b2ab2a50652c"> <br>
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c84f1fe6-264c-4f39-a862-677bba326350"> <br>
+ Let's choose just one. Then on the tool tip that appears, we'll select "exclude" to hide it or we could have chosen to do it the other way by keeping only selected data points.
 
+<img width="250" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/adc93f6d-4737-4ec4-9f93-83bb32c946cf">  <br>
+<img width="379" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/98de12bf-92e0-47c0-bb8d-e43134130c89"> <br>
+Here's another example. If your data is in a table, you can filter entire rows or columns from your view. To do this, we'll select the rows we want in the view. Then, on the tool tip that appears, we'll choose to keep only those countries. Again, we could have also selected the data points we wanted to exclude and picked that option instead.
 
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1699a794-fa70-40d4-a26f-119eb0b4b9cb"> <br>
+<img width="621" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/85eefc28-2112-4fbd-9a1c-f647c86cf073"> <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4cad3c03-ec7d-4995-99a4-f18491d68294"> <br>
+Or if you like, we can even prefilter a Tableau dashboard. This means that your stakeholders don't have to filter the data themselves. Basically, by doing the filtering for them, you can save them time and effort and direct them to the important data you want them to focus on. 
 
+Personally, I think the best thing about filters is they let you zero in on what's important. Sometimes I'm working with a huge data set, and I want to concentrate only on a specific area, so I'll add a filter to limit the data displayed on my dashboard. This cuts the clutter and gives me a simple, clear visual. 
+
+I use filters a lot when working with data about advertising campaign performance. Filters help me isolate specific tactics, such a search or YouTube ads, to see which ones are working best and which ones could be improved. 
+
+> Question: <br>
+<img width="674" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/47c6ba4e-2752-4530-a349-5541519c5cef">
+
+<br>
+
+By limiting and customizing the information I'm looking at, it's much easier for me to see the story behind the numbers. And as I'm sure you've noticed, I love a good data story. As a data analyst, you'll often be relying on spreadsheets to create quick visualizations of your data to tell your story. Let's practice building a chart in a spreadsheet. To follow along, use the spreadsheet link in the previous reading, also included in the video.
+
+> If you would like to follow along with the video, click the link below <br> 
+[Customer Service Survey Responses](https://docs.google.com/spreadsheets/d/1DWIKPvtci3Gq6Qbz15SjjY6l4wbc_4I-CpVaFDPneDA/template/preview?resourcekey=0-OOpDEJqur_5qsHXNIt2Bqg)
+
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6e5ae2c9-1f5c-4fdf-b562-7ea9b413e17b"> <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/20d54980-83e5-4208-8d0e-ca013f528c5c"> <br>
+ We'll be using Google Sheets, so this might look a little different in other spreadsheet platforms, like Excel. We'll begin by filtering just the data on how many customers purchase basic plus or premium software packages. 
+
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/57a1f24d-ae29-40ea-8c9a-e97dad811e64"> <br>
+To start, select the column for the software package and insert a chart. The spreadsheet suggests what it thinks is the best type of chart for our data, but we can choose any type of chart you'd like. 
+
+<img width="624" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/436705fb-84a6-4af4-9da4-e62e357232b8"> <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7126664e-1be3-48cf-ac18-f481991b91dc"> <br>
+Spreadsheet charts also let you assign different styles, access titles, a legend, and many other options. Feel free to explore the different functionality later on. We'll also cover this more in a reading. There's lots of different options to choose from. 
+
+> _To continue following along with the video, click the **Country of Response** tab (the second tab) in your copy of the spreadsheet._
+
+<img width="559" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3a9e05d8-1c05-44e2-b9eb-3842158493dd"> <br>
+Let's say we also have data on which countries our customers are from and their overall satisfaction score for the software they purchased.
+
+<img width="560" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4eac308d-af8c-4004-8b39-af96cb3f0914"> <br>
+<img width="558" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4e17e16d-1082-4e9c-8e45-997c66fcc5dc"> <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cdf051b8-e3f5-406a-a3a0-6ef348a2eece"> <br>
+ First, highlight columns A and B, then click on "insert" and then "chart" again under "chart type." You want to select the first map option. 
+
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ed6b02e2-ebbe-4fa3-8b36-84befeabb8b6"> <br>
+Voila! Now we have a map that summarizes a customer survey scores by country. We can also customize this chart by clicking "customize" in the top right corner. 
+
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/68feb287-553e-4a12-8822-aba33a4d8127"> <br>
+Let's say we wanted to change our colors from red and green to a gradient so it's more accessible. We can do that by clicking "geo" and then change the min color to the lightest shade of blue, the mid color to the middle shade of blue, and the max color to the darkest shade of blue to show the spectrum of scores from low to high. <br>
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f702461c-50de-49e2-a42c-d3cc044e52cd"> <br>
+ Now we have a map chart that shows where respondents are most satisfied with their software in dark blue and least satisfied with their software in light blue. And this will be easier for anyone in our audience with color vision deficiencies to understand. 
+
+Tableau and spreadsheets are common tools for creating data visualizations. By using their built-in functionalities like filters and charts, you can zero in on what information is most important and create compelling visuals for your audience. And now that we've explored some ways to create visuals, it's time to start preparing our data narrative. Coming up, we're going to talk more about telling stories with data and organizing presentations. I'll see you soon.
 
 
 
@@ -648,95 +716,114 @@ Just understand the risks that come with sharing your dashboards. After all, sha
 
 # Sharing data stories
 ## Compelling presentation tips
+Businesses everywhere know the power of using data to solve problems and achieve goals. But all the data in the world won't get you anywhere if your stakeholders can't understand it or if they can't stay focused on what you're telling them. So you want to create presentations that are logically organized, interesting, and communicate your key messages clearly. An effective presentation supports your narrative by making it more interesting than words alone.
 
+It starts with how you want to organize your data insights. 
+<img width="150" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5c525830-9eb6-40db-9ee3-d78dbe3bfadc">
+The narrative you share with your stakeholders needs characters, a setting, a plot, a big reveal, and an "aha moment," just like any other story.
 
+> <img width="126" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b81cd978-3248-49b6-9b3a-339273cbeaec">
+ The characters are the people affected by your story. This could be your stakeholders, customers, clients, and others. When adding information about your characters to your story, you have a great opportunity to include a personal account and bring more human context to the facts that the data has revealed—think about why they care.
 
+> <img width="112" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/55735164-6925-48d8-96d4-f4a6c2741182">
+ Next up is a setting, which describes what's going on, how often it's happening, what tasks are involved, and other background information about the data project that describes the current situation.
 
+> <img width="89" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/58263891-9520-4944-ad8b-582ff3d81ccc">
+The plot, sometimes called the conflict, is what creates tension in the current situation. This could be a challenge from a competitor, an inefficient process that needs to be fixed, or a new opportunity that the company just can't pass up. This complication of the current situation should reveal the problem your analysis is solving and compel the characters to act. 
 
+> <img width="124" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aadaed81-e7c8-4b0a-9c31-095a8ea25c9b">
+The big reveal, or resolution, is how the data has shown that you can solve the problem the characters are facing by becoming more competitive, improving a process, inventing a new system, or whatever the ultimate goal of your data project may be. 
 
+> <img width="146" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3d277ae2-d494-442d-ac14-cfe872479ff1">
+Finally, your "aha moment" is when you share your recommendations and explain why you think they'll help your company be successful. 
 
+When I'm working on a presentation, this is where I like to start, too. Using these basic elements to outline your presentation could be a great place to start, and they can help you organize your findings into a clear story. And once you decided on these five key parts of your story, it's time to think about how to pair your narrative with interesting visuals because as you're learning, an interesting and persuasive data story needs interesting and persuasive visuals. Coming up, you'll learn even more about how to be an expert data storyteller.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> Question: <br>
+<img width="912" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2fc8cb38-a5af-4258-ba0e-76ebcfeb9f4a">
 
 
 
 ## Sharing a narrative
+Welcome back. 
+
+<img width="153" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7927a7a5-c988-4f61-af62-b6b4334723eb"> <br>
+Now that you know how to prepare the key parts of your data story—the character, setting, plot, big reveal, and the aha moment—it's time to think about the visuals and how your slideshow should look. It's always good to remember that your presentation reflects on you.
+
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1011d651-cc5c-4118-877d-80ed766a6236"><br>
+<img width="592" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9accf04e-3c89-462a-9d43-b23f1f86f1ef"> <br>
+<img width="597" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/04fa25a8-70aa-42ca-b547-494e38ce07b1"> <br>
+<img width="605" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/56c53bd8-ce91-49b3-b74e-dff51acb69e8"> <br>
+ If it's messy, disorganized, or full of images that don't support your story, your audience could easily lose confidence in your results and recommendations. 
+
+<br>
+
+On the other hand, if your slideshow looks professional and appealing, you've got a better chance to capture your audience's attention and keep them focused on your main points. <br>
+
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1c234a64-acab-4a7d-abcc-658150128ff1">  <br>
+ Themes are a great tool for this.  <br>
+<img width="624" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/24e01e5b-73f6-4e15-ba1d-e8a09e862725"> <br>
+They control the color, font types and sizes, formatting, and positioning of text and visuals.  <br>
+<img width="624" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f7bc398c-4093-4431-81eb-d18e528ae03c"> <br>
+Some themes are fun or creative, while others have a more professional look.  <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7666490e-899f-4e19-8e41-8d66338fa54a"> <br>
+By choosing a theme that matches the tone and information you're communicating,  <br>
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/354e64ad-3249-4243-b7eb-612ebff8b8b1">  <br>
+your presentation will have a consistent look and support the argument you are trying to make. 
+
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/737f8aec-5607-43b1-a3d9-5a6944987933">  <br>
+Next comes the title. It's good to include a title and subtitle that describe what you're about to present.
+<img width="624" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c87ccd8d-46a4-4059-9613-8394ef9ee0d6"> <br>
+ You should include the date of your presentation too, especially if you're including data that's likely to change over time. Specifying a date, such as a "date created" or "date last updated," gives anyone viewing your presentation important context.
+
+ A good slideshow guides the audience through your main communication points, but it doesn't repeat every word you say or give a lot of written information.  <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/286f747a-23a8-4f22-88d4-31f9fe7f2e6a"> <br>
+Part of your job is to choose what information to include. This might be a description of what's being shown in a visual, the first step in a process, a set of directions, or an important message that you want to be sure your audience understands and remembers. <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/68561417-7ca9-401f-9be8-f201183b256e">  <br>
+ Also, be sure to adjust the font size so your audience can easily read what you've written. A good rule is to keep texts to less than five lines and 25 words per slide. Basically, you want your audience focused on what you're saying, not busy reading the slides.  <br>
+Also, choose your words carefully. It's always smart to avoid slang terms, abbreviations that people might not know, and words or phrases that are specific to one particular region. 
+
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/236c1868-4c9a-460a-970f-61fa7964b933"> <br>
+Now let's discuss visuals. Visuals help the audience quickly understand the content of each slide. They can help you make a point in a way that words might not be able to alone.  <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4d85de62-18d5-4474-be6e-b8217589aeb6"> <br>
+Great visuals don't leave room for interpretation because the meaning is instantly understood.  <br>
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/97bbe786-5e15-4ecf-aff3-489bd6104545"> <br>
+When you include visuals on a slide, try not to share too many details all at once. Choose just the data points that support your points, especially your key message.  <br>
+<img width="512" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f77cdddd-a7ed-4390-8f9d-2ecc7e3a50cb"> <br>
+I like to ask myself, "What's the single most important thing I want my audience to learn from my analysis?" That helps me decide which visuals will be most likely to get the point across. 
+
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f98c380c-e463-4b26-a6a7-e2394435b9b8"> <br>
+If you have several important things you need to include, don't cram them all on one slide; instead, create a new visual for each point. Then add an arrow, a call-out, or another clearly-labeled element to direct your audience's attention toward what you want them to look at. 
+
+<img width="624" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/20956919-7fe4-484d-a628-61eb3a9dd3ac"> <br>
+Finally, when you get to your big reveal and aha moment, your visuals must communicate these messages with clarity and excitement.  <br>
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f61ac9a-ba8e-43d0-8d03-996fead6d67a"> <br>
+These are the most powerful discoveries from your analysis—make it feel that way. 
 
 
+Before you go, there's one last thing I'd like to share. It's a quick tip for knowing when to copy and paste, link, or embed a visual into a slideshow. This can be challenging for new data analysts, but there are some simple points to keep in mind. <br>
+<img width="192" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/299724ba-63c6-49db-898b-95161ba86df8"> <br>
+ When you copy and paste a visual into your presentation, you can edit it directly within your slideshow. If your visual or its data points exist in other places, such as a Tableau dashboard, any changes you make will not affect them there.
 
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1f3205b6-daf5-49d4-9b15-4f6e1802b213"> <br>
+ Now, this also means your visuals won't be updated if the original dataset changes. This means your visual might not be reflecting the latest information,  <br>
+<img width="69" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/466dc1d0-3a18-4d8a-9de5-c1e91ef2a39c"> <br>
+but if you link your visual within your presentation, the visual lives within its original file, and the slideshow connects to it with the visual's URL.  <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8346aa40-75a3-4523-9f0d-2d313a57ab01"> <br>
+Because the two files are now linked, when you make changes to the original file, say a spreadsheet, the changes will automatically appear in your presentation. This can be useful if the data is likely to change over time. Your slideshow will always be up-to-date. 
 
+<img width="102" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e0ebf79e-e242-441e-9de8-b042a2578af1"> <br>
+Finally, an embedded object also lives in the original source file, but the difference is that it doesn't get automatically updated if the source file changes. <br>
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f2fe5f8d-439e-416c-ae47-36a16624dd18"> <br>
+ The embedded copy is completely independent. Similarly, you can make changes to it in your presentation without affecting the visual or data points from the original source file. 
 
+The main difference between pasted, linked, and embedded objects has to do with where you store them and how you update them after you place them in your slideshow. Now that you're beginning to understand how to make great slideshows, take a few minutes to practice what you've learned. 
 
+<img width="132" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8e94cc1c-fedb-4f98-969a-d1cac6a50ee7"> <br>
+Create a new slideshow and select an appropriate theme. Add your text, visuals, and an exciting reveal at the end. Try pasting, linking, and embedding visuals from different sources to see how they behave differently. You can design a presentation about any dataset that interests you. It doesn't need to be long or have a ton of information. Just take the first steps and have fun telling your own data story.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> Question: <br>
+<img width="903" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6e88ea12-601b-45b2-86b2-58d3d1c34dd9">
 
 
 
