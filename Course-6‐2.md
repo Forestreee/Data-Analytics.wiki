@@ -273,31 +273,87 @@ Coming up, we'll talk about effective data visualizations and some ways you can 
 
 
 ## Create a data visualization in Tableau 
+Hi and welcome back. In this video, we're going to use Tableau to create a data viz, a great way to share insights with others. To begin, you'll need to download the dataset we'll use for this activity. Click the link to create a copy of the dataset and download it. If you don't have a google account, download the dataset directly from the attachment. 
 
+> **Important note** <br>
+This is a companion tutorial. After you follow along with the instructor, you can practice again with the hands-on activity that comes next. <br>
+(Optional) If you prefer, you may skip this video tutorial and move on to the activity now. Link to activity: 
+[Hands-On Activity: Working with Tableau](https://www.coursera.org/learn/visualize-data/quiz/AlTiN/hands-on-activity-working-with-tableau). <br>
+To follow along with the instructor in Tableau Public, download the matching Excel dataset and link below: <br> 
+[CO2 Dataset](https://docs.google.com/spreadsheets/d/1Um8szXOWKl4nbgBsSkCegC1qgxdH-YXi/template/preview)
 
+As we go through the steps, you can put this video on one side of the screen and follow along in another window. You might notice your screen is slightly different from what you see here. Tableau might have updated its interface but the steps should be pretty much the same. First, log in to Tableau public. If you haven't created an account, go back to the reading about logging into Tableau public.
 
+Okay, now go to the circle in the upper right corner of the window and select my profile. From there, choose Create a Viz. This will open the Tableau public interface. From the connect to data window, go to the files tab and upload the CO2 dataset we downloaded earlier.
 
+Or you can navigate to the data tab at the top of the Tableau public interface. Under the dropdown, click new data source. Then open the CO2 dataset.
 
+<img width="545" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d32f900e-e851-431c-962e-fae038fe15ae">
+After the data uploads, the screen will show the data source interface. Underneath connections, double click on the sheet's CO2 data cleaned to load that data into the main part of the screen. You can also drag and drop the sheet into the area where it says drag tables here.
 
+<img width="620" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/78f07580-e158-4ff1-b3b9-3d960b1fb66f">
+ Click update now to preview the data you opened in the bottom portion of the screen. 
+<img width="620" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54503fe2-21e9-4a91-8b59-96ac21e6be6d">
+By default, Tableau will only show the first 1000 rows in the table, but you can increase the number of rows in the setting above the data view. 
+<img width="565" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e101960d-3c93-4457-82ab-0cb55b655f37">
+Each row corresponds to a single data point and each column represents a different feature.
 
+<img width="403" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a825c488-43ef-4edb-a4d2-0008f5a44d27">
+ Tableau interprets the type of data in each column. Each icon represents a different type of data. For example, a number sign represents numerical data while an abc represents string data. A globe represents geographic data and so on. Tableau is interpreted the first 2 columns as geographic data. The third column is string data and the last three columns as numeric data.
 
+ All right, let's make a database that demonstrates the amount of CO2 emissions that come from each country.
 
+To do this, choose the sheet 1 tab in the lower left of the display.
+<img width="479" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9a4f3454-1424-4b48-9892-48b8c0d4179b">
+<img width="436" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/839ada03-2345-49e2-99c1-487cca7e9f00">
 
+On the far left of the screen is a banner with column names above a grey line. In tableau, these are called the dimensions of the data.
+Below this line are the different measures that you can track for these dimensions. 
 
+<img width="396" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/da33fcf0-08e7-40df-a56a-cbac7c3c1896">
 
+To create a chart that displays the CO2 emissions per country, we're going to start by double clicking the country name dimension.
 
+The main display will show a map of the countries on the planet with dots indicating which countries are represented in the data.
 
+The dots are all the same size because with no measure selected. Tableau defaults to scale each country equally.
 
+If you want to scale by CO2 emissions, we'll need to include a specific measure. 
+<img width="511" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/72e77865-a840-4b48-aac9-e4deaccdb18d">
+Double click or drag and drop onto the sheet the measures CO2 kilotons.
+<img width="595" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8cb194c6-2ce1-42b8-9157-b1d05d4f72c8">
+ This will change the size of the dots to be proportional to the amount of CO2 emitted.
 
+Tableau has a wide selection of options for depicting the measures for a given dimension. 
+<img width="317" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9bcbb205-1d56-40e2-b896-600b20926606">
+Most of these options are contained in the middle column between the main display and the columns with dimensions and measures. Now, let's customize the look of our chart to better communicate trends in the data. If we drag and drop a measure on one of the marks such as color, size and label, we can change that aspect of the measures visualization on the chart.
 
+For instance, say we want to change the color of the CO2 measure. 
+<img width="361" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6cd63743-a6e7-4517-bc7c-f29cb8683958">
+We would drag the measure CO2 kilotons to the box with the color label. Then we can select this box to pull up a list of color options. Feel free to pause this video and play around with the different options. Get creative, if you ever want to reverse a change that you make to a tableau sheet, just use the back arrow. There it is. We just created our first chart using tableau.
 
+ But what if we wanted to change the dimensions or measures? Instead of visualizing the CO2 per country, maybe we want to chart the CO2 per capita per region. 
+<img width="621" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/254a286b-c9f3-43ee-9802-4dc22d199893">
+To do this, we could double click on the dimension region and then do the same for the measure CO2 per capita. This builds a new chart.
 
+<img width="574" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2a5c7dc8-b884-4866-b38c-c3c90ef81da5">
+We can edit the title by hovering the cursor over the title box and clicking on the arrow to bring up a drop down menu. Then we'll choose edit title.
 
+Let's give it the name global CO2 emissions. Or if we wanted to delete a chart, we could select the clear sheet button in the toolbar.
+<img width="588" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d1cf8d4e-31d4-453d-8745-81aea83d76c5">
+ This will wipe out the chart and bring us back to an empty sheet. 
+<img width="441" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/932cb062-2130-41e3-8120-1c6774b21e8e">
+Don't worry if you do this by accident or change your mind. The back button introduced earlier will bring the chart back. To delete a sheet entirely, right click on the sheets tab at the bottom of the screen and select delete.
+<img width="363" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c029f361-6c8a-4ec2-9c4c-c751ddf10d03">
+ We won't be able to delete a sheet if it's the only sheet in our file, but be careful. Unlike clearing a sheet, deleting a sheet altogether cannot be undone.
+<img width="541" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2f252a9b-01f6-4706-88be-d6cfab7df49e">
+Make sure to save your progress by clicking the save icon or hovering over the file tab and selecting save.
 
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/60cc162e-5a86-4417-a50d-6daa684a0abc">
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5d7a1525-3305-4d6c-ae83-f19905ecc9ca">
+If you are asked to create an extract, return to the data source tab and click, create extract, then click save again. 
 
-
-
-
+Congratulations. Now you're ready to start visualizing your data. This is far from the end of the story though. Soon you will explore even more advanced tools in Tableau.
 
 
 
@@ -395,26 +451,31 @@ Coming up, we'll talk about effective data visualizations and some ways you can 
 
 # Creating visualizations in Tableau
 ## Optimize the color palette in data visualization
+Hi there. In this video we'll take a closer look at effective and ineffective data visualizations using Tableau. That's right. Even though this platform can help you create some really beautiful visuals, all of those features and functions can lead to something that's just not very useful too. You might remember the five second rule we spoke about earlier. A sign of a good data visualization is that once you show it to an audience, they should understand what you're trying to convey within five seconds. This means it's clear, effective, and most importantly, convincing. If you keep that rule of thumb in mind before you begin any Tableau Viz, you'll be on the right path to creating good visuals. Let's take a look at an example of a good use of a diverging color palette. 
 
+<img width="536" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f0b56c9-0a3c-4f64-ba53-1f41ad15451b">
+A diverging color palette displays two ranges of values using color intensity to show the magnitude of the number and the actual color to show which range the numbers from. It's a good way to show the difference between numbers. 
 
+<img width="604" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/13992357-256b-404e-bf4d-e7210f09023b">
+Here, green is associated with higher numbers and red with lower numbers. You may come across tables like this as it relates to business metrics and KPIs. The colors you choose should fit within the scope of the audience's expectations. While this might not always be true globally, a lot of people associate green with positive and red with negative. This makes things nice and clear. 
 
+<img width="360" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d2e532fc-3d51-4176-8de8-a7a8df6d739b">
+Here's an ineffective data Viz example. 
+<img width="595" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/29be8622-a404-4fe1-b0a2-401af754e2b7">
+There's a lot about this Viz isn't working well, but these colors are hard to read. This graph uses green and orange and the data points are really close together. These colors don't clearly show the difference between low and high data points. 
 
+Data visualization allows us to share meaningful stories about data, but we can't do it if it's too hard for the audience to understand the data Viz were sharing. Using color pairings that don't fit your audience's expectations could add another layer of unnecessary complexity. Brace yourself because there's another way to make an ineffective data visualization even worse.
 
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7eecd260-3dcb-4d16-816f-d1945a28bf21">
+ If you add a few too many labels, you end up with a data visualization that's really hard to take in. 
+<img width="503" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9402dcbf-4b8a-4814-baaf-432a30bdb6e9">
+Doing this makes the visualization too busy. It takes up too much space and it prevents the labels from being clearly shown. All of this is made worse by using different fonts across the labels. What we have here is good data turn bad because of the visuals. 
 
+Having an interactive visualization can be useful for both your audience and for you as the analyst. But just like anything else, the more power you have, the more responsibility you have. Lose sight on the qualities of a good viz and you can lose control over the story you want the data to tell. Now that you learned how to use visual enhancements to your advantage. Next up, we'll check out ways you can get even more creative with them. Stay tuned.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+> Question: <br>
+<img width="897" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/36db5e60-97dd-493e-af5a-9e2c5af74654"> <br>
+A diverging palette displays two ranges of values using color intensity to indicate magnitude. Intensity is a color’s brightness or dullness.
 
 
 
@@ -632,29 +693,112 @@ Coming up, we'll talk about effective data visualizations and some ways you can 
 
 # Optional: Work with multiple data sources
 ## Linking data in Tableau
+Hi and welcome back. In this video we're going to use Tableau to link multiple datasets. This lets analysts compare all datasets in the same visualization, visualize comparisons and combinations of data, and share more complex projects. You can put this video on one side of the screen and follow along in another window. You might notice your screen is slightly different from the video. That's okay. Tableau updates his interface from time to time, but the general steps will stay the same. And feel free to pause this video as you work in your own Tableau workspace before continuing to the next step. 
+
+To begin, we're going to need to download the four datasets we'll use for this activity, click the link to create a copy of the data sets and download them. If you don't have a google account, download the data sets directly from the attachments. 
+
+> Important note <br>
+This is a companion tutorial. After you follow along with the instructor, you can practice again with the hands-on activity that comes next. <br>
+(Optional) If you prefer, you may skip this video tutorial and move on to the activity now. Link to activity: 
+[Hands-On Activity: Practice linking data in Tableau](https://www.coursera.org/learn/visualize-data/quiz/ePEB4/hands-on-activity-practice-linking-data-in-tableau). <br>
+To follow along with the instructor in Tableau Public, click the links to the spreadsheet templates below and select "Use Template." <br>
+Links to datasets: [CO2](https://docs.google.com/spreadsheets/d/1NBV7WYvOX-WbB6f7JLm0jaaf5E-L9Me5fKVFgBkNJKo/template/preview), [Energy](https://docs.google.com/spreadsheets/d/1OZQu4Sd6TaZMRyvECZNK9rjKPnl41ToS_ZWg3xwRnCE/template/preview), Population](https://docs.google.com/spreadsheets/d/1wNQzkMZQGL9I0j7PYW1qdt9UoBYv94Yswn1ry8YBFC8/template/preview), and 
+[GDP]https://docs.google.com/spreadsheets/d/17YOeJcActweV5vJc1JjJIyMcy89Qm5AFIP1X26ymMSM/template/preview#gid=1769006840) <br>
+
+Now imagine this scenario you're working as a data analyst for a policy research institute for your current project. 
+<img width="542" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/03caca07-a55c-40a3-b0cc-3cf36ed11fea">
+You need to create a visualization that shows the CO2 emissions per capita for each country from 2000-2011. You'll also provide information about each country's population GDP and energy use.
+
+ All right, let's get started. First log into Tableau public. If you haven't created an account, refer to the earlier reading, logging into Tableau public. Go to the circle in the upper corner of the window, then choose my profile. From there, select Create a Viz. This will open the Tableau Public interface.
+
+The connect to data window will pop up. From here, you can go to the files tab and upload the CO2 dataset. Now go to the data source tab, then the connections column. From here, choose the plus icon to add another dataset.
+
+First add energy, then add GDP total and total population. Now, we'll have four datasets loaded into Tableau. You can proceed to linking them with joins. Tableau has already added energy into the multiple connections area. We can remove it by dragging it back to the connections column.
+
+Now let's create joins. 
+<img width="574" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c5b9c880-9ec9-429d-ab3d-ce61038a6eee">
+<img width="574" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a071373b-5a68-4ce3-bade-de95d4097e23">
+As a reminder, Inner and outer joins are types of relationships that can be used to combine data based on common columns of information.
+
+To set up our first join will select CO2 under connections. Beneath that in the sheets section, click and drag CO2 data cleaned to the multiple connection section. Then double click the box created by the dataset. This opens the physical table and lets us create joins. To set the first join, select the energy dataset under connections and drag the energy sheet beneath it to the right side of the CO2 data clean box. 
+<img width="587" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5fd00226-296e-441a-9eb2-1537bba2e647">
+
+A pop up window for a join will appear. It will automatically populate with year from CO2 data cleaned and year one from energy. 
+<img width="485" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95d0880d-90c3-4208-82cd-b56d19da95a8">
+If not, put year on the left side of the chart and year one on the right side.
+
+Then choose add from join clause under year. 
+<img width="512" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9a38e194-4c51-4e41-89c6-1b3cda00c2c1">
+Select country name from the drop down on the left side and country on the right side. After that, use the X to close the drop down menu. 
+
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b41e80e6-0397-4c25-a8c0-a250b5b1a785">
+Hmm, We need to fix something in our dataset. Year and year one have a number sign above them. 
+<img width="620" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9af30a4a-592c-4e76-82d7-0821e1ba21f8">
+<img width="579" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7cc87973-fdb2-4174-a7e7-f5a3eb61d042">
+
+We can click those number signs and select date instead to change the data type for each column.
+
+> Note: <br>
+<img width="933" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cf266029-a0ba-46ec-87ed-5ac49b8c74b5">
+<img width="910" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6129409d-8fee-4ed1-abd4-834628c294af">
 
 
+Now join the other datasets choose GDP total under connections. Then under sheets drag the GDP total sheet into the white space underneath the energy box.
+<img width="623" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0c00a5e2-7e22-40e7-852b-ae9dad5339da">
+The pop up window should already be populated with year one. 
+<img width="871" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ad91f5e9-8175-466e-b780-00b3ce84b4be">
+Under data source and year GDP total under GDP total before adding any additional joins the data type for year GDP total needs to be changed. Will make its data type date just like we did with the other year columns.
 
+> <img width="917" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0f4daa1b-f410-45cb-9ed6-eb8774e0ec1a">
 
+<img width="621" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9de104de-5020-489d-be25-5ae69b9ecebc">
+<img width="874" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f2ede5ad-5075-43d4-8d70-351591bb5ee4">
+<img width="376" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4817d2f4-6283-4313-9a90-29f600962f0a">
+Now continue setting the join, choose the Venn diagram between energy and GDP total. Then add new join clause under year one. A drop down menu will appear. Under C02 to data cleaned, select country name. Then the empty field under GDP total across from country name. Set the right side of the joint to Country one. Then close the join pop up.
 
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a288174b-de25-401d-bd58-a8e5311f21f3">
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c416808e-c47a-4f42-b238-c969a9b07e75">
+We'll repeat this process for total population, The last data set we downloaded. When we drag the sheet to create the join, the window should already be populated with year under data source. And year total population, under total population change year total population to the date data type to match the other year columns. Then select the Venn diagram to edit the join and click add new join clause under year. Under C02 data cleaned, choose country name then on the right side of the row, country total population. Close the pop up.
+<img width="784" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c943d82c-da97-4200-a5c4-c9648b744c0b">
+If you haven't yet be sure to update your data by clicking on the update now button.
 
+<img width="1104" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/28dd3366-06fd-4c91-a5c3-10572f869c16">
+ Nice. You've joined four different sources of data. Check out your new data set while your data set C02 went from 1960 to 2011, your other datasets went from 2000-2015. The intersection the years they have in common only includes 2000 to 2011. This is the time span that we need. 
 
+However, there are some changes we still need to make. Some of the data types need to be converted. Similar to when you change your year columns to date types. 
+<img width="624" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cca09184-0dd4-41f4-8547-7eb4e67105bb">
+You'll need to change the energy use and current GDP columns. Above the energy used column is an ABC icon. This means is a string type. 
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a07efb29-5386-450e-97f8-8cd0a43a76de">
+<img width="965" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e2196596-0615-404b-a079-7accb18e6eca">
+Select it to open a drop down and change it to number decimal current GDP is also a string type but needs to be a whole number instead. Choose the ABC icon to change it to number whole.
 
+ All right now we get to make our visualization. To begin choose the sheet one tab. You'll notice a column on the left side of the screen. 
+<img width="561" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dd8d0467-38b6-4d0a-ac15-470dabf06899">
+Under CO2 data cleaned drag country name to the detail square, drag CO2 per capita to the color square, then choose the square and edit colors. 
 
+<img width="552" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5583b48-cd93-45d8-80fa-b56c9d17b4dd">
+Select the pallete drop down and change it from automatic to red, green diverging, check the boxes for stepped color. And reversed because green is generally viewed as a good thing when it comes to CO2 emissions. You want the colors to move toward red as emissions worsen, click the show advanced drop down, then the start and end boxes. 
+<img width="526" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b225ecab-97f6-4399-a6e8-23260cfa9498">
+<img width="1037" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9b9cdd9a-fa07-4e7e-91a4-cb89dd15d1d4">
+Put zero into the start Column and 62 at the end column, then closed the window. 
 
+<img width="619" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/34f8c9a8-2d2b-4a54-bf27-839b85406225">
+<img width="525" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b404a944-2102-4adb-a5c1-ed57a512dda0">
+Drag year from under C02 data cleaned into the filters area. Choose years, next, all, and then okay. 
+<img width="600" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f06a8119-b2b4-4231-ab5d-fed9de7dcf73">
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0931ad6f-8e24-4d4f-9002-e7ec0e6e3cb9">
+In the filters box, right click on year year. Select show filter. The filter will appear on the right side of the screen. 
+<img width="522" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f1ae7765-4904-45bd-9f4a-4f09de5d02e5">
+<img width="841" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6f2d08e3-94ae-40d0-a269-b02bf590aab2">
 
+On the far right side of the screen, choose the arrow to the right of year, select single value. Now the areas will be colored only for the values of each year. Select any year between 2000 and 2011 to view that year's CO2 emissions.
 
+Make sure to save your progress by clicking the save icon or hovering over the file tab and selecting Save. 
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/63abeb64-3a28-4e18-bd54-72b6514d9a23">
+<img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d84e4c00-f108-4fdb-aebc-306204d94080">
+If you are asked to create an extract, return to the data source tab and click create extract, then click save again.
 
-
-
-
-
-
-
-
-
-
-
+Congratulations, you've linked your data and made a comprehensive data viz in tableau. The more visualizations you make, the more you'll be able to share complex analysis and insights.
 
 
 
