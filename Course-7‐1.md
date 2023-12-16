@@ -395,7 +395,7 @@ In this video, we'll discuss R's main features and functions and its advantages 
 <img width="192" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/adc96f48-c434-4af1-8bc3-ffac79166343"> <br>
 The title R refers to the first names of its two authors and plays on a single-letter title of its predecessor S. Since then, R has become a preferred programming language of scientists, statisticians and data analysts around the world. 
 
-There's lots of reasons why people who work with data love R. I want to share four with you. 
+There's lots of reasons why people who work with data love R. I want to share four with you. <br>
 <img width="153" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c898d0aa-ebc6-4a35-8dca-eabe02b0ffff"> <br>
 R is accessible, data-centric, open-source and has an active community of users. <br>
 > First R is an accessible language for beginners. Lots of people without a traditional programming language learn R. I should know. I'm one of them. R really appeals to anyone who wants to solve problems that involve data. And that's one of the things that's so great about R. 
@@ -432,39 +432,8 @@ Learning R is a huge benefit to anyone interested in becoming a data analyst. As
 
 Coming up, we'll check out the RStudio environment together. Before you use RStudio, you need to download and install the basic R interface. You'll learn how to do that in an upcoming reading. Most analysts who work with the R language use the RStudio environment to interact with R, and not the basic interface. That's why we're focusing on RStudio in this program. Following this video, you'll find resources for downloading R and RStudio if you're interested in learning more. Bye for now.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> Question: <br>
+<img width="598" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d6bf250-6909-4d7e-a164-ec90328021b6">
 
 
 
@@ -534,27 +503,111 @@ Coming up, we'll check out the RStudio environment together. Before you use RStu
 
 # Learn programming using RStudio
 ## Intro to RStudio
+Hey there. It's time to take our tour of RStudio. The examples we'll look at are from RStudio Cloud, but RStudio works in a similar way across all platforms. Feel free to use the platform that works best for you. Later on if you want to learn more, you'll find resources on how to download and install RStudio on your own device. 
+
+<img width="509" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9c9dc708-aede-4e64-8f87-d9601bab5193"> <br>
+RStudio's an IDE or integrated development environment. This means that RStudio brings together all the tools you might want to use in a single place. The R console which we explored earlier is one part of this environment. RStudio also includes an editor for writing code, and tools for managing your data and creating visuals. RStudio is built specifically for use with R. It'll help maximize your productivity as a data analyst. 
+
+Data analysis is like driving a car. You can think of R and RStudio as different parts of this car. <br>
+<img width="573" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/995b0361-bd55-4164-b59c-1263da87fd6b"> <br>
+ R is like the car engine.  <br>
+<img width="579" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6ecdf440-dc51-4220-aa3d-982f446725b8"> <br>
+RStudio is kind of like the accelerator, the steering wheel, and dashboard all-in-one. It lets you tell the engine what to do and helps you get to where you want to go. Just as a speedometer and navigation system make driving much easier, RStudio's environment makes using R much easier. 
+
+In an earlier reading, you learned how to access RStudio. <br> 
+> Would you like to set up an RStudio account to follow along with the steps in this video? <br> 
+Complete the next Hands-On Activity: [Cloud access to RStudio](https://www.coursera.org/learn/data-analysis-r/quiz/kAQV5/hands-on-activity-cloud-access-to-rstudio), and then click Continue below to play the rest of this video.
+
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bd56c2dd-9de9-4674-9112-9b98dcd1d693"> <br>
+So let's log into RStudio now and explore. The RStudio environment has four main windows called panes. Each pane helps you perform different functions. The first time you open RStudio, you'll see three panes.
+
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ff156117-30c2-44c3-8994-f62c42c3e185"> <br>
+<img width="582" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/405f0240-19ab-49bb-b7a7-6409fb3c0fbd"> <br>
+ A fourth pane is hidden by default, but it's easy to open. Just click on File in the menu, then select New File and R Script.
+
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/87b30f39-5928-4d65-959d-87c8b66b939c"> <br>
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/394bae99-d430-4972-b626-8afd8c37a12e"> <br>
+ RStudio has lots of keyboard shortcuts. To learn more check out Keyboard Shortcuts Help.
+
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3732acdb-2e56-4f78-9438-c22870622685"> <br>
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e72eb012-ead9-47fc-a83f-ebf9b48958bd"> <br>
+You can make the panes smaller or larger by clicking on the minimize or maximize buttons at the upper right of each pane. <br>
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/312fd1aa-4aed-4433-9904-0b02ccf24c2c"> <br>
+You can also click and drag the borders of the panes to adjust their size. <br>
+<img width="581" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c3a6b1a7-2dce-4b89-914d-ed89c2bfd06c"> <br>
+Click on the Panes button for more feature options. <br>
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/54415dc7-ab8b-46a9-b3e7-6a3493e15c6a"> <br>
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4472b186-b4db-4af2-9998-a8f3bb463499"> <br>
+Now that we've got all four panes open, let's explore each of them. We'll start on the lower left and move clockwise from there. You might recognize the R console from an earlier reading. As a quick refresher, the console is the place where you give commands to R. 
+
+> If you would like to preview or install the dataset used in this video, refer to the [palmerpenguins package](https://allisonhorst.github.io/palmerpenguins/) for the detailed information.
+
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/39c886c2-0018-44e7-a79f-45123109a223"> <br>
+For example, we can tell R to show us a summary of the penguins data that we used in an earlier video to create visuals. <br>
+<img width="584" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0d4dc37e-fb9f-442d-8864-a25c615f49a5"> <br>
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/92632dcc-ad5d-4166-af02-123f978873d3"> <br>
+ You'll need to install and load the palmer penguins dataset if you haven't done so already.
+
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e3c6e7c0-f5df-46be-92c1-609d151cba57"> <br>
+Above the console in the upper left is the source editor pane. You'll use the source editor when working with R Scripts. There are two main ways of writing code in RStudio: using the console or using the source editor. You can type commands directly into the console, but they'll be forgotten when you close your current session. As we've discussed, it's important to be able to reproduce and share all the steps of your analysis. If you save your script in the editor, you can access your work again at any time and show others how you did it.
+
+<img width="587" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8bd9b3bb-d75d-41db-a68c-7f108eded53d"> <br>
+<img width="585" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ebcaed15-a10b-41fe-aa49-8a60d88ab333"> <br>
+The source editor and the console also work together in RStudio. When you execute code in the editor, the code automatically appears in the console. If you're working on a long analysis, this makes it easy to execute the entire code all at once or run specific sections of it as you go along. 
+
+<img width="586" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0efbc4cd-0113-486d-951f-93eb7a48f36c"> <br>
+<img width="612" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1870b0a4-3a73-42b6-819e-54ae8205bfd6"> <br>
+Let's run some code in the editor and check it out.
+
+Pro tip: Always keep in mind that R is case-sensitive. Here we use a capital V for the View function.
+
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/933fbec4-7e85-4b3a-bcb8-6e80b8c0e679"> <br>
+Next, let's go to the Environment pane in the upper right. Here you'll find all the data you currently have loaded and can easily organize and save it. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/3266d24b-244f-48eb-b928-c33fac2435ab"> <br>
+For example if you import data from a spreadsheet, it'll be visible in the Environment pane.  <br>
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/90bef4c3-6e98-4ccc-9dbd-fa82bf060040"> <br>
+You can view each object in the Environment pane by clicking on it.  <br>
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/873e5582-e927-49b0-8b83-f920b0d294bb"> <br>
+You can also toggle between a List view and a Grid view.
+
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/946e8dbb-47b7-412e-91b5-7b6bf7ad0391"> <br>
+To the right of the Environment tab, you'll find the History tab. All your previous commands are saved here and they're easy to search and re-execute. You'll find the most recent line of code at the bottom of the list. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/53749e5d-1b41-409c-a8f0-1c6f01bdf948"> <br>
+You can copy any line to the command console by double-clicking it. 
+
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ec8026c1-4646-436f-a941-f191e90bac34"> <br>
+In the lower right, you'll see a pane that has tabs for Files, Plots, Packages, and Help. The Files tab gives you access to your file directory and shows the contents of the current working folder. You can easily find and manage all your files and create new project folders.  <br>
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cd04877b-b844-4caa-9826-b87587adc0ff"> <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b8d76fcb-fbcc-4571-a364-19a7279364de"> <br>
+Next is the Plots tab. If we create a plot, the result appears here. For example, we can create a scatter plot with the penguins dataset we used earlier.
+
+> <img width="907" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a6161af1-fbb7-4d72-acbb-46592b77045d"> <br> 
+Note: At this point of following along you may not have installed the 'ggplot' package, which would normally allow you to generate a plot for the penguins data set. <br> 
+In order for the upcoming plot algorithm to work first type and execute each line of the syntax below, which will install the 'tidyverse' package: <br> 
+```
+install.packages("tidyverse")
+```
+```
+library(tidyverse)
+``` 
+> Once the above library is installed and loaded the ggplot syntax coming up next will successfully generate a plot. <br>
+You will have a much more in-depth exploration of ggplot parameters and other data visualizations in the upcoming video lecture, [Visualizations in R and tidyverse.](https://www.coursera.org/learn/data-analysis-r/lecture/sbUO0/visualization-basics-in-r-and-tidyverse)
+
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ba68f827-6d42-4458-9f63-b9afe406643e"> <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bf398324-f954-49e2-ae0e-bedde402196a"> <br>
+You'll learn more about creating plots in RStudio later on. 
 
 
+Earlier, we talked about R packages which are custom solutions to data problems developed by R users. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4e8b5138-9e81-4649-af94-7411e5584d1f"> <br>
+RStudio gives you access to a library of R packages known as the tidyverse. You can upgrade, install, and manage your library in the Packages pane. Packages loaded in your current session have a check mark. Later on, we'll explore the tidyverse in more detail. 
 
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/31bb849a-d5b2-417f-88bc-ebf5a4a5044d"> <br>
+Finally, click on the Help tab. Here you can find helpful resources for R and RStudio. There are tons of resources out there to help answer all your questions. Be sure to take advantage of them. That's our tour of RStudio. We're just scratching the surface of what RStudio can do. Soon you'll get to explore RStudio in more detail. 
 
+Speaking as a data professional, I love working in RStudio. It makes my work so much easier, faster, and better. Congratulations on finishing another step in your data analyst learning journey. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Coming up, we'll learn some basic programming concepts. Then we'll start working with R. For those of you who are new to programming, you're about to write your first lines of code. See you then.
 
 
 
