@@ -485,6 +485,199 @@ Coming up, we'll learn how to use the separate, unite and mutate functions and h
 
 
 
+## Hands-On Activity: Cleaning data in R (Practice Quiz)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Optional: Manually create a data frame (Reading)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Transforming data 
+Welcome back. So far, we've started cleaning and now working with data in R. Now, let's talk about how to transform data. Sometimes you need to be able to break up a variable across multiple columns or combine existing columns, or even add new values to your data frame.
+ 
+<img width="130" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f2c48ae6-ffed-466b-b719-e58db28181be"> <br>
+Coming up, we'll use the separate, unite and mutate functions to transform our data in R. Luckily, the packages already downloaded into our library have some tools we can use to do just that. Let's open RStudio Cloud and check them out.
+
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7e40bd9a-02f0-4a72-ac4e-7974231213c6"> <br>
+To start, we'll create a data frame from scratch. For this example, we'll create a standard data frame, so that we can test out other functions. But you could also make a tribble here since we're manually inputting the data. You'll learn more about tribbles in a reading. 
+
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/165ca792-f616-4973-9fe8-4be54f7b50a3"> <br>
+For our dataset, we are going to copy and paste some data to create our own data frame. If you want to use the same data to follow along, check out the earlier reading. Our data contains employee information, including names and job titles. You can just copy it in.
+
+<img width="628" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fe56c664-5254-4ec7-a8f4-759af0a8b6be"> <br>
+We can then name the data frame employee, indicate the column names as id, name and job title, and print the whole data frame. <br>
+<img width="628" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/38de99f0-6d23-408d-9a78-f5a62aaa9773"> <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8002a45f-81e3-43b2-9157-e2f873bd0702"> <br>
+Right now, the first and last names are combined into one column. <br>
+
+We can use the separate function to split these into separate columns. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/bc5057ef-9e6c-4bdd-b3a5-17ed03d5702d"> <br>
+ We'll start with separate, and then the data frame we want to work with and the column we'd like to separate. Then we'll add what we'd like to split the name column into. <br>
+We'll just name these new columns, first name and last name. <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/07f0b862-d6b5-4e5d-b814-d7c07ebdbd05"> <br>
+And finally, we'll tell R to separate the name column at the first blank space. When we run this, it will build us new columns for the first and last names. <br>
+<br>
+
+The separate function has a partner, unite. <br>
+<img width="628" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/727b19a2-75a7-449f-97f8-a7c9aa6ecbfc"> <br>
+The unite function allows us to merge columns together. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0cb34c74-8989-4343-a9a8-901341331c95"> <br>
+Basically, it does the opposite of separate. Let's say we're working with the version of this data frame with two name columns, and we want to combine them. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/752ffa7e-3c23-40ec-adac-7ffa3124a8ea"> <br>
+ We'll copy in this data as well. <br>
+> <img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/9058d1b0-d346-4078-8295-5e255507b4db"> <br>
+
+>>> Note: <br>
+<img width="865" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f0c6438b-fb74-4230-9264-c34134770e50"> <br>
+```
+first_name <- c("John", "Rob", "Rachel", "Christy", "Johnson", "Candace", "Carlson", "Pansy", "Darius", "Claudia")
+
+last_name <- c("Mendes", "Stewart", "Abrahamson", "Hickman", "Harper", "Miller", "Landy", "Jordan", "Berry", "Garcia")
+
+job_title <- c("Professional", "Programmer", "Management", "Clerical", "Developer", "Programmer", "Management", "Clerical", "Developer", "Programmer")
+
+employee <- data.frame(id, first_name, last_name, job_title)
+
+print(employee)
+``` 
+<br>
+
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/81e98fc8-cf70-4aa4-8647-e2dfa5f28e27"> <br>
+Our unite statement's a lot like our separate. We'll start with unite and indicate the data frame we're referring to. Then, we'll name the column we're combining first name and last name in. And then we'll say which columns we're combining. No quotation marks needed here. And finally, we can include a space that separates them.  <br>
+<img width="629" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/df77cdae-4cdc-4856-89ff-9c4caa482f7e"> <br>
+And when we run that, those two columns are combined.
+
+<img width="104" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aa06b6a8-987e-49ab-9bef-05713e48fab7"> <br>
+In addition to separating and merging columns, we can also create new variables in our data frame using the mutate function. We worked with mutate a little bit before to clean and organize our data. But mutate can also be used to add columns with calculations.
+
+Let's go back to our penguin dataset. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0b071ded-506d-4337-a06e-e709afb10a93"> <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f76a181-b302-4f68-afd2-951ad33e7ab0"> <br>
+Right now, the body mass column is measured in grams. Maybe we want to add a column with kilograms. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f4bac8e3-47c4-4187-b6f2-1b7c08e4895f"> <br>
+To do that, we'll use mutate to perform the conversion and add a new column. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/cead518d-050f-4441-9ef1-7c4695a5471f"> <br>
+And it will return a tibble with our new column.
+
+<br>
+
+You can make calculations on multiple new variables by adding a comma. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fe4196e9-8c09-47da-805b-becacecad5ed"> <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e5292ed6-6013-4aa7-93cf-85890be33783"> <br>
+Let's add a column converting the flipper length too. 
+
+Now, we've learned how to transform existing data in our tables and how to create new variables. Separate, unite and mutate are some basic functions that we'll keep building on, and you might discover new ways to use them while you're practicing too. 
+
+Coming up, we'll talk more about summarizing data frames and how to address bias. I'll see you soon
+
+
+
+## Wide to long with tidyr (Reading)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Clean, organize, and transform data with R (Ungraded Plugin)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Test your knowledge on cleaning data (Practice Quiz)
 
 
 
@@ -504,6 +697,184 @@ Coming up, we'll learn how to use the separate, unite and mutate functions and h
 
 
 # Take a closer look at the data
+## Same data, different outcome 
+Great to have you back. Earlier, we talked about summarizing data in R. We even used the summarize function to calculate the mean for one of our penguin data variables. 
+
+Now, we'll work with a very famous data example: Anscombe's quartet.  <br>
+<img width="561" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4f2922f1-13c2-47d4-a1a7-c019f99a5101"> <br>
+Anscombe's quartet has four datasets that have nearly identical summary statistics. But those summary statistics might be misleading. Data visualizations, especially for datasets like these, are so important. They help us discover things in our data that would otherwise remain hidden. Plus, you'll discover some of the ways R can create awesome visualizations.
+
+ Let's install the packages.  <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b3eb00d4-2405-4c21-b62f-4526d2ecd37f"> <br>
+This may take a few minutes to load. <br>
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1095003d-c8e6-42a3-bed7-fef20c30f30b"> <br>
+
+Let's load the Anscombe's quartet data now. <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/05ac0b9d-8cda-4814-94b9-07e99ba7f8bb"> <br>
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/90a71816-fa9b-41f9-9cc2-a2cfe5fed595"> <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/832fc2f1-d94f-410b-8c78-9cc1559608a6"> <br>
+When we view this data, we notice that there's four sets of x and y axis in the data frame. That's the quartet. 
+
+<br>
+
+Data can be summarized by different statistical measures. <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1d3952d6-8d42-417c-bca4-64bb842c618b"> <br>
+We'll get a summary of each set with the mean, standard deviation, and correlation for each of these datasets. We'll start by indicating that we want to group our data by set. Then we'll input our summarize function. <br>
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/78be6fc7-0fe0-4769-bbae-bff24dd857c5"> <br>
+When we run this, we'll get a summary of these statistical measures.  <br>
+In our summary table, we can check the mean. The mean for x in each dataset is nine, and the mean for y is 7.5.  <br>
+The standard deviation can help us understand the spread of values in a dataset and show us how far each value is from the mean. The standard deviation for x and y in every set in the quartet is the same, 3.32 and 2.03. <br>
+  Finally, we've got our correlation, which shows us how strong the relationship between two variables is. Here, it looks like the correlation between x and y in all four sets is around 0.816. Based on the summaries we created with our statistical measures, these datasets are identical, but sometimes just looking at the summarized data can be misleading. 
+
+<br>
+
+Let's put together some simple graphs to help us visualize this data and check if the datasets are actually identical. You'll learn more about plotting data in R later. But for now, we'll just get a quick idea of how this data appears. <br>
+<img width="628" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a56daf73-69e0-475e-b303-0fae6301595e"> <br>
+<img width="556" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/363d4e07-c3d3-43bf-8454-80e2e72ca1f1"> <br>
+>> <br>
+```
+ggplot(quartet, aes(x, y)) +
+  geom_point() +
+  geom_smooth(method = lm, se = FALSE) +
+  facet_wrap(~set)
+```
+>> <br>
+
+Check it out. <br>
+<img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c2e1f121-253d-45f1-b193-931e04fe63af"> <br>
+ These four datasets appear quite different when we visualize them. If we just gone with a statistical summaries, we never would have known that this data is actually really different.
+
+<br>
+
+>>> `aes` is internal function belong to ggplot2 package, used to data and its visualizing attributes to mapping when visualizing the graph. <br>
+```
+library(ggplot2)
+
+# 데이터 생성
+data <- data.frame(
+  x = rnorm(100),
+  y = rnorm(100),
+  category = rep(c("A", "B"), each = 50)
+)
+
+# ggplot 그래프 생성
+ggplot(data, aes(x = x, y = y, color = category)) +
+  geom_point()
+``` 
+>>> <br>
+
+>>> when there is already data brought by external files, like xlsx or csv, the following usage will be such in below
+```
+# readxl 패키지 설치
+# install.packages("readxl")
+
+library(readxl)
+
+# xlsx 파일 불러오기
+data <- read_excel("경로/파일명.xlsx")
+
+# 불러온 데이터 확인
+head(data)
+```
+```
+# csv 파일 불러오기
+data <- read.csv("경로/파일명.csv")
+
+# 불러온 데이터 확인
+head(data)
+```
+>>> <br>
+
+<br>
+
+I want to show you one more really cool thing. <br>
+The datasauRus package. The datasauRus creates plots with the Anscombe data in different shapes. But let's run it to see that for ourselves.  <br>
+<img width="629" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/def2741a-fb96-4322-b394-45c6b557caf8"> <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f5e66c40-3aa8-4224-8b9c-361d46394eef"> <br>
+First, you'll start off with installing and loading the package. <br>
+<img width="628" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/50013d61-68d1-4d7c-9583-b4d8fb103ed9"> <br>
+Then we'll create a chart. It's okay at these commands seem complicated. You'll be creating your own plot soon. This is just a sneak peek at how R can help you create data visualizations. 
+
+> Note: <br>
+<img width="908" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/15eca56b-b2a2-496f-b455-9cf21cd24764"> <br>
+```
+install.packages('datasauRus') **run the code**
+
+library('datasauRus') **run the code**
+
+ggplot(datasaurus_dozen,aes(x=x,y=y,colour=dataset))+geom_point()+theme_void()+theme(legend.position = "none")+facet_wrap(~dataset,ncol=3)  **run the code**
+```
+
+<img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1b854070-7116-4c56-9632-8836b2c99a7d"> <br>
+When we run this, it shows us several different plots. <br>
+There's the famous dinosaur, a bull's eye, a star, R is a pretty powerful visualization tool. You could use the relationships between data points to create many other shapes. As you can see, you can do a lot of things with R. Data visualizations like the ones we just explored help you discover so much more about the data you're working with. It's important to explore your data in multiple ways to learn a little more about its story. 
+
+Next, we'll learn how to use R functions to check for bias.
+
+
+
+## The bias function
+Hey, welcome back. By now, you've already learned the importance of fair unbiased data in data analysis. 
+
+In R, we can actually quantify bias by comparing the actual outcome of our data with the predicted outcome. There's a pretty complicated statistical explanation behind this. But with the bias function in R, we don't have to perform this calculation by hand. Basically the bias function finds the average amount that the actual outcome is greater than the predicted outcome. It's included in the sim design package. So it's helpful to install that and practice on your own. If the model is unbiased, the outcome should be pretty close to zero. A high result means that your data might be biased. A good thing to know before you analyze it.
+
+Let's say we're working with a local weather channel to determine if their weather predictions are biased. 
+> <img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5e60de75-95d5-4536-b8bb-bfc393a2d792"> <br>
+First we need to install and load a package called Sim design.
+ 
+> We'll use the bias function to compare forecasted temperatures with actual temperatures. For this example we'll just take a small sample of our weather data and input them here. <br>
+<img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/95aedd18-dab9-451a-8616-9d236501faa4"> <br>
+ We'll label this the actual temp. Then, we'll put in the predictions. And then the bias function. <br>
+When we run this we find out that the result Is 0.71. 
+
+> That's pretty close to zero but the prediction seemed biased towards lower temperatures which, means they aren't as accurate as they could be. And now that the local weather channel knows about this, they can find the problem in their system that's causing biased predictions. This doesn't mean that their predictions will be perfect all the time, but they'll be more accurate overall.
+
+<br>
+
+Let's try another example, in this scenario we're working for a game store. The store has been keeping a record of how many copies of new games they sell on release day. They want to compare those numbers to their actual sales so that they could find out if they are ordering new stock according to their actual needs. 
+
+> <img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1a1dbedc-56d6-4330-9826-966912c75162"> <br>
+Just like the previous example, we will start by inputting our sales data, we'll label that actual underscore sales and add the data points.  <br>
+Next will input the amount of stock they ordered as predicted underscore sales and then input those data points. <br>
+And now we have our data ready to go. 
+
+As you learned in the first example the bias function compares the actual outcome and the predicted outcome of the data: to determine the average amount the actual outcome is greater than the predicted outcome. An unbiased model should be close to zero.
+
+ Let's run the bias function on our sales data now. <br>
+> <img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d6cb013a-7833-4d90-8330-805c3321c768"> <br>
+ Like before we'll just type bias to start the function and then actual underscore sales and predicted underscore sales in the parentheses. When we press enter... Wow, the result is negative 35. That's pretty far from zero. <br>
+The predicted outcome is larger than the actual outcome which means they may be ordering too much stock for release days. Now that they've used the bias function to compare these data points, they can reevaluate their stocking practices to avoid buying more stock than they need at once.
+
+And that's it for now. We've covered a lot together. <br>
+ We learned how to create data frames. We tried out some basic data cleaning functions. We got a little preview of how data viz in R can help us better understand our data. And finally we learned how to use the bias function. 
+
+I've still got a lot more I want to tell you about R and if the data visualizations we created in this module, we're exciting for you, I've got great news.
+
+ Coming up, we'll learn all about data viz in R, but first you've got a weekly challenge to tackle. I know you're going to do great. And if you want to review any of the material we've covered in these videos, feel free. This might be the first time you've encountered R so it's a great opportunity to practice something new. Your code might throw up some errors at first. That's just part of writing code. Learning from our mistakes is how we grow. I'll see you afterwards for our next adventure in R. <br>
+
+
+
+## Working with biased data (Reading) 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Hands-On Activity: Changing your data (Practice Quiz)
 
 
 
@@ -527,10 +898,30 @@ Coming up, we'll learn how to use the separate, unite and mutate functions and h
 
 
 
+## Compare data cleaning on different platforms (Discussion Prompt)
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Test your knowledge on R functions (Practice Quiz)
 
 
 
