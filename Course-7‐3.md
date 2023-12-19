@@ -315,7 +315,7 @@ This is a dataset we've used before, but just as a quick reminder, the palmer pe
 <img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f23fb841-86fa-4a5a-9568-1287ff15fe86"> <br>
 First, we'll install the package. We'll type install.packages and input palmerpenguins. Then remember to load it by using the library function. 
 
-Now that we've got this data loaded into our library, we can try some cleaning functions on our columns. 
+Now that we've got this data loaded into our library, we can try some cleaning functions on our columns. <br> 
 <img width="212" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4d995388-2b9a-4480-9035-b0ddf1cfa89e"> <br>
 There's a few different functions that we can use to get summaries of our data frame. Skim without charts, glimpse, head, and select. 
 
@@ -324,7 +324,7 @@ There's a few different functions that we can use to get summaries of our data f
 <img width="622" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0440c524-7b63-4c91-9a97-ba1d9ab62962"> <br>
 When we run this, we get a lot of info back. First, it gives us a summary with the name of the dataset and the number of rows and columns. It also gives us the column types and a summary of the different data types contained in the data frame.
 
-> Or we could use Glimpse to get a really quick idea of what's in this dataset. 
+> Or we could use Glimpse to get a really quick idea of what's in this dataset. <br>
 <img width="625" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d05289e2-e4c2-445a-933f-c7fd2d501dbe"> <br>
 When we run this command, it'll show us a summary of the data. There's 344 rows and eight columns. We have species, island, measurements for bills, which are basically beaks and flippers, the penguins' body mass in grams, the sex, and finally, the year the data was recorded. 
 
@@ -346,8 +346,8 @@ The select statement is useful for pulling just a subset of variables from a lar
 
 <br>
 
-> Now that we know our column names, we've got a better idea of what we might want to change. 
-<img width="117" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c9e71548-3a9f-48ac-8519-5d16f6f19f5f"> <br>
+Now that we know our column names, we've got a better idea of what we might want to change. <br>
+> <img width="117" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c9e71548-3a9f-48ac-8519-5d16f6f19f5f"> <br>
 The rename function makes it easy to change column names. <br>
 <img width="626" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/051d3441-bc10-4e00-839c-e0f9f146e966"> <br>
 Starting with the penguin data, we'll type rename and change the name of our island column to island underscore new. <br>
