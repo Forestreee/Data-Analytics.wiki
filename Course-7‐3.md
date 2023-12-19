@@ -463,12 +463,13 @@ We can get other summaries too, for example, if we want to know the maximum bill
 <img width="627" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4e22df8c-9b48-4037-8215-cf6cf05738b9"> <br>
 To do that, we can write a similar command. We'll put species and island in our group by and drop any missing values. And then we can add a summarize statement with a max and mean calculation. And when we run this, we have both groupings and the max and mean. Thanks to piping we can combine all of these cleaning and transforming tasks into one code chunk.
 
->>>>> <br>
+>> <br>
 ```
 data %>%
   group_by(category_column) %>%
   summarize(mean_value = mean(numeric_column), max_value = max(numeric_column))
 ```
+>> <br>
 
 <br>
 
