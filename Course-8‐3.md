@@ -1,0 +1,43 @@
+# Google Data Analytics Professional
+# [Google Data Analytics Capstone: Complete a Case Study]
+
+# WEEK2 - [Optional: Using your portfolio](https://www.coursera.org/learn/google-data-analytics-capstone/home/module/3)
+Your portfolio is meant to be seen and explored. In this part of the course, you’ll learn how to discuss your portfolio and highlight specific skills in interview scenarios. You’ll also create and practice an elevator pitch for your case study. Finally, you’ll discover how to position yourself as a top applicant for data analyst jobs with useful and practical interview tips.
+## Learning Objectives
+* Discuss the benefits and uses of case studies and portfolios in the job search.
+* Discuss the use of case studies and portfolios when communicating with recruiters and potential employers.
+
+# Sharing your work with recruiters
+
+
+
+
+
+
+
+
+# In the interview
+
+
+
+
+
+
+
+
+
+
+
+# Before you go
+
+
+
+
+
+
+
+
+
+
+
+
