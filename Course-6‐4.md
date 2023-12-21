@@ -13,8 +13,8 @@ In this part of the course, you’ll discover how to give an effective presentat
 
 # The art and science of an effectice presentation
 ## Pulling it all together
-Welcome back.
-<img width="118" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1ef91f66-20d5-4bea-97d3-19e7f15b3c20">
+Welcome back. <br>
+<img width="118" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/1ef91f66-20d5-4bea-97d3-19e7f15b3c20"> <br>
  Now that we're in the share phase of the data analysis process, it's time to show other people what we found.
 
 You've already learned about creating data visualizations and how to use data-driven storytelling. Now it's time to talk about actually presenting the data. Maybe the idea of presenting your findings of stakeholders makes you nervous, or maybe you're getting excited just thinking about it. Either way, these upcoming videos will get you ready to present like a pro. Coming up, we'll learn about the art and science of presentations, some best practices you can use for future presentations, and how to bring multiple data sources together to tell the whole story. As a data analyst, it's important to find answers and make new discoveries during your data analysis, but it's just it's important to share those findings with other people. So if you're ready, let's get started.
