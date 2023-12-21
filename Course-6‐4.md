@@ -511,47 +511,48 @@ The overall presentation style is going to come from your personality and skill 
 
 # Identify presentation skills and practices
 ## Proven presentation tips
+Hey there. So far we've learned about using a framework to guide your audience through your presentation and how to weave data in. 
 
+Now I want to talk about why these presentation skills are so important and give you some simple tips you can use during your own presentations. 
 
+<img width="435" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dd6afe26-57fb-497e-b64b-5490646e8260"> <br>
+As a data analyst, you have two key responsibilities: analyze data and present your findings effectively. 
 
+Analyzing data seems pretty obvious. It's in the title "data analyst," after all. But data analysis is all about turning raw information into knowledge. If you can't actually communicate what you've learned during your analysis, then that knowledge can't help anyone. There's plenty of ways data analysts communicate: emails, memos, dashboards, and of course, presentations. <br>
+Effective presentations start with the things we've already talked about, like creating effective visualizations and organizing your slides, but how you deliver those things can make a big difference in how well your audience understands them. You want to make sure they leave your presentation empowered by the knowledge and ready to make decisions based on your analysis. That's why strong presentation skills are so important as a data analyst. 
+If the idea of giving a presentation makes you nervous, don't worry—a lot of people feel that way. Here's a secret: it gets easier the more you practice. 
 
+<br>
 
+Now let's look at some tips and tricks you can use when giving your presentations. We'll go over some more advanced ones later, but let's start with the basics for now. <br>
+<img width="281" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4015ca62-516a-44ae-bbfc-3988fe4ed192"> <br>
+It's natural to feel your adrenaline levels rise before giving a presentation. That's just because you're excited to be there. To help keep that excitement in check, try taking deep, controlled breaths to calm your body down. As a bonus, this will also help you channel all that excitement into a presentation style that shows your passion for the work you've done. <br>
+<img width="307" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d2760633-1d13-49df-b94b-2cca07abbf9a"> <br>
+You might remember we talked earlier about using the McCandless Method to present data visualizations. Well, it's also a good rule of thumb for presentations in general. Start with the broader ideas, the obvious questions your audience might have, and what they need to understand to put your findings in context. Then you can get more specific about your analysis and the insights you've uncovered.
 
+ Let's go back to our avocado example and imagine how we'd start that presentation. <br>
+<img width="613" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7303c401-0dad-4734-8718-143a7eba61d9"> <br>
+After we introduce ourselves and the title of our presentation, we have a slide with our goals for the discussion. We start with the most general goals and then get more specific. We might say our goal for today is to first provide you all with the state of the world on online avocado searches. Then we'll examine the opportunities and risks of seasonal trends in online avocado searches. We'll move into actionable next steps that can help you start taking advantage of these opportunities, as well as help to mitigate the risks. Finally, we'd love to make the third part a discussion with you about what you think of these next steps. <br>
+What you'll want to notice here is how our presentation focuses on the general interest in avocados online before getting into specifics about what that means for our stakeholders. 
 
+<br>
 
+<img width="301" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/76e9eff6-95ab-4c99-91cb-e990029b770c"> <br>
+We also learned about the five-second rule. <br>
+<img width="486" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/93d23707-ceec-4d0b-89b7-4adc9a48a62e"> <br>
+As a quick refresher, whenever you introduce a data visualization, you should use the five-second rule and ask two questions. First, wait five seconds after showing a data visualization to let your audience process it, then ask if they understand it. If not, take time to explain it, then give your audience another five seconds to let that sink in before telling them the conclusion you want them to understand. Try not to rush through data visualizations. This will be the first time some of the people in your audience are encountering your data, and it's worth making time in your presentations for them.
 
+<br>
+ 
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/fe794b3a-7475-4135-a812-64753985e0fd"> <br>
+Here's our first data viz in the avocado presentation. When we get to this slide, we want to introduce our yearly avocado search trends graph and explain the basic background we've included here. <br>
+After we wait five seconds, we can ask, "Are there any questions about this graph?" <br>
+Let's say one of our stakeholders asks, "Could you explain Google search trends?" Great. After explaining that, we wait another five seconds, then we can tell them our conclusion: Searches for avocados have been increasing every year. You'll learn more about these concepts later on, but these are some great tips for starting out. 
 
+<img width="293" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d128a11e-1276-4331-9bd6-813ef1f3de29"> <br>
+Finally, when it comes to presenting data, preparation is key. For some people, that means doing dress rehearsals. For others, it means writing out a script and repeating it in their head. Others find visualizing themselves giving the presentation helps. Try to find a method that works for you. The most important thing to remember is that the more prepared you are, the better you'll perform when the lights are on and it's your turn to present. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Coming up, we'll cover more best practices for presentations and also look at some examples. Looking forward to it.
 
 
 
@@ -727,67 +728,46 @@ The overall presentation style is going to come from your personality and skill 
 
 
 ## Present like a pro 
+Hey, good to see you again. By now you've learned some ways to organize and incorporate data into your presentations. You've also covered why effective presentation skills are so important as a data analyst. Now you're ready to start presenting like a pro. 
 
+Coming up, I'll share some pro tips and best practices with you. 
 
+Let's get started. We've talked about how important your audience is throughout this program, and it's especially important for presentations. It's also important to remember that not everyone can experience your presentations the same way. Sharing your presentation via email and putting some forethought into how accessible your data viz is before your presentation can help ensure your work is accessible and understandable. But during the actual presentation, it can be tempting to focus on what's most interesting and exciting to us and not on what the audience actually needs to hear. Sometimes, even the best audiences can lose focus and get distracted, but here's a few things you can do during your final presentation to help you stay focused on your audience and keep them engaged. 
 
+<img width="574" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5d87e9fe-4ff2-4619-aa8d-45291f5a956c"> <br>
+First, try to keep in mind that your audience won't always get the steps you took to reach a conclusion. Your work makes sense to you because you did it—this is called the curse of knowledge. Basically, it means that because you know something, it can be hard to imagine your audience not knowing it. It's important to remember that your audience doesn't have the same context you do, so focus on what information they need to reach the same conclusion you did. <br>
+Earlier, we covered some useful things you can add to your presentations to help with this. First, answer basic questions about where the data came from and what it covers: How is it collected? Does it focus on a specific time or place? You can also include your guiding hypothesis and the goals that drove your analysis. Adding any assumptions or methods you used to reach your conclusions can also be useful. <br>
+For example, in our avocado presentation, we grouped months by season and looked at overall trends. And finally, explain your conclusion and how you reached it. 
 
+<br>
 
+<img width="572" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0a933d6a-5afc-4faf-9288-13ec2f540995"> <br>
+Your audience also has a lot on their mind already. They might be thinking about their own work projects or what they want to have for lunch. <br>
+They aren't trying to be rude, and it doesn't mean they aren't interested; they're just busy people with a lot going on. Try to keep your presentation focused and to the point to keep their minds from wandering. <br>
+Try not to tell stories that take your audience down into unrelated line of thinking, and try not to go into too much detail about things that don't concern your audience. You might have found a really exciting new SQL database, but unless your presentation is about databases, you can probably leave that out. 
 
+<br>
 
+<img width="568" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/e56c5db5-ffff-44ed-b5b9-592706d0d961"> <br>
+Your audience can also be easily distracted by information in your presentation. For example, the more you include in a chart, the more your audience will need to explore it. Try to avoid including information in your presentations that you don't think will be productive to discussions with your audience, sharing the right amount of content to keep your audience focused and ready to take action. 
 
+<br>
 
+<img width="398" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/066f72de-6694-4b84-bbb9-d8cac4d113a3"> <br>
+It's also good to note that how you present information is just as important as what you present, and I have some best practices for delivering presentations. <br>
+First, pay attention to how you speak. Keep your sentences short. Don't use long words where short words will work. <br>
+Build in intentional pauses to give your audience time to think about what you've just said. <br>
+Try to keep the pitch of your sentences level so that your statements aren't confused for questions. 
 
+<br>
 
+Also, try to be mindful of any nervous habits you have. Maybe you talk faster, tap your toes, or touch your hair when you're nervous. That's totally normal—everyone does—but these habits can be distracting for your audience. 
+<img width="456" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/de50c647-4e57-4dae-9f88-f64321ef99ce"> <br>
+When you're presenting, try to stay still and move with purpose. Practice good posture and make positive eye contact with the people in your audience. <br>
+<img width="492" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7cd4c2f9-f8df-4755-8424-e62ab4c3cb50"> <br>
+Finally, remember that you can practice and improve these skills with every presentation. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Accept and seek out feedback from people you trust. Feedback is a gift and an opportunity to grow. With that, you've completed another module. The presentation skills you've learned here, like using frameworks, weaving data into your presentation, and best practices you can apply during your actual presentations, are going to help you communicate your findings with audiences effectively.
 
 
 
@@ -904,55 +884,70 @@ The overall presentation style is going to come from your personality and skill 
 
 # Caveats and limitations to data
 ## Anticipate the question
+Hello. So let's talk about how you can be sure you're prepared for a Q&A. 
 
+For starters, knowing the questions ahead of time can make a big difference. You don't have to be a mind reader, but there's a few things you can do to prepare that'll help. 
 
+<img width="612" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/6cee9612-3f9a-44ae-a833-d31c3cb45db6"> <br>
+For this example, we'll go back to the presentation we created about health and happiness around the world. We put together these slides, clean them up a bit, and now we're getting ready for the actual presentation. Let's go over some ways we can anticipate possible questions before our Q&A to give us more time to think about the answers. 
 
+<img width="425" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8c1486d2-2a39-4b69-8b62-827700e5d14e"> <br>
+Understanding your stakeholder's expectations will help you predict the questions they might ask. As we previously discussed, it's important to set stakeholder expectations early in the project. Keep their expectations in mind while you're planning presentations and Q&A sessions. 
 
+<img width="540" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b06ec344-cfd1-4413-bd76-26486b9ee6ab"> <br>
+Make sure you have a clear understanding of the objective and what the stakeholders wanted when they asked you to take on this project. 
 
+> <img width="608" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/d6f31265-a2d6-4d39-89ec-453dfe8539f5"> <br>
+For this project, our stakeholders were interested in what factors contributed to a happier life around the world. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b97df465-5cd6-484c-8d0c-0916c738a98a"> <br>
+Our objective was to identify if there were geographic, demographic, and/or economic factors that contributed to a happier life. Knowing that, we can start thinking about the potential questions about that objective they might have. <br>
+<img width="541" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/f389f858-d562-44d7-9cbc-bc57fb1a00ca"> <br>
+At the end of the day, if you misunderstood your stakeholders' expectations or the project objectives, you won't be able to correctly anticipate or answer their questions. Think about these things early and often when planning for a Q&A. Once you feel confident that you fully understand your stakeholders' expectations and the project goals, you can start identifying possible questions. 
 
+<br>
 
+<img width="390" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/aeda003c-7ac3-46da-9e21-dd06449e9ead"> <br>
+A great way to identify audience questions is to do a test run of your presentation. I like to call this the "colleague test." <br>
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ef4afabd-a562-47b1-a955-a6a62829174e"> <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/4c74aa07-562b-45c2-b1a1-687ea913dbea"> <br>
+Show your presentation or your data viz to a colleague who has no previous knowledge of your work, and see what questions they ask you. They might have the same questions your real audience does. We talked about feedback as a gift, so don't be afraid to seek it out and ask colleagues for their opinions.
 
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ebf23982-837c-4a57-b330-1200726549bb"> <br>
+ Let's say we ran through our presentation with a colleague, we showed them our data visualizations, then asked them what questions they had. They tell us they weren't sure how we were measuring health and happiness with our data in this slide. That's a great question. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8d73cbbd-e550-41e2-8d62-6ab8fb1c7593"> <br>
+We can absolutely work that information into our presentation. Sometimes the questions asked during our colleague tests help us revise our presentation. Other times, they help us anticipate questions that might come up during the presentation, even if we didn't originally want to build that information into the presentation itself. It helps to be prepared to go into detail about your process, but only if someone asks. Either way, their feedback can help take your presentation to the next level.
 
+<br>
 
+<img width="342" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/b0a7a98a-d2d4-4094-adf3-227d6f62312e"> <br>
+Next, it's helpful to start with zero assumptions. <br>
+<img width="571" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/70e1086d-5c73-4988-acec-86e163d28d1b"> <br>
+ Don't assume that your audience is already familiar with jargon, acronyms, past events, or other necessary background information. Try to explain these things in the presentation, and be ready to explain them further if asked. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/8d73cbbd-e550-41e2-8d62-6ab8fb1c7593"> <br>
+When we showed our presentation to our colleague, we accidentally assumed that they already knew how health and happiness were measured and left that out of our original presentation. 
 
+> Now, let's look at our second data viz. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/dfb85d33-6837-4614-a836-dd974b050b0b"> <br>
+This graph is showing the relationship between health, wealth, and happiness, but includes GDP to measure the economy. We don't want to assume that our audience knows what that means, so during the presentation, we'll want to include a definition of GDP. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/988fafc0-3f30-43a2-8ac8-315a3facf916"> <br>
+In our speaker notes, we've added gross domestic product: total monetary or market value of all the finished goods and services produced within a country's borders in a specific period of time. We'll fully explain what GDP means as soon as this graphic comes up; that way, no one in our audience is confused by that acronym.
 
+<img width="553" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/86616221-f1af-444e-b811-4884cc9aeb0d"> <br>
+ It helps to work with your team to anticipate questions and draft responses. Together, you'll be able to include their perspectives and coordinate answers so that everyone on your team is prepared and ready to share their unique insights with stakeholders. The team working on the World Happiness project with you probably has a lot of great insights about the data, like how it was gathered or what it might be missing. Touch base with them so you don't miss out on their perspective. 
 
+<br>
 
+Finally, be prepared to consider and describe to your stakeholders any limitations in your data. You can do this by critically analyzing the patterns you've discovered in your data for integrity. <br>
+<img width="533" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a0870735-b15c-4cd1-b9bf-eaf90a680666"> <br>
+For example, could the correlations found be explained as coincidence? On top of that, use your understanding of the strengths and weaknesses of the tools you use in your analysis to pinpoint any limitations they may have introduced. <br>
+While you probably don't have the power to predict the future, you can come pretty close to predicting stakeholder and audience questions by doing a few key things. Remember to focus on stakeholder expectations and project goals, identify possible questions with your team, review your presentation with zero assumptions, and consider the limitations of your data. <br>
+ Sometimes, though, your audience might raise objections to the data before and after your presentation. 
 
+Coming up, we'll talk about the kind of objections they might have and how you can respond. See you next time.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> Question: <br>
+<img width="900" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c872e52e-3df2-4b60-a76c-ab899bb8b15d"> <br>
+>> A colleague test helps you assess what questions your stakeholders might have, what assumptions they might make, and what areas of your presentation might be unclear. 
 
 
 
@@ -1014,58 +1009,54 @@ The overall presentation style is going to come from your personality and skill 
 
 
 ## Handling objections
+Welcome back. In this video, we'll talk about how you can handle objections about the data you're presenting. Stakeholders might raise objections during or after your presentation. 
+
+<img width="327" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ddba510b-9e44-490e-ba81-0413f3fd4c4c"> <br>
+Usually, these objections are about the data, your analysis, or your findings. We'll start by discussing what questions these objections are asking and then talk about how to respond. 
+
+> <img width="327" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/5c74c6d0-afa7-4257-bcdf-fb2c71c0a4a7"> <br>
+Objections about the data could mean a few different things. <br>
+<img width="370" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ea098b57-8933-4832-90e5-68ff1329c738"> <br>
+Sometimes, stakeholders might be asking where you got the data and what systems that came from, or they might want to know what transformations happened to it before you worked with it, or how fresh and accurate your data is. <br>
+You can include all this information in the beginning of your presentation to set up the data context. You can add a more detailed breakdown in your appendix in case there are more questions. <br>
+When we're talking about cleaning data, you learned keeping a detailed log of data transformations is useful. That log can help you answer the questions we're talking about here, and if you keep it in your presentation's appendix, it'll be easy to reference if any of your stakeholders want more detail during a Q&A. 
 
 
+> <img width="321" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/72cb084a-7d72-47f1-ada4-b6681755ec55"> <br>
+Now, your audience might also have questions or objections about your analysis. <br>
+<img width="333" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7ff45f1a-e1c3-4606-8482-9ffa4e68a0be"> <br>
+They might want to know if your analysis is reproducible, so it helps to keep a change log documenting the steps you took. This way, someone else could follow along and reproduce your process. You can even create a slide in the appendix section of your presentation explaining these steps, if you think it will be necessary. And it can be useful to keep a clean version of your script if you're working with a programming language like SQL or R, which we'll learn all about later. <br>
+Also, be prepared to answer questions like, "Who did you get feedback from during this process?" This is especially important when your analysis reveals insights that are the opposite of your audience's gut feelings about the data. <br>
+Making sure to include lots of perspectives throughout your analysis process will help you back up your findings during your presentation. 
 
 
+> <img width="322" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/a2edc9ef-76cc-47a8-b6f2-a05d88faa78c"> <br>
+Finally, you might be faced with objections to the findings themselves.
+<img width="470" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/73402dc5-f021-460f-8345-092bd763b0db"> <br>
+A lot of the time these will be questions like, "Do these findings exist in previous time periods, or did you control for the differences in your data?" Your audience wants to be sure that your final results accounted for any possible inconsistencies and that they're accurate and useful. 
 
+<br>
 
+Now that you know some of the possible kinds of objections your audience might raise, let's talk about how you can think about responding. <br>
+<img width="573" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/2cba0f23-3df4-4457-ac24-3689f8cfb96a"> <br>
+> First, it can be useful to communicate any assumptions about the data, your analysis, or your findings that might help answer their questions. <br>
+For example, did your team clean and format your data before analysis? Telling your audience that can clear up any doubts they might have. 
 
+> Second, explain why your analysis might be different than expected. Walk your audience through the variables that change the outcomes to help them understand how you got there. 
 
+> And third, some objections have merit, especially if they bring up something you hadn't thought of before. If that's true, you can acknowledge that those objections are valid and take steps to investigate further. Following up with more details afterwards is great, too. 
 
+And now you know some of the basic objections you might run into. Understanding that your audience might have questions about your data, your analysis, or your findings can help you prepare responses ahead of time, and walking your audience through any assumptions about the data or unexpected results are great approaches to responding.
 
+Coming up, we'll go over even more best practices for responding to questions during a Q & A. Bye for now.
 
+> Question: <br>
+<img width="906" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/47661fb9-444c-4d91-9b32-e5759fad667a">
+>> You can prepare to address potential objections by providing extra detail about your analytical process in the appendix. You can also address data sources in the beginning of your presentation and provide resources for stakeholders to dive further into the data.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> Question2: <br>
+<img width="913" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/7292a259-ba40-41e1-ac37-47831cd0c345"> <br>
+>> If your stakeholder has a concern about a problem you didn’t realize, you can acknowledge the objection and promise to take steps to investigate further.
 
 
 
@@ -1166,11 +1157,58 @@ The overall presentation style is going to come from your personality and skill 
 
 # Listen, respond, and include
 ## Q&A best practices
+Hello again. Earlier we talked about some ways that you can respond to objections during or after your presentations. 
+In this video, I want to share some more Q&A best practices. Let's go back to our world happiness presentation example.
 
+ Imagine we finished preparing for a Q&A, and it's time to actually answer some of our audience's questions. Let's go over some ways that we can be sure that we're answering questions effectively. We'll start with a really simple one: listen to the whole question. I know this sounds like a given, but it can be really tempting to start thinking about your answer before the person you're talking to has even finished asking their question. 
 
+<img width="610" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/763249e0-cd95-40cf-baf3-4a9af9b3ad0c"> <br>
+On slide 11 of our presentation, we outline our conclusions. After explaining these conclusions, one of our stakeholders asks, "How was happiness measured for this project?" 
 
+<img width="335" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/0bcc877a-feea-4738-9d10-beff5d7b3e0b"> <br>
+It's important to listen to the whole question and wait to respond until they're done talking. Take a moment to repeat the question. <br>
+Repeating the question is helpful for a few different reasons. For one, it helps you make sure that you're understanding the question. Second, it gives the person asking it a chance to correct you if you're not. <br>
+Anyone who couldn't hear the question will still know what's being asked. Plus, it gives you a moment to get your thoughts together. <br>
+After listening to the question and repeating it to make sure you understand, you can explain that participants in different countries were given a survey that asked them to rate their happiness, and just like that, your audience has a better understanding of the project because you took the time to listen carefully. <br>
+> Now that they know about the survey, they're interested in knowing more. <br>
+<img width="611" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c91f404e-f510-4cb5-8eab-4a4608659c94"> <br>
+At this point, we can go into more detail about that data. We have a slide built in here called the appendix. This is a great place to keep extra information that might not be necessary for our presentation but could be useful for answering questions afterwards. This is also a great place for us to have more detailed information about the survey data so we can reference it more easily. 
 
+<br>
 
+<img width="339" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/73669b16-e342-4fc6-8fff-071c97d858e6"> <br>
+As always, make sure you understand the context questions are being asked in. Think about who is your audience and what kinds of concerns or backgrounds they might have. Remember the project goals and your stakeholders' interests in them, and try to keep your answers relevant to that specific context, just like you made sure your presentation itself was relevant to your stakeholders. <br>
+> <img width="612" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/64628578-7743-4e7f-9129-c3f52aa8ac51"> <br>
+ We have this slide with data about life expectancy as a metric for health. If you're presenting to a group of stakeholders who are in the healthcare industry, they're probably going to be more interested in the medical data and the relationship between overall health and happiness. 
+Knowing this, you can tailor your answers to focus on their interests so that the presentation is relevant and useful to them. 
+
+<br>
+
+<img width="339" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/08a7e2da-c81f-435a-b5fc-d3ba50e7f655"> <br>
+When answering, try to involve the whole audience. You aren't just having a one-on-one conversation with the person that's asked the question; you're presenting to a group of people who might also have the same question or need to know what that answer is.  <br>
+It's important to not accidentally exclude other audience members. You can also include other voices. If there's someone in your audience or team that might have insight, ask them for their thoughts.
+
+<br>
+
+<img width="415" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/c42ab02e-8c0b-4d36-8a0e-bb9227313732"> <br>
+ Keep your responses short and to the point. Start with a headline response that gives your stakeholders the basic answer. Then if they have more questions, you can go into more detail. This can be difficult as a data analyst. You have all the background information and want to share your hard work, but you don't want to lose your audience with a long and potentially confusing answer. Stay focused on the question itself.
+> This is why listening to the whole question is so important. It keeps the focus on that specific question. Answer the question as directly as possible using the fewest words you can. From there, you can expand on your answer or add color, contexts, and detail as needed. Like when one of our stakeholders asked how the data measuring happiness was gathered. We started by telling them that a survey was used to measure an individual's happiness, and only when they are interested in hearing more about the survey did we go into more detail. 
+
+<br>
+
+<img width="418" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/ebbf7a56-1bbc-40c4-b3ab-0fedcd04de84"> <br>
+To recap, when you're answering questions during a presentation Q&A, remember to listen to the whole question, repeat the question if necessary, understand the context, involve your whole audience, and keep your responses short. <br>
+Remember, you don't have to answer every question on the spot. If it is a tough question that will require additional analysis or research, it's fine to let your audience know that you'll get back to them; just remember to follow up in a timely manner. These tips will make it easier to answer questions and make you seem prepared and professional. 
+
+Now that your presentation-ready, it's time to wrap up. We covered a lot about how to consider questions before a Q&A, how to handle different kinds of objections, and some best practices you can use in your next presentation. That's it for now. See you in the next video.
+
+> Question: <br>
+<img width="916" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/28d48da5-ef88-4c8a-8509-914aee3aeede"> <br>
+>> Ensure you answer an audience member’s question appropriately by listening to the question, repeating it, and understanding its context.
+
+> Question2: <br>
+<img width="767" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/37351465-af32-40bd-b2de-20ac9425f84f"> <br>
+>> It is best to involve the entire audience while answering a question. This keeps everyone involved in the discussion.
 
 
 
@@ -1253,56 +1291,23 @@ The overall presentation style is going to come from your personality and skill 
 
 
 ## Connor: Becoming an expert data translator
+Throughout my journey, and something that you'll probably move through as you become further and further along in your career in data analytics, is it's not the data itself that is really important to the company — it's the understanding of the data and the impact that it can take. A lot of business leaders don't have the technical expertise to understand the data in its raw form, so you as the analyst are the translator. So the most important part of the data is you, as the translator of the data, for the business leaders. 
 
+And I've found throughout my career that presenting data is probably the most important aspect of being a data analyst because it doesn't matter how compelling the analysis is or how accurate it is; if people don't understand it, then it doesn't offer value to the business and it doesn't offer value to anyone. I've devoted a lot of my time and a big part of my current job is really to help business leaders understand their data and taking something that's very technical and simplifying it so that people understand what it means and how they can use it to impact the business. It's an art form — it's a skill to really be able to take something that's highly technical and simplify it down so that everybody in the room understands what it's saying and how to use it. 
 
+<img width="569" alt="image" src="https://github.com/Forestreee/Data-Analytics/assets/127470270/19decaf9-47a7-4b18-b6eb-ce3122005436">
+> A lot of times when I'm looking at somebody's presentation or building one myself, a really important aspect to a presentation is to define your purpose. 
+Define exactly what it is that you are going to be talking about and why it's important. Why is everybody in the room there and what are they going to take away from this presentation? 
 
+> The next aspect to a really good presentation is to keep it concise.
+ You don't want things to be too wordy. You don't want a lot of text on the screen, and you don't want it to be too long. It's not that everybody is too busy to be in the room, but you really want to make sure that you're making your point without losing everybody's focus. 
 
+> The next one is, have some logical flow to your presentation. 
+You don't want everybody's focus bouncing around from different ideas as you're trying to make your point. You want a very concise and logical flow so that they know what's coming next and what you're talking about currently. 
 
+> The next aspect to think about is making the presentation visually compelling. You want somebody to know what they're looking at and understand it. So the visuals that you choose, the theme that you have for the overall presentation should be appealing, and it should draw people in so that they know exactly what they're getting out of the presentation.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> All of these things roll up to the one main concept that you should be thinking about when building a presentation, which is, how easy is it to understand. You are trying to make something that is very technical data analysis and simplify it down so that it doesn't matter what the technical background or even business background of the person is, but they understand what it is that you are trying to explain to them.
 
 
 
